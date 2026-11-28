@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:05:37.653Z",
+ "updated": "2026-11-28T21:03:58.823Z",
  "count": 40,
  "items": [
   {
@@ -25,12 +25,6 @@
    "s": "JTBC",
    "d": "2026-11-28",
    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCdkRDdXNFeWpPVk92UDd1anN2R1JtaHhFamdCQjlFTHRleE1LY09lc1hRTWNpN1QxSVVoNVJUam45bnhCWVFQM1hVZWlpeHI2NDNOTQ?oc=5"
-  },
-  {
-   "t": "수협은행 해킹으로 고객 54명 정보 유출…금감원에 사고 보고",
-   "s": "프라임경제",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBNmlqZkx6d29IakN4b1d2aXQ5UXRKLXFXdFhta2pyMmJkeGZzQTFwdzhXOU1jc0t6ZzJVa25HcXMtODNwc0ZHUzBvZ2ZiUGgwZG03T3RHUjgyQnhjOHltNGs0RG9DZ0pRVm8tTw?oc=5"
   },
   {
    "t": "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우려",
@@ -75,6 +69,12 @@
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fYV8wU2RocTBlVFFqb3JxQkJ0bFVGVmdIRklwV1FtclFnWmY2Vmw5LV9DdkFZS0lKSENHSWlyRmdxSHlzUkNPQkJGMmJycmxCYlFpQlVQdExrdGc?oc=5"
   },
   {
+   "t": "과학기술인공제회, 서버 보안 취약점 악용 해킹으로 회원 개인정보 유출",
+   "s": "보안뉴스",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11STNaNTVma3hxay1EZC1nTXNsSWlfVXZzYVdqamFZb2h5UlZpeUZpVEtRZFJMczRGUlZGMVZHODJqX01UVXNaODZhYUZ2NlowZmxfRDdzRTJyMk5PV2RQZ2s0Vk1kS3VKMWxV?oc=5"
+  },
+  {
    "t": "다나와 해킹으로 개인정보 유출…사흘째 서비스 중단",
    "s": "전자신문",
    "d": "2026-11-28",
@@ -111,12 +111,6 @@
    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3TW44dmtXbXpkYklPcHJDRkxKdlNXOU85SG92Z1psdzlRQWN3YkN0SnVqcDFtU2tiZnV2RnQ4S24xNjY2VWctZTNaMjhwNEREOVB5Mg?oc=5"
   },
   {
-   "t": "지운 줄 알았던 고객정보가 위탁사에 남았다…일본 KARTE 해킹 피해 추가 확인",
-   "s": "데일리시큐",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UZE9WeS1yN0ZDTFQxN0k0ZURtVkpGRjhjX2xSNXF2VnJYbzd6NW1KWlVobWRhckhaSnBFZ2NJQUhoWUlDbHMwd1pwREdSbE9SSmVTUHJBa0VJbS1MclIxWTFDMzh1Tk1nMGRsSQ?oc=5"
-  },
-  {
    "t": "인터넷우체국에 외부해킹 공격…우본 “11.3만명 개인정보 유출 확인”",
    "s": "아시아투데이",
    "d": "2026-11-28",
@@ -126,7 +120,7 @@
    "t": "삼성증권 해킹 피해 고객 1만2168명…처음 발표보다 47.7% 많아",
    "s": "디지털데일리",
    "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtUmN0Tm5BZHZjWUF3eDNEVHNpeHozcUczckY3OHZmSUNPUUhYVEcwd2JiMTJDeGVRQ3hHT0hHYVRfN3dGMFNWZzhFQUVIdVZxS3k2d2piSTV6OHd0aHZNeTB2d2w?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LeldoZ3l1dWN6OWRPSXFHSmtuYUVZNVFNWFJzdlVPcnVqbE9wZ2lTOUpOTHdQTVhxS1FSQlIwb0llS3VvMlVua0VzS0Yzb0J4cFdVcTkwdHlHUWtJZzBNOWJn?oc=5"
   },
   {
    "t": "인터넷우체국도 해킹 피해...11만여명 개인정보 유출 확인",
@@ -202,9 +196,9 @@
   },
   {
    "t": "인터넷우체국 해킹에 개인정보 유출…하루치만 11만명",
-   "s": "연합뉴스TV",
+   "s": "연합뉴스",
    "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tbzBleERWNDg1RHZQX2hsM2VXX3BxeUlLYkNrUkdkcGU0SkFrMWdWcXAwT0FpdjNHZGZYaWNlRWF4WVozMUV4Z3ltU2ctRlNRLVE4ckJwcTNNZ013VkNZZkFtc0VxNFk?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PQ2VIYWZ0LXJhUkt0LXV4TzFBWWQwZHNFSTAtMVVhQy04elBqMDlhNFpNaUplTS0xNEtnWUsxZDhzOERyVEUzU0ROZFpZbUQtMHZHUXphamxPbFlZUGVLTNIBYEFVX3lxTE9PQ2VIYWZ0LXJhUkt0LXV4TzFBWWQwZHNFSTAtMVVhQy04elBqMDlhNFpNaUplTS0xNEtnWUsxZDhzOERyVEUzU0ROZFpZbUQtMHZHUXphamxPbFlZUGVLTA?oc=5"
   },
   {
    "t": "우체국도 ‘등기우편 수취인 11만여명’ 개인정보 유출···배달장소 변경서비스 통해 해커들 접근",
@@ -213,22 +207,10 @@
    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KdGdOS2hfQnAwd0pJZUEwVk9hQlM1Y3VUQXdNM19ZYlpJRXhFcFA3N2p5TmVXakZCeHYzaGNNS1NDRVM4Uml6ZndWaWFnaFF0OVZjOFoxRDVhd9IBX0FVX3lxTFBrTWxxTW5zTlZZR3BncjhHUXRhd2g0TTBZNjQwaVZDV2pKWDhnZXQ1RDAzZUE1UlhUYzhoQ0hJNE8xSi1Sak5fM2g4d0NXZFl1aDl2NW9VTllPX2c2TEpr?oc=5"
   },
   {
-   "t": "우체국도 해킹으로 개인정보 유출…등기우편 수취인 11만여명",
-   "s": "경향신문",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrTWxxTW5zTlZZR3BncjhHUXRhd2g0TTBZNjQwaVZDV2pKWDhnZXQ1RDAzZUE1UlhUYzhoQ0hJNE8xSi1Sak5fM2g4d0NXZFl1aDl2NW9VTllPX2c2TEpr0gFfQVVfeXFMUGtNbHFNbnNOVllHcGdyOEdRdGF3aDRNMFk2NDBpVkNXakpYOGdldDVEMDNlQTVSWFRjOGhDSEk0TzFKLVJqTl8zaDh3Q1dkWXVoOXY1b1VOWU9fZzZMSms?oc=5"
-  },
-  {
    "t": "75만명 정보 유출 책임 피하지 못했다…동행복권, 5억원 과징금 소송 패소",
    "s": "경기일보",
    "d": "2026-11-28",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RUXpjRzVCb3Qxa3UxSHdaU3E0TmtXWmdTWV9fLW5KWlZ3RVZlbFNiMGFXZ3BFdFNfQU8yNzY1Wm9uNnhpQkYxU01KV3kyVG84aEYtQzZyTTEzczQ?oc=5"
-  },
-  {
-   "t": "\"인터넷우체국도 털렸다\"…하루치만 11만여 명 개인정보 유출",
-   "s": "KBC광주방송",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MZllKeDVudVhieF9uRk1IMlN6NEZmX3hXYmV3d3Q4enV5LTRBcnd5ME16QTFQWWdFemx3M2RyN3NmLWc5VHE1QVdIZGJHUDh5YkZ4UjFueEl2cHUwZjg0Ng?oc=5"
   },
   {
    "t": "‘75만명 정보 유출’ 동행복권 과징금 불복 소송서 패소",
@@ -237,10 +219,28 @@
    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95dEhUTmxKN1VSZ1YyNnBCMmZjaE5qcm1TLUxpYkxOUFJ1Q3d0YlBlRmRMSlFEVkNfX2VIZ25FalhzYmo1c21LUVZSSDlPcXBkb0hPUU9RNE0tMkZSSWZnSVltbXRtSTV1X0E?oc=5"
   },
   {
-   "t": "인터넷우체국 해킹으로 개인정보 유출…하루분량 11만3천여건",
-   "s": "여성신문",
+   "t": "75만명 정보 털린 동행복권…\"막을 수 없었다\" 주장했지만",
+   "s": "한국경제",
    "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kbmZOeHJXb19EM0tEYVFRWjZvVGFzR0NFd3Yza25ZZkNDN3lCalN4ZDJ2ZGRIa2xJeUVWdlRsYk45bHhmQUlFQ1U4QmVsQ0QzVlJwbmhEN3RUNGJMWGsxNk5PS0FxRlF4M1RqU1E3Mndqa03SAXNBVV95cUxPZG5mTnhyV29fRDNLRGFRUVo2b1Rhc0dDRXd2M2tuWWZDQzd5QmpTeGQydmRkSGtsSXlFVnZUbGJOOWx4ZkFJRUNVOEJlbENEM1ZScG5oRDd0VDRiTFhrMTZOT0tBcUZReDNUalNRNzJ3amtN?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wRl9sd21fbkNFb19zSU9LYjNyeG1PcEU3eGFOV3FJbUlqSXgtSGtXTE1ZUjNRSFFzaU5qZEthU0x4Tk9RQXZWNklwQ0txeTFUZ3JBYjhrWmNNZw?oc=5"
+  },
+  {
+   "t": "동행복권 개인정보 75만명 유출…법원, 취소 청구 기각 : 사회",
+   "s": "재경일보",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fcGliOGVRaEluSndnaUpIUjRoUGVxMVoyWFZiR1prRHR1N0dhVjJKOEp0OF9LREFDMlJNY3ZmZFV2Tlg0b1N0akNkZw?oc=5"
+  },
+  {
+   "t": "인터넷우체국 해킹에 등기우편 고객 개인정보 유출…하루치만 11만3천여명",
+   "s": "경기일보",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44SXlvRzBBcG9nSmNaUDBNQ21FWW84Mjk0SGwwVEJwS0FrR055V3Y3eGZ1c25PSEN0clRUYUhGcWFyZlJJRmRvS1JpZTd5TW0xc0h0UmdJXzZUVHM?oc=5"
+  },
+  {
+   "t": "75만명 개인정보 유출 '동행복권'…법원 \"5억원 과징금 적법\"",
+   "s": "연합뉴스",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzdUxxdkhjMzZCVi1KNWZlT1ZMNGxfUG1HVHE2S05Qc0VFLXBRanc1VG00LWMxX1NxZmJNTC0tMHNCV2Z6WVB0dzEyMXNtVEluS21mXzZjTkRWNHfSAWBBVV95cUxOdE9OcGRRbUpPZklHTDVHelRIdUVOM3VndU5KOTNQQ0tsTUVNMk80WUc5enl2VG5DYk11Ul9tSUtUMjJxZU5ZYk9sZWpleW9zOWR1UnBPVFhvcGVadDhjcWM?oc=5"
   }
  ]
 }

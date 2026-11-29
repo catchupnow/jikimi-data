@@ -1,7 +1,13 @@
 {
- "updated": "2026-11-29T09:07:55.287Z",
+ "updated": "2026-11-29T13:22:32.518Z",
  "count": 40,
  "items": [
+  {
+   "t": "인터넷우체국 해킹 공격…약 11만명 개인정보 유출",
+   "s": "JTBC",
+   "d": "2026-11-29",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NODJjOEp0UUpTb1VCMUtRdUJ5bzR1VW1jRVVNS0hPNnMxTVdBMjd5Rk9iY1gwUDlVYmR3NzhVU0I0Tm5rWm5lc05mTDc1M2Z6OWc?oc=5"
+  },
   {
    "t": "인터넷우체국 해킹으로 개인정보 유출…하루치만 11만 명 넘어",
    "s": "동아일보",
@@ -18,19 +24,13 @@
    "t": "인터넷우체국 해킹에 개인정보 유출…하루치만 11만명 넘어",
    "s": "IT조선",
    "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZLVl5QTBhRHJ6LTM2akhiZmtRbmxVbVpVOGdHUV8xNG1xbmRLckhqUWpBU3FJa0hUVy1WVU9GdFBsOFhrd0Ric1RNQ0V4bDc5azhBMVlxZWd2bWRzNnUtcUxIWXVFQ0VQLUV3Um42dXjSAXRBVV95cUxQYU1MNVhBOWtQY1hfeXlzdWlRdGtaeU5YQXFzcnR3bkpSOW5TTDRfdjN6WUJJNkgwRW5YYnY1YlNRNkl6Nl9kVmQtUkNVaW9Fdkdwd2Q2LXZyWFRyczFOd2JrcjZNNmM1d1Q2eGZhbXFUd0tOSQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhTUw1WEE5a1BjWF95eXN1aVF0a1p5TlhBcXNydHduSlI5blNMNF92M3pZQkk2SDBFblhidjViU1E2SXo2X2RWZC1SQ1Vpb0V2R3B3ZDYtdnJYVHJzMU53YmtyNk02YzV3VDZ4ZmFtcVR3S05J0gF0QVVfeXFMUGFNTDVYQTlrUGNYX3l5c3VpUXRrWnlOWEFxc3J0d25KUjluU0w0X3YzellCSTZIMEVuWGJ2NWJTUTZJejZfZFZkLVJDVWlvRXZHcHdkNi12clhUcnMxTndia3I2TTZjNXdUNnhmYW1xVHdLTkk?oc=5"
   },
   {
    "t": "쿠팡 사태 1년, 과징금이 능사가 아니었다…개인정보 ‘전방위’ 유출",
    "s": "글로벌이코노믹",
    "d": "2026-11-29",
    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHlBVm9zbjlveU1uNlY0Z01xOE41MDcwdk1PYzFkMXBiOGNKTTlvUmM2Tmt5aUxub0IwX0x3dlBjTERiY2Z6a19xcGtWTFQyVkJoWEFLU21ocXhHSzlDQUlKTkJmcGw1MktiR1RHeXBLZGpERW42N1hLSURidXdBa2F4N25Eb1ZmMFZB?oc=5"
-  },
-  {
-   "t": "인터넷우체국 해킹 11만명 개인정보 유출…타깃 피싱 범죄 주의보",
-   "s": "공정뉴스",
-   "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVTnpHbzdjZHFJY2FHNjV5LXJ5RExBck9ld3dmNVlxQW9teG1hNDQ0UF93bWRrb2liejFwc25JZGVZU09wcUtuUjFFcnNKM3RHelFWNVU4NnhJN0F1dDVMNG83ZzNqSURY?oc=5"
   },
   {
    "t": "인터넷우체국 해킹…등기우편 고객 정보 11만명 이상 유출",
@@ -69,6 +69,12 @@
    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCdkRDdXNFeWpPVk92UDd1anN2R1JtaHhFamdCQjlFTHRleE1LY09lc1hRTWNpN1QxSVVoNVJUam45bnhCWVFQM1hVZWlpeHI2NDNOTQ?oc=5"
   },
   {
+   "t": "수협은행 해킹으로 고객 54명 정보 유출…금감원에 사고 보고",
+   "s": "프라임경제",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBNmlqZkx6d29IakN4b1d2aXQ5UXRKLXFXdFhta2pyMmJkeGZzQTFwdzhXOU1jc0t6ZzJVa25HcXMtODNwc0ZHUzBvZ2ZiUGgwZG03T3RHUjgyQnhjOHltNGs0RG9DZ0pRVm8tTw?oc=5"
+  },
+  {
    "t": "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우려",
    "s": "MBC 뉴스",
    "d": "2026-11-28",
@@ -79,12 +85,6 @@
    "s": "문화일보",
    "d": "2026-11-28",
    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9saEpPX19lVWRFMTUwQnN2ZXB1Qm1FaGxaTkNiSjl1VXZfbUNJY0ZPNzFfV2h6dWdWSk5tMEhFbGtxRUVWVXExdlU0VmxTVncy?oc=5"
-  },
-  {
-   "t": "개인정보 유출 신고 10개월 만에 1,019건…지난해 연간 규모의 2.3배",
-   "s": "뉴스피릿",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcGJQeU1HQ2JYdU9GQ2V4dFp5cDZHM2hETGpHTlQ0TW9SQ2VZNlVIekJyOHEzOUpObDB5UHpxb1VLMlJUUG03SWUwWXBueWRkNzdiT0hoZzdiUGVKZ3FhZVh2b0lXZlBWcEF3?oc=5"
   },
   {
    "t": "‘개인정보 유출’ 로또 운영사 동행복권, 5억원 과징금 소송 1심 패소",
@@ -141,28 +141,10 @@
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53U1pvRHlwUklNbk9iQ2hZZWQtU1FWWEhXTTNyMzR5bTVoVzJoTTByLXlIZE5VRklMYUZiYURibFhqU21xVlllX2xhanQ1c3U0RDdDQlN2eGFwenJYRDFsdkRNSXgyYXfSAWtBVV95cUxQbzZjNVV1V2EyNHFzRGlRNWJhYy1SQlFHQWZib1FDNVZqNmZxNnhPVzltV09nY3laWWpLdE9KRlFqTUhIOEdUNWw0MW9tUHFfQURjVThvUF9HYWxSSkR6Y2JuXzVjNWxSWExNcw?oc=5"
   },
   {
-   "t": "인터넷우체국 해킹 공격…약 11만명 개인정보 유출",
-   "s": "JTBC",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3TW44dmtXbXpkYklPcHJDRkxKdlNXOU85SG92Z1psdzlRQWN3YkN0SnVqcDFtU2tiZnV2RnQ4S24xNjY2VWctZTNaMjhwNEREOVB5Mg?oc=5"
-  },
-  {
-   "t": "지운 줄 알았던 고객정보가 위탁사에 남았다…일본 KARTE 해킹 피해 추가 확인",
-   "s": "데일리시큐",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UZE9WeS1yN0ZDTFQxN0k0ZURtVkpGRjhjX2xSNXF2VnJYbzd6NW1KWlVobWRhckhaSnBFZ2NJQUhoWUlDbHMwd1pwREdSbE9SSmVTUHJBa0VJbS1MclIxWTFDMzh1Tk1nMGRsSQ?oc=5"
-  },
-  {
    "t": "인터넷우체국에 외부해킹 공격…우본 “11.3만명 개인정보 유출 확인”",
    "s": "아시아투데이",
    "d": "2026-11-28",
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1ekMxdFFLbk1lYW9VMG5zeW1VNVBXS2JXX0hJYmcwUGNXWGVUZW5lbUhmY1dYcDRXdHpQeFNoX1JYTXc4V3NVWjc1akpqU1ZDTFZFeHJ6SEtoRktGa0tHSUlheFlzZUJpaXdOZ3dR?oc=5"
-  },
-  {
-   "t": "삼성증권 해킹 피해 고객 1만2168명…처음 발표보다 47.7% 많아",
-   "s": "디지털데일리",
-   "d": "2026-11-28",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LeldoZ3l1dWN6OWRPSXFHSmtuYUVZNVFNWFJzdlVPcnVqbE9wZ2lTOUpOTHdQTVhxS1FSQlIwb0llS3VvMlVua0VzS0Yzb0J4cFdVcTkwdHlHUWtJZzBNOWJn?oc=5"
   },
   {
    "t": "인터넷우체국도 해킹 피해...11만여명 개인정보 유출 확인",
@@ -241,6 +223,24 @@
    "s": "경향신문",
    "d": "2026-11-28",
    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KdGdOS2hfQnAwd0pJZUEwVk9hQlM1Y3VUQXdNM19ZYlpJRXhFcFA3N2p5TmVXakZCeHYzaGNNS1NDRVM4Uml6ZndWaWFnaFF0OVZjOFoxRDVhd9IBX0FVX3lxTFBrTWxxTW5zTlZZR3BncjhHUXRhd2g0TTBZNjQwaVZDV2pKWDhnZXQ1RDAzZUE1UlhUYzhoQ0hJNE8xSi1Sak5fM2g4d0NXZFl1aDl2NW9VTllPX2c2TEpr?oc=5"
+  },
+  {
+   "t": "우체국도 해킹으로 개인정보 유출…등기우편 수취인 11만여명",
+   "s": "경향신문",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrTWxxTW5zTlZZR3BncjhHUXRhd2g0TTBZNjQwaVZDV2pKWDhnZXQ1RDAzZUE1UlhUYzhoQ0hJNE8xSi1Sak5fM2g4d0NXZFl1aDl2NW9VTllPX2c2TEpr0gFfQVVfeXFMUGtNbHFNbnNOVllHcGdyOEdRdGF3aDRNMFk2NDBpVkNXakpYOGdldDVEMDNlQTVSWFRjOGhDSEk0TzFKLVJqTl8zaDh3Q1dkWXVoOXY1b1VOWU9fZzZMSms?oc=5"
+  },
+  {
+   "t": "75만명 정보 유출 책임 피하지 못했다…동행복권, 5억원 과징금 소송 패소",
+   "s": "경기일보",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RUXpjRzVCb3Qxa3UxSHdaU3E0TmtXWmdTWV9fLW5KWlZ3RVZlbFNiMGFXZ3BFdFNfQU8yNzY1Wm9uNnhpQkYxU01KV3kyVG84aEYtQzZyTTEzczQ?oc=5"
+  },
+  {
+   "t": "\"인터넷우체국도 털렸다\"…하루치만 11만여 명 개인정보 유출",
+   "s": "KBC광주방송",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MZllKeDVudVhieF9uRk1IMlN6NEZmX3hXYmV3d3Q4enV5LTRBcnd5ME16QTFQWWdFemx3M2RyN3NmLWc5VHE1QVdIZGJHUDh5YkZ4UjFueEl2cHUwZjg0Ng?oc=5"
   }
  ]
 }

@@ -1,24 +1,60 @@
 {
- "updated": "2026-11-30T01:43:28.908Z",
+ "updated": "2026-11-30T05:34:00.500Z",
  "count": 40,
  "items": [
+  {
+   "t": "한국거래소, 상장공시시스템 해킹에 138명 정보 유출...금투협까지 공격 표적",
+   "s": "녹색경제신문",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSzdyT2N2MmplU2l6MF9yVnVDNEtpU21KVUhDcTNzZGhFbF9laGo1VjVVWUZjUFJMdWItSXJiX3hsbWFYaU9qTk5kRXdUdTZ0dkQ5T1VNekpqNXpJRXJzdi1zT1BXMmdM?oc=5"
+  },
+  {
+   "t": "쿠팡 대규모 유출사태 1년 지났지만…공공·민간 구분없이 개인정보 ‘줄줄’",
+   "s": "에너지경제신문",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GYl8tczNwTDA5cXVwWkNTU0tfSzVYNjF3Wl9PZHFHVUkzWVBzSDA5NjZsQkNuYjlTT2o5Ym52UENNNnNMSTc2U2dNT05PU2c0bndFd2szQ1U5ODItcEcyTDU4WQ?oc=5"
+  },
+  {
+   "t": "[금융의 호랑이 성적표편] 정상호 롯데카드 대표, 297만명 정보유출 후 또 과징금…MBK세 번째 매각 추진 속 성적표는",
+   "s": "뉴스워커",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wM2Y3NVdpeGJUVWhkemdCRzltY3ppNWh1QVFjRUlsblVaN1lMbWJ5eXNrcHJjTXE1LUxSSzFzYU9hOGRURmpYQWZ5TDZ4YVhLZXlLLURsZjMwQnZzeEZvYW5jZ290cWZVazVPX1lnSjDSAXRBVV95cUxPSTMzTnhucUx4Qm9jTmZuUEotMEJkcHF4aGpldk9RZzd6WFFxSkFCd1JwVkdETlQwN3hSYUN6dkhscm1lRW1WWVRHYk9sMDJPR1h3TTdWVHcyNzIyNldIbjZRQ25WVDhBUk95Rm85RWxKMmhfaQ?oc=5"
+  },
+  {
+   "t": "온라인 사진 인화 브랜드 ‘퍼블로그’서 개인정보 유출 사고",
+   "s": "보안뉴스",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LcW4waEJFbnoyUUxCRlRVYzYzZ1ktZnM3T3prN2Y5RXZFYUpyR0hKNWNfMS16STdjVWU1MHZJZG5ZdEdqcWxfanV6YTJKUmJ1RGFLc2d3VllFd003WGxWSERSSXlERFItM29n?oc=5"
+  },
+  {
+   "t": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
+   "s": "보안뉴스",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiODd0MHZnMkV4UXdxX3NzcE44aWtJdGJLSk4tRkZscFVNTENidjBvWktmRTQ4eGZ5cjg1c3dQTDI3alVfWXl2VEY3Ujc4RzY5X1pDR2FFa1l1Z1B3OFlHZ0hjeko2eVFqT05R?oc=5"
+  },
+  {
+   "t": "한국거래소, 상장공시시스템 뚫려 138명 개인정보 유출",
+   "s": "보안뉴스",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mbEJPR1BEeXF3U0lBYUhOeXphdlpSU016M1BGX1NXY2p6bGtNNUkxZjRyV0xnaV9ELTc3bmo0ZW9jX1otX3MzRUo1bXYyaU45NDhRVkl2VzNQSTM1LWVNSmdMOUZDQk12Ni1N?oc=5"
+  },
+  {
+   "t": "한국거래소 상장공시시스템 해킹…138명 개인정보 유출",
+   "s": "스페셜타임스",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51QWxmZFJyS1B3OVhJTmhZOXVKSkJ6Z0hPeVhjVlVOYTU3VmZCWHhvQkJsRExEUU00MUlQbm9xS2hCeWhCMXItY0hDRnlTUW1RSXZTUElKNEdwM3F1b29UZmhISXhoaFQtU1FobFlZRHozMDQ?oc=5"
+  },
+  {
+   "t": "한국거래소 공시시스템 해킹…138명 개인정보 유출",
+   "s": "미디어스",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41X2ZsMnYyNWFfb1BhaFBra0MxVS1GeGJWeXlZQlpKS09NOHRwLTVjOXptSzdIT2o2d2hMZ3ZiLWVpSk9tUFMzb0pfMWhKUGR2MDNlUTE1TncwSEJyVzZpTVpLR1NrN29tckVnNNIBcEFVX3lxTFBsMUozWmdjZ1AwcG42Z1lJUHhtUmlWU3g3UTFndG1fQjdCNHpOaWxrZUZpVHBmWEFaanliVG5DS0djeXdVeGY0MHpiVXQtTUczaF90d1RnTHpGblZ0R0xHU0VMQl9zTEFZMXBidXJHYWk?oc=5"
+  },
   {
    "t": "KT스카이라이프, 고객 7만여명 개인정보 유출",
    "s": "비즈워치",
    "d": "2026-11-30",
    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LajI3TVJMTFBBT0NsU2d5c0ZzWkYycDlTR2taSnQ5ZkhTSmxPejhDN3NlWHRmUHRtZnFkU1Via2syalhNMWhhc092Z3VKM1N0Um5NanFaczRqbkRzQVdmdkE2UTRCRmZ1UkE?oc=5"
-  },
-  {
-   "t": "한국거래소 상장공시시스템 해킹…138명 개인정보 유출",
-   "s": "뉴스21 통신",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMl9rZVJHM05RNkVaOXBWY0tETFV4VXdSWTBUNlo4a09QcVBGVF9vWTNoTkJrYTh3ZnVvS3J5QkVhYWs3NnhfbFlRWXNaSERYUVQ1S193?oc=5"
-  },
-  {
-   "t": "한국거래소도 해킹, 상장공시시스템서 138명 개인정보 유출",
-   "s": "비즈워치",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VdzJTSFFucTQ3dzdVWGQ1WDJkWDhsOEZaUU9VOWhFbTk0ZGJWUVE0Z0xzQ0pPNXVrOFM0cXVGcFRibk43RjNUS1ZjWWZ3MHI3NVRFeEpXRm9fOHJMNzBXSXFQR1dXSS1LUFE?oc=5"
   },
   {
    "t": "거래소 상장공시시스템 해킹 피해…138명 개인정보 유출(종합)",
@@ -27,28 +63,10 @@
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZEdyLURheld6TUhVY01MMVIzekh4aVl6X1dFS3gySkx2aVdOTk1aSjhFT2x6WEFGNTVSMUVPZ0hOVklXUDAzenpVWXJ4R19ZdFd6TjM5RmRTNVnSAWBBVV95cUxOMGF0N1BIRm01NHIwQ2pOaEVUVHlSMmJFVVc5Zll6azAzYXpodFk1OFFXZ2x0enlQWW10cG5lUldFUTAtOWUyZFVCQ0FUVGFfU1p6WUJvOE5adkNxZWZWYjU?oc=5"
   },
   {
-   "t": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 전체 | 카드/한컷 | 멀티미디어",
+   "t": "개인정보 유출 급증, 긴급대응·현장 점검 강화 - 카드/한컷 | 멀티미디어",
    "s": "대한민국 정책브리핑",
    "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ENkpsLVlFcXFVaXJZOGtHbDdFcWo1TzVsYUx2MTIycE5UQzFueHVNckxES1pzNkhfZjg1U3hscW9uQmQ1eWo5ajM4NnpnUU83RzlLYk5RcmNKcWNLOGJNYkQwZWZOMHFXRmRuRE5n?oc=5"
-  },
-  {
-   "t": "한국거래소도 뚫렸다…138명 개인정보 유출",
-   "s": "신아일보",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HQm5VdFY0bndfR1NkQl9BaDJwcGdHbjJVcG00ekxKVVRVQnZsQUs4aHNrSVVaVDl0eXgtbGFCcmhnbmNrd25kRk9saWpPcnVxbmpYYkYxUWZjVGhVbzJNQjhuNkVaVUx1YkhiQ0syN2Y?oc=5"
-  },
-  {
-   "t": "한국거래소 상장공시시스템 뚫렸다…개인정보 138명 유출",
-   "s": "티제이비",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4MkJVOVlkZFpaVjJwdUJPNVBKN3Z2aVBYWFR5b1B0OWxDc19ORXhWeEJkczcyV3VENnlBZk43ZmU1S1JoZnBwR0dUVFdwdGZRZlBIemNBWVQ4Sno0?oc=5"
-  },
-  {
-   "t": "[속보] 한국거래소 상장공시시스템 해킹…138명 개인정보 유출",
-   "s": "경기일보",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84czdDbXdHRlJpQ09tRlRJWDNHeHFqVkVoMWZSUHR0SXFPZldmamItNUQwVWZ1cFJSTVhtbC0zQ09ZSXpSRHh4NU84V3JpNXJwN1pLYlMwbnlxbUU?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmZtYTVnU240NW5wWnZ5bnlTd3VvTXlteGJNdnhTY09nNWlNUHZyeXpWYm1yZEhQYmNPQ1g5RUhZYkJtbkFYUm1aSjJUOHRiOFQzZWJVMnhlRWdZYkI1VVZydWNhbXhjMTNtZV9VNnhUbTRWRl9TOGlLLWJvRTNSUDFfTFJyR21KODBJ?oc=5"
   },
   {
    "t": "한국거래소 공시시스템도 뚫려…개인정보 138건 유출",
@@ -69,22 +87,10 @@
    "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fd0Y5dXBMd0EwRXBYaE96SmdmanhDYjdhY25FdThpSE5EMWl0ejJiQy1XNnZnMXBiQkFFTDNWcjFjR0tHQVh2ZUVaa2ppSVVvb2N5OVpQVHJRYVI2?oc=5"
   },
   {
-   "t": "한국거래소 상장공시시스템 해킹…개인정보 138건 유출",
-   "s": "브릿지경제",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42dW1ENWEwcjlLVXpLOXNTT1RweER6d0hVT1BsdGNhdzRzUmNqbHJsbU1VaFh6bkxzNXkzdUZNaUtKdElPc2FwU2tCZ1o0UEREdGkwdE5qNUhVdw?oc=5"
-  },
-  {
    "t": "“거래소도 뚫렸다”…한국거래소, 138명 개인정보 유출",
    "s": "디지털데일리",
    "d": "2026-11-30",
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LRGx2Nm9KUDUzVm5SRzBRWXRPelVsM0NYX0F5TDlsOXdObExBYWpsSDVib09Dakk0d0ZBbXg3VUFVbm9JeHBwSm5BU1VRNmJHQ2M4WjRBYlY3dGJLZlZsZExhN0Y?oc=5"
-  },
-  {
-   "t": "자본시장 인프라 뚫렸다…거래소 공시시스템 해킹에 138명 정보 유출(상보)",
-   "s": "연합인포맥스",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAteGpmd2x3UHRvTkpVTm5Oa1VGaTB5SWNKcEdXcmdKeVBnQ2RQbmhtWVIxbl9wdWxUbnAzdFdrNkNDMmxUbnpaS20zYnF3V0E2bWtmMExNMlJHTGFLTy1kSi1PSTlJYklNVy1KcHpxRDc?oc=5"
   },
   {
    "t": "우정사업본부, 해킹 공격에 최소 11만명 개인정보 유출",
@@ -99,16 +105,10 @@
    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mdjdDWkNPOWxUejNXWHdMckhpcXNrTkN5bkZfc2xjd2Nsbzk0elIyLXBZT0dsTnNHUE92SHdMSU5XTVFNdG5iME1qMXZYcWdaV09faFVqdHN4UQ?oc=5"
   },
   {
-   "t": "美 대입시험 SAT 주관기관 AI 추정 해킹…“일부 개인정보 유출”",
-   "s": "동아일보",
+   "t": "美 SAT 운영기관 해킹…AI 활용 공격에 개인정보 유출",
+   "s": "전자신문",
    "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43X0FCeTVVRGx5d3M2SDVFd2FuYzlTcmJOaENRV21VUWZLQmxtM3o1TjdUNm5hWXVJbGJPUUJKNXVRcHRDcXg4M01sLUxiYnRhYnMyalEzc0RlS3owZUVHZnpyQzZXWnJsYjQ0WV9ES25FcFHSAWZBVV95cUxPT002NlFyUnVtdGJ1cmtVa2c0S1JDVzZEdjFSWXdYdnhheU9mZjNpUHFfaWhuaDFmamdPMlpLbmFzMzVhb3lqOTBuTldjNWkwZnlQcEs5aHkzQTJWbmVtSFJlWkRQOGc?oc=5"
-  },
-  {
-   "t": "쿠팡 개인정보 유출 1년, 여전한 ‘쿠팡 공화국’…그래도 끝까지 책임 추궁하는 시민들",
-   "s": "경향신문",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yZ0lUaC1Ld3N2ZWtKTENBRFdTY0IxOXJPWU9Fa1I4OVVwdC0yemZnY20wVjdFVUpWNjVQazhZZFVUUGl3UkttSFBDWlZTdWlGTzRfRGlCOEY1QdIBX0FVX3lxTE0weDVmamw5QzVLSWI3MUxndXFyM1V0RzZTZGVHTzJMaXNNMHhCdU0yUGNyX29QU2JoV1c2VTZ5QVVqNjZHd2FvQ2paMTFRV3plUHVsa0FEV3FiNmduUkRJ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBidFJWMmxLYzZVVTRhWkVqYVpTOFVic0NielJQZXRkMUZFQkU2YzhvUGFHNVpyT1FNTjMzdlEtWFJ1ZUhKYTdZRy1vSTZzZw?oc=5"
   },
   {
    "t": "인터넷우체국 해킹 공격 받아 고객 11만명 개인 정보 털렸다",
@@ -129,12 +129,6 @@
    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41QkFOMWlvRzd6RlluSmhYQU1CcFE0ZWc2S1NYbGNLNzdfVDNEY0l6VjZQSnhPOGRaVmxaV2Y0YzVtV3UtX29fdVptV1V3MC1zSEZ3Y9IBVEFVX3lxTE41QkFOMWlvRzd6RlluSmhYQU1CcFE0ZWc2S1NYbGNLNzdfVDNEY0l6VjZQSnhPOGRaVmxaV2Y0YzVtV3UtX29fdVptV1V3MC1zSEZ3Yw?oc=5"
   },
   {
-   "t": "차규근 \"한전 개인정보 암호화에도 평문 유출…보안 점검해야\"",
-   "s": "서울경제TV",
-   "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAteXVwZ3c5aGhVbHcyZFh4LWUwWmt3dXNPRm1pTGdNalZlZk9FUmhtTXdTRkNyb2QwSkRpbUZuZjA5M2p6aUI3bXN5SzB3R0txZ3Q4akhOeXM5bzJoeUpicDY4TEk?oc=5"
-  },
-  {
    "t": "우체국 인터넷우체국 해킹…등기우편 고객정보 11만명 유출",
    "s": "정보통신신문",
    "d": "2026-11-29",
@@ -147,13 +141,13 @@
    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nM2Z1X2pLNjJVZDc1M205QVNIS0w0NGtESlZnMURidFlrQ0J5dGRoOVM1dUF6M0FmeHdMclB5a0tidWx4OTBaMURQTUhONjZ4OFE0aldxRXFtSmp0M1p3NVVn?oc=5"
   },
   {
-   "t": "다나와 해킹으로 회원 개인정보 유출…서비스 순차 재개",
-   "s": "IT조선",
+   "t": "인터넷우체국 개인정보 털렸다...하루치만 11만명 넘게 유출",
+   "s": "조선일보",
    "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PdXdzakdIa0sxNlo4RVpFaGEwU1Z1QU55bGM3WmtpX21BVnJVTF9VZGw1T0MwUGs0M2l0NG9oWUpCSHQwSTJVOGh0MlFMZ2dIM0RubHpmUFBEQ3FvWHFBME1Jclc0V0pxbVhLMGwyRlHSAXRBVV95cUxOemRrendnNTh1aVhYTHh5c3lNMzJ2dWpsMXpsMGZ5WTQ5Qlo0VTJvSDduenJGbndKUXdoMnVrc0k4TWw1Qm9FQVN0blgwQzd4ektaeGxkWHZ1WjRFMmtUOHkyRnBnZG5pSHBvNk9hdHFzSXFNZQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa1JQMy1vbDhFRWQ4dVdtc3hMSy1zSVFNOWJGTmJ6UFNlaGxqQWVESlU1WGxNVjY4QkRJNUF6M2FPejlod2xRVHlKVnNkelg3b1BjYXNiOWdjNjNSUFZGQnpkYVEyZEpKakZyYkdvZHZjcDEzaWFyMmt0Z2FVNUwtRmxKYw?oc=5"
   },
   {
-   "t": "사흘간 먹통 된 다나와…\"해킹에 개인정보 유출\" - 머니투데이",
+   "t": "사흘간 먹통 된 다나와…\"해킹에 개인정보 유출\"",
    "s": "머니투데이",
    "d": "2026-11-29",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aekF1VEVWNHl4SDBHdGM0Q1RhU09kWTF6MmJNVGd2WEw4d2otWl9uc1ZCdVFYMGNDNXNkbkZwdE9JNTRNVHZpUnY5cmU2T1I0REpVWVpJZkFJbTgzUkFCbVFydWR0TzjSAWxBVV95cUxQZUwyODFfR1RYSWozRGJaVU43VXpjQVEyT2lOcUlfbDYtRVQ1U3ZSX0xUZE5ONEpJWUtDQzJVNm9EN2prcmhuQTZuc1Zyb0pOcllaYUJYc3RzcmdvVmVieWEweHgwbzhyMExocTg?oc=5"
@@ -165,10 +159,10 @@
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVhNYUhoRlRBSGRqVXBLNFpFekRPaVRIVjNmMDdmVlJrQmVLVlZlNVZRNkN1TTZja2h6cG9qUzhlZVg4OWhTXy0yaEMtckxURkFMTk1MN2hBR0FoQ1d3TDUtYnhLcDBEcHB3WVM1aHBUc3ZSVF9jX25nT3luaDFKSUl5MA?oc=5"
   },
   {
-   "t": "원주 단구지구 개인정보 유출 논란 재점화⋯행정사무조사 채택 여부 주목",
-   "s": "강원일보",
+   "t": "SK플래닛, 고객 이름·전화번호·쿠폰번호 유출…“피해 전액 보상”",
+   "s": "쿠키뉴스",
    "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SRGEtOFNUeFI0Y3BJWTNfeVpEYkR4cGlvZUN4QUhRVlFYTzluVTdYR01hdS1LaUViR2ptMGZXOHg1WFl5dHF6UGx0T3lGM2RiU2FuVUxBY1JMLTg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tdU04aVFmRTA5TjdVcnN0NWZqN0k0LThVMHkyS0g0NjBrSDVXQzVQUS1Iay1wdGVBMzBzTm5hNUdleHhFTXJyRUY1LTZaRnBrMVRlTU84YndNZjlvMm9mdEI1dw?oc=5"
   },
   {
    "t": "인터넷우체국 해킹에 개인정보 유출…하루치만 11만명 넘어",
@@ -183,12 +177,6 @@
    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42bzhIbGN6SWFwZ0pPZHZqbzdGM0FrRzdHcnlFb0lYcWFPYUE1UTQtdGZ3XzhvNzZ0X0RoWFVTeHdjWGc0MkJwU1lZZEJYSlJXbDdJMDdId0FiRGZHVnk1THZhOA?oc=5"
   },
   {
-   "t": "우체국도 뚫렸다…등기우편 수취인 11만명 개인정보 유출",
-   "s": "한국경제",
-   "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPRDdCTW9TQlBzcV82a0JQMS1oM1BOcVlGUlNfNnB3UVBlcTFwREVpQlllZU5JM3FSUzJ1dXNlYk1TZVZfZGtlQjlZbGtJbWVMWG5DVXU0bFBjQQ?oc=5"
-  },
-  {
    "t": "쿠팡 사태 1년, 과징금이 능사가 아니었다…개인정보 ‘전방위’ 유출",
    "s": "글로벌이코노믹",
    "d": "2026-11-29",
@@ -196,27 +184,15 @@
   },
   {
    "t": "순창군립도서관 해킹으로 개인정보 유출…관리시스템 일시 중단",
-   "s": "매일경제 마켓",
+   "s": "연합뉴스",
    "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVSXdoV1hKR0dOQi1tc2ZrVkp3M0ZpOVJ4UkFUaDc0ZlZrcm5ZY0hQSms2d25VcEVJNlY2c21tNGxYQkhWd19sbEkyMG1aejFHNEE?oc=5"
-  },
-  {
-   "t": "인터넷우체국 해킹 11만명 개인정보 유출…타깃 피싱 범죄 주의보",
-   "s": "공정뉴스",
-   "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVTnpHbzdjZHFJY2FHNjV5LXJ5RExBck9ld3dmNVlxQW9teG1hNDQ0UF93bWRrb2liejFwc25JZGVZU09wcUtuUjFFcnNKM3RHelFWNVU4NnhJN0F1dDVMNG83ZzNqSURY?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFZKZldGQUktTmhMN1pyZTBUREF0OWk5enhlMUxySzVLS2tDNEpHMHU2YmZ1eVBqQUFzS2xVWktqSS04M3pCU25qX055MzlNU1NVeHNLMGhyM2vSAWBBVV95cUxQTndLdTAyWXJHbVpNS3RmZE9QcjZhWklMc1lZTGVBdUY2RDNqYmpFUERrckRwdGY5M19xb01fSXhXT3gxdUJnVHF2U1NBaFhUZWhJWlpfZGRBZEI2T3Q1eFQ?oc=5"
   },
   {
    "t": "인터넷우체국 해킹…등기우편 고객 정보 11만명 이상 유출",
    "s": "KBS 뉴스",
    "d": "2026-11-29",
    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNzR4aXh1S0t2eV9POG9QdEw3Slh5clJ3MFE4OHhhbW1wTlF3bGpmcEJyOVhzRjN6M0JQTVBiZ0RLSGVEMDlhdy1DUmJSajZoQVRoR0tGY3FDaFBsdjBmaWMtUUdOUQ?oc=5"
-  },
-  {
-   "t": "비밀·개인정보 유출 등 3개 비위 최소 '감봉'…기관장까지 문책 대상, 정보화 용역 계약서도 다시 볼 때",
-   "s": "조달경제신문",
-   "d": "2026-11-29",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwYjV5UFhBSmN0SHJhQV9TYUxNQlhOY2VYSWJ3LUU1TkZUUkpoZlFBNV91MDR1LVRIME9qVmU0dG9iRWdhQjlyUjB6ZWU4bUZEQTc3Z0pmVEh4U1hLT3JubUNBTUhnb0lqNTRaVzRn?oc=5"
   },
   {
    "t": "우리은행, 고객정보 유출 공식 사과…“개인정보보호 체계 전면 강화”",
@@ -231,6 +207,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fS0ZBU0hRRl9IQWpWbGdfalItUERaVVR0eENBOW9oT2JlT2xOVkhmUGRqekFHM3dCY05ZRTRONnRZNTlWeFBlZ3EwNkdqX3UwTlJQcnpEcUwwS0VPZFh6d2ZCTFBsdHIxcUNwUg?oc=5"
   },
   {
+   "t": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인",
+   "s": "데일리시큐",
+   "d": "2026-11-29",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4WlQxWFpCa2lFYlhlQTBGUEUxenJQRHJ3b2hxdkpOWmRmMnJZV3BIQXlRc3ZMMXpUWlVKdDljZlR1UHpNaVpOUkdCb2ppRVgwc09Cczdxa2Q4eHFpVFBnVXVMTXVvZDVFS00zeQ?oc=5"
+  },
+  {
    "t": "인터넷우체국 해킹에 고객 개인정보 유출…하루치만 11만명",
    "s": "전자신문",
    "d": "2026-11-28",
@@ -241,6 +223,24 @@
    "s": "한겨레",
    "d": "2026-11-28",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3eEo0bUtmVk5HaVNtQUcxZkV0aXZnZXA1Y1RQbllKdWRiWXVBTW5TNm9Lby0yeU9BNXExRUNwa2tNY3dBa1EwSkVEV0t6Q0ZiOFRtNEFDQzZ1WUtGeVNQUW0yamt6bHdEcWNHVXFHU0tzQQ?oc=5"
+  },
+  {
+   "t": "‘또 해킹’ 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출",
+   "s": "JTBC",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCdkRDdXNFeWpPVk92UDd1anN2R1JtaHhFamdCQjlFTHRleE1LY09lc1hRTWNpN1QxSVVoNVJUam45bnhCWVFQM1hVZWlpeHI2NDNOTQ?oc=5"
+  },
+  {
+   "t": "수협은행 해킹으로 고객 54명 정보 유출…금감원에 사고 보고",
+   "s": "프라임경제",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5WnctYjB5WW9RWXpxTnVVRnBOa0R5ZHViem9QQ1I0a2R0OTBmRE5PSFFmb1ZXa3lQNGFyWmhjMGNWcUhBYTNBb0N0a2p6cXg0ZW1xZTBOVFdVelI4aVlhUm9NWQ?oc=5"
+  },
+  {
+   "t": "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우려",
+   "s": "MBC 뉴스",
+   "d": "2026-11-28",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OT2dxS3FFdFJKR29PRGhzN09Jd3J0Z2dKQmozLUthMVUwUXJvR0g4NU1nS1lnaUN3X3lXdDd0bnRRUzcwRjdHYkFiSmRmdkJyX1gyVlM5bHpvUW9abk50VFFWUnYxZnFkbGJwb2dOOWljbVktSERHQdIBeEFVX3lxTE1QeUNWQWNVb3hocFNlOEZ5STlwUDZfT0ZoRzlUYkFQQ01oUkNPTk5icXM4ZUo5YkRpdmpnYXBvX0dMeXN0VDdrZDgyaTFqUUJDWFFiQ0lPNlFRX21FS0tDTHFGM1pRMHU4QWVTbVNaNkNIRVVfRnJIaw?oc=5"
   }
  ]
 }

@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-01T14:26:39.547Z",
+ "updated": "2026-12-01T18:15:30.431Z",
  "count": 40,
  "items": [
+  {
+   "t": "금융권 해킹 피해 확산 … 한화생명·NH투자증권서 개인정보 5천명 이상 유출",
+   "s": "워크투데이",
+   "d": "2026-12-02",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wbFhGNDU0VTF4bF9XLVcxYzNIc2RJUWttWGVTMlN1Rk42V25LV2xLZmZCVW5vdVVwZ3FGQ0hfRFpLRTdNc1JxSEhaVnJCSXpOUmJMNDl3WXk4UUlRU2hTNlpYVFZaTzlNTV9xdg?oc=5"
+  },
+  {
+   "t": "한화생명도 해킹 피해…고객·설계사 288명 개인정보 유출",
+   "s": "뉴스핌",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jcmd6LWVhRG9pUWd0azZrSU9RaTZRdlp5eFEwSGJ5ZXhRcXptUExwTERZelVWMmcwbVZHam95dkpkLVRIcXFpM3c2NmFzbm5ybmgyUk5QM1hBYWhI?oc=5"
+  },
   {
    "t": "에프앤가이드 고객정보 유출…증권 유관기관 해킹 확산 : 사회",
    "s": "재경일보",
    "d": "2026-12-01",
    "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqUF9oOG81NEpzY3lWeWNrZE1pN2E0cDBheWJMZFQ4M0F5VmxxbllFVVRoQzJSd1ZVQzF6ay1sN3pHdmhEc2NDMlVIbw?oc=5"
+  },
+  {
+   "t": "한화생명 다이렉트 해킹…288명 개인정보 유출",
+   "s": "코리아리포트",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2TUd2dzh4UWZwVTYzMGF6SDVXLWxHSnMzVmZ6bXgzNm0zcnMyNWJWcnhSbHZUZHFqbWd5bG0tZkYtSzFubUZacUJ6RmxUQkdXWU1wYkVzUEllVVl4d3dKVFpsd25TTGJTRTl1QVJpWjQ?oc=5"
   },
   {
    "t": "한화생명, 외부 해킹에 개인정보 유출…고객·보험설계사 288명 피해",
@@ -27,16 +45,22 @@
    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nM2Z1X2pLNjJVZDc1M205QVNIS0w0NGtESlZnMURidFlrQ0J5dGRoOVM1dUF6M0FmeHdMclB5a0tidWx4OTBaMURQTUhONjZ4OFE0aldxRXFtSmp0M1p3NVVn?oc=5"
   },
   {
+   "t": "인터넷우체국서 73만여 명 개인정보 유출…사칭 문자 주의",
+   "s": "경북일보",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5TzUzNWtzbkJNTWxidEF0T2d6dkk5dTBCSlFfSjBQRkJubWxzMmtsdzhGZnU4YU9vWDBfU283Nnlvc19TWGxLNUk4TEUxOGx0R0s0R3E0amJIamFGV0hYNTA2UzQ4b2h4djlnM2pLbw?oc=5"
+  },
+  {
+   "t": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOVlfbFVlbTdsTnRTVUdpN3dtQUJzcUFGaDdTM3hwbGIxWXFOa1JxTG5GWWIyc3ZkcUlvRTNFcUh1NUZJMnMyU256NktBV0F6YWxtUVJQOFNlbFgxRGUtQS1PLU9TR2U3MDluZA?oc=5"
+  },
+  {
    "t": "한화생명서도 해킹, 고객·설계사 등 288명 개인정보 유출",
    "s": "아시아투데이",
    "d": "2026-12-01",
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9reGxLRVJEV3JVTmt3OW43THBIdWNsMTNCMWdYTF9xS2dRaEVMSDdYTkZBbktFMDJ1ZXNjMlBBVl9iMFQtYUh3YkJCN1VRYUxRYmR3SUk1Vl9kVjVWWGJtUFhYOENUMFVqWE5FSTZB?oc=5"
-  },
-  {
-   "t": "한화생명도 해킹 사고…고객·설계사 288명 개인정보 유출",
-   "s": "브릿지경제",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51SXd6dWU5STFQTVR4Z3haMEhIZFpYc2xIbzNVSWtCUUtYTWxWamZjak1yNXhKTXJjZWxYSjZvSkstM1d3ckNCcWtSM3dWdk5pRXpVRWlDN1o0UQ?oc=5"
   },
   {
    "t": "[이슈플러스] 인터넷우체국 개인정보 유출 73만여명…2차 피해 우려",
@@ -93,6 +117,12 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0welY3VEdxMTA4R1JwM09GQWNUNEpwQ1gzdUtPRlEyenRxb1M5bWtOVTNIX2REVlFRQ000WnBpZWlUa2c5Vk5Md1JQR2pra2FCdW1xRDNEUVRqS3pXYi1aMTFMdEt4aXBQOGFR?oc=5"
   },
   {
+   "t": "정부, 개인정보 73만 명 유출 인터넷우체국 전면 재구축 추진",
+   "s": "M이코노미뉴스",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVmlRQmpaNzBrdlJFeDFhVE1vUFZ6VTNTeGU0ZFFnQzVObDYzeU5qZDNMZzg2dk9JaUNwSm1rYmNXNkpuN1F5SVJfMnRTQzZFWjR4dTU2cHJ6cGpRa3VlVFMyMDFMdUk?oc=5"
+  },
+  {
    "t": "보람상조리더스, 개인정보 유출 사고 발생…과징금 제재 반년 만",
    "s": "상조매거진",
    "d": "2026-12-01",
@@ -111,7 +141,13 @@
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzeEZFUWhhU3o0RFZVcTFCRXp1UHFqRV9HNjR1QV9fa2IyZjVqMVhoYVA4alp5ZVhhSjJadDNIZjNQS3h2Z2piQmVaUzZQamZmQlJkR3RxWHR4ckFZNktTNExmcDhKRk0?oc=5"
   },
   {
-   "t": "NH투자증권 외부 해킹에 고객·임직원 5102명 정보 유출, \"재발방지에 만전\"",
+   "t": "한화생명도 개인정보 유출···고객·설계사 288명 피해",
+   "s": "서울파이낸스",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBveUxOQ0hmQzlSQzNoaHpiNTVuYkdtdjdvLTNkd1pqM29zRFZJbktkRS1EVnVYVlVNQXc3NHJhVk1RZXdnQmJReDVwaTVrODdfU3VvSmdtM3g5d0pBTGJBd2VZYkFXSXoxZXc?oc=5"
+  },
+  {
+   "t": "NH투자증권 외부 해킹에 고객·임직원 5102명 정보 유출, \"재발방지 만전\"",
    "s": "비즈니스포스트",
    "d": "2026-12-01",
    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tNVk4dGNXX1NEaTNXMXpVbEQzQXhxak1Yb1lydmVrWnpYNHNoS2lnUGl0UDc3MzRwNFdmblJoOTUyLUpwQ25BRHJzNUR6UzBKampMdXlmelJiT2JUeTFOZHhPWF9Ndl9fYlBIM25jWmNMckU?oc=5"
@@ -121,12 +157,6 @@
    "s": "Chosunbiz",
    "d": "2026-12-01",
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR1ZHR0x5Vko5OVdkQzk5YVRlTUZfc19rMWJOYVFJdHdrWkNfTHJIVE1mM1Z0dm40QmVTdHQzWGVpejZjTkZmYXZibG5PUnhXUUwxeG1aaDdiNFdPMGhkdUtCSzRiVEVfa1NPQkIydTdXaWpWLUpsVTZpbUpWbnBQb9IBlAFBVV95cUxObHZSOWdzQ0NwTm1KbV84RzZiVk1qSHhvQUhTXzF4UGtvZ0RqT0RGTnN3TFp2aDN2bUZDai1OVWVRbjhTbDFyVG9JY2lWS09EZGJnV1BfMkdxcEw1ZjlIc3B6RTVOc1JTSEZ4OXdMblB2UDk3MTIwaVFScndCeVp3SHRjbUxXaWlra1Y3alFmQVRpMkJj?oc=5"
-  },
-  {
-   "t": "정부, 해킹당한 인터넷우체국 전면 재구축…\"보안취약점 조치\"(종합)",
-   "s": "연합뉴스",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xRmxnNlZITUptQXhvQTY1VGlsNFl5Ni1zclczY0N0M2Ytbk42YUFTWGxKeHE5S04xWDhReVhEMzRaajkybWFnMG43SThrYjFJNGk4UDhtbWdiWlEtSEdyZdIBYEFVX3lxTE8xRmxnNlZITUptQXhvQTY1VGlsNFl5Ni1zclczY0N0M2Ytbk42YUFTWGxKeHE5S04xWDhReVhEMzRaajkybWFnMG43SThrYjFJNGk4UDhtbWdiWlEtSEdyZQ?oc=5"
   },
   {
    "t": "한화생명도 해킹당했다… 고객·설계사 288명 개인정보 유출",
@@ -147,6 +177,12 @@
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5ajIyV3o3dnpyUmR5am9zZlFIWnZuZkdvUXNZYnVDRDdFT05aNXB0WlZUMWIxZjVreDVJSjlEWlNvVDlNby0wSkJTSllzTlZXMTVBdGh3YUxmWkNscTNwUWdYWU9QZzRsQVpkZDlzUWHSAXRBVV95cUxOY1JUQmdMakstaFc2NUk0OG8ydmlqR0FTRndocklkVUpTV0JOOWRERWl6SlBKUWZlMFJkNWR5NmNaS3ozOUJ6V2pjMk56d0VITElVTlhQMDNxMHloMEJIRE41V3BGMU0xRzkxWTZkbW9CSWFXXw?oc=5"
   },
   {
+   "t": "한화생명도 해킹 피해…288명 개인정보 유출",
+   "s": "스마트투데이",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzenlHUXhFcTk5X2pDaVZ3WVQtU0tZYnFsdmVCRHpmUl9qbm93NmFXNGh6WDhUaUU5Z2theDRjMnc0MTcwTkY3MXNlNmRrRGJIVHh5SlNFQU1GRlhyRklF?oc=5"
+  },
+  {
    "t": "NH투자증권, 고객 60명·임직원 및 협력사 직원 5042명 정보 유출...해킹 피해 확산",
    "s": "녹색경제신문",
    "d": "2026-12-01",
@@ -163,6 +199,12 @@
    "s": "매일경제",
    "d": "2026-12-01",
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OaUlWRmpyd2lrUmJydC01XzhMUDBobnBTMUtRejdSU0F6WTh3R1ppd1kxVHp0YXhYMlBJNlAzN3RyTFRTWUlId2F3VldlT2RCbmZVYmhB?oc=5"
+  },
+  {
+   "t": "한화생명 해킹에 고객·설계사 288명 개인정보 유출, \"재발 방지 최선\"",
+   "s": "비즈니스포스트",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uTUZ0YnY4clZFRzJxRTM2T3dOXzBGSDByRU9hUkVUX01aVnQ4X2lkQUZaYVUtakpHMTU2NXl5THk2Qm85VTRwTHVoNG80N29KeFhLNk84VmZxbmE3QUgtS2JYMW5VMnUzMDFjSWtLVVkzalk?oc=5"
   },
   {
    "t": "보험권 해킹 비상…한화생명도 288명 개인정보 유출",
@@ -189,58 +231,16 @@
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3ZG5hcG1NRDM0OTQ3MHRFYU1qTXpFbFlOTWRHNTFNY1Y5ZDhya1NBV1Q5TDN1Um9rcWtLOTV0Z3pyY1lZUDdlYUM1VWQ0WlBnSXVWWnZ1ZXhhQ21wQ1JNTUtWM2t6NUNid3VqYjZ0akzSAXRBVV95cUxQcWh4aEpIaGR4V1hlVjFhME00TUVoTDFfd2F1RmhNb01ZRVpfcFZDR0M1c3ljQm1wNnJTNktjdkFCaXQ1TUxtNXdQUzFKLThqeHNfMVMtQlFLRVRxN3YtVkNNd2pXQ2paQ3czV1NSSVp6dXlVdw?oc=5"
   },
   {
+   "t": "한화생명, 고객·설계사 288명 개인정보 유출…홈페이지 접속 중단",
+   "s": "전자신문",
+   "d": "2026-12-01",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZU0tmTXowSFI1ZzZTdnpHdnhPSEpWbUJQY0hTWDFod1I3RDUwQ2lGd3JDYW1WSG9vemlmN0JsYVlINUxLTUpzYjJiWWstdw?oc=5"
+  },
+  {
    "t": "NH투자증권도 해킹에 뚫려…고객·임직원 등 5102명 정보 유출",
    "s": "알파경제",
    "d": "2026-12-01",
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Wel9KMEpndWZSVUtXWUJfVllLQV9FMUlOcDUyWHRRZUZYdzZjVTJiMDJ2enh6S09ETGpzdndaZmRrNUpab2V4Y0RGUHVjaGtFSUdSRTZuRVNyTVVxR3ZuZnFGeTg4dno2ckhYdWZn?oc=5"
-  },
-  {
-   "t": "한화생명, 외부공격으로 고객·설계사 288명 개인정보 유출",
-   "s": "머니투데이",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zYWN5blgzeEEyS2tnOWRMY1BwcE10SmM4NHNBelpoLWFZLVpCcHlVRW1SZTJYVHNCbHF5cmstLUlrU3czYkY5aXpzbld4dEl6cnBWWEZYaGJDU1NRdU44WWpCb2VFU2hKZnh30gFwQVVfeXFMUG0zeWlWSHFrWEJZb3d0OU9ncF8yRURWeFNZZ0dPWjE4ODBiYnNscXVIcy1xWnBMWXZjamxVbnpPRS1Nc1ljQ3dzYnpSUlFueHpSNlNiNmtWN1hqYWU4QjBJUE9pcFZkVFk5Y3lBbFlQOA?oc=5"
-  },
-  {
-   "t": "NH투자증권 해킹 공격에 고객·임직원 5천102명 정보 유출",
-   "s": "BBS불교방송",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55QzZYaGRkSm11b2NzR2tta21jMVRJVEZObTFRS3lUMmFZX0l1eTF0TWFYYkdXeEJWOHp5RTV1NlU5bkwxUUdIODlLZTlRbnZlRDZ5Zk9IRV9QdVRZM2VkWU5sTk12REpta2VB?oc=5"
-  },
-  {
-   "t": "NH투자증권, 고객ㆍ임직원 5102명 개인정보 유출",
-   "s": "파이낸셜투데이",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZFZfWlBUeGVxSURjbU9MSUpKREtNcEtvM2todU1YZzJJVUFIaHhoTEVzcGdqMVFpVHRIYWhycjdCa05VdHhNdjFTTk5BU3dId1FjYmlyWV9uNGFlY1JqX1c3Y05vREFwT0HSAW5BVV95cUxPVC1pSHZVTFpTTFB0eU1DYXQtLTJhbk5sem94bnYwZE5GcWpkeVZJNEVuX3F3RFBVY09SVzhiUms2YzhiaGtERWF1NkJJa0RVTW9jREZaNm5vVHJYWS1uM290ajZfOUM4aWVFTVk3Zw?oc=5"
-  },
-  {
-   "t": "유출 1년, 쿠팡은 '버티기'로 답했다…과징금엔 소송, 배상엔 거부",
-   "s": "이로운넷",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVEpkUHNSOURGamYwRE9WLTVhYVdMTG9vNnBJcnZiMFBKaG9VSXBNWDhTcGlhLXFNdHAxbS1TTDNNazU4Nkg2M1FoMFQzMmFsQlQ5VTRqNnZYWUNxS25zLXpzcXVKZw?oc=5"
-  },
-  {
-   "t": "NH투자증권도 정보 유출…증권사 보상 비교",
-   "s": "톱스타뉴스",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DQWZZYkVXdDdGWXdueDZHc2xCdlhDN2hfN01keWpVOWtXdlpqSlRDUlNDWENucmtpMTBvcXV3X3dVcGZ1dzlmb09oNUFzX05SZkdHbG1ZQjZLNUFpazVwN0dxN0JsMVBJN3lzU3JHT0xYZw?oc=5"
-  },
-  {
-   "t": "NH투자증권, 해킹...임직원 5042명 고객 60명 정보유출",
-   "s": "데일리브리프",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kTy10NWp4NTZMeFdOaktESHA1OERPSHdEOURRTXhrc0pkcUY4bDVKd0JKODl4U21HTFhWd0Z2REUwc2pkakh2TS1ZMHp6eFFRZ2pqTjJZM1cwcmgwMC1OTjY5U1IyMDJOdkRxbUJR?oc=5"
-  },
-  {
-   "t": "NH증권, 해킹으로 5102명 개인정보 유출…고객 정보도 60건 포함",
-   "s": "내외경제TV",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52Y2hmUGNRdHRKdXNDV3owdUJNb3pEZW04bXo2RkoybGtQRjdMSko2a25ISkxtNlJjVHp0T2xOajNQeWJ5WkJSbURXbmFrc0o4cU9NcU9pVm9JUzl1REdDcmFRNjRsMmJ4S0Zr?oc=5"
-  },
-  {
-   "t": "NH투자증권도 사이버 공격 받아…5042명 고객 정보 유출",
-   "s": "더나은미래",
-   "d": "2026-12-01",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaDNMb1VvMEZGVUlzZFRjeVFPaTFaa1MyQnJqcWU1TlM4NWhDcDlUQ0xKVHVMQXEyUVAxOXdJYS1GNkNUWjBaOEh3dXZZVUlSY1E?oc=5"
   }
  ]
 }

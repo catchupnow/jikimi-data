@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-02T18:10:13.401Z",
+ "updated": "2026-12-02T22:11:49.892Z",
  "count": 40,
  "items": [
+  {
+   "t": "금융권 AI해킹 쑥대밭 속 홀로 '안전지대'…카드업계, 보안투자 효과 봤나",
+   "s": "뉴시스",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NTjk1YlZkY2gtSDROTC1sNU5vWjNhOGxBSnR4R3FwN2l0V0tNb0tud3VSM1VnUTk3ZGRxaHEzX1F0c1Vua2IwdzBlMmQyOTVzYmthUld3djdGUlBqa2w4MtIBeEFVX3lxTE9nUEJpaERKdFR2eEw1LXg0QUlkNkxlSU5JdnBaR0ZESGhueE5DbXIyZTFaTnAzVG5pZi13V3VINTV4Zk00RnFzWGdDNGU2cWRkelZackltMUpOZjM0N3ZWUWtTaGEzbEtpSUVsU2x0cTYwSUlxalBvNA?oc=5"
+  },
   {
    "t": "인천대 학생·교직원 개인정보 500건 유출…연구비 관리시스템 해킹",
    "s": "경기일보",
@@ -33,18 +39,6 @@
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uSzBFLS14ak90RUNYWDBlUU9WRXBVb0dOdGIteXl1eEpkekhqU1BXb01jRFN4VVhROWVib3lUTUZpS3pLSG0xT2NweHZfQmhpenpXajE3ai13WVhHcnJQOHNwUFFwRHhnZURHTV9JVWNmOFhRRnI5OQ?oc=5"
   },
   {
-   "t": "메타엠 해킹으로 삼성화재도 피해…금융권 확산 우려",
-   "s": "KBS 뉴스",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MU2JTZW1KRTdueGgyNFV6MFVGU05JcFVXdFNzc3k2YkRGVU42dHplSVFJZ1JSWjl3Q1lIamF5SXFmM2Uyb0xZNm5yaTBHdkVCMk12aWFkOFFVVi11ZkZqMXVIZDVMUQ?oc=5"
-  },
-  {
-   "t": "170곳 보안 감사에도…삼성화재 고객정보 18건 유출",
-   "s": "블로터",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUdjhkcFhpT3dFcmFRLUhNTk5YMTM5ZDkwejlHVzRYejJyY0ViZ24zYU1iSHBzdGtNdWVJNndpaGpxRTB5WXluYngzaEtuSUdCVjVaWUZiZUdINHRqS1dqdHBCMFZ2NEhQREJGa9IBbEFVX3lxTFBUdjhkcFhpT3dFcmFRLUhNTk5YMTM5ZDkwejlHVzRYejJyY0ViZ24zYU1iSHBzdGtNdWVJNndpaGpxRTB5WXluYngzaEtuSUdCVjVaWUZiZUdINHRqS1dqdHBCMFZ2NEhQREJGaw?oc=5"
-  },
-  {
    "t": "삼성화재, 고객 휴대전화번호 18건 유출…위탁업체 해킹 여파",
    "s": "1코노미뉴스",
    "d": "2026-12-02",
@@ -61,6 +55,12 @@
    "s": "데일리시큐",
    "d": "2026-12-02",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Va0VRZEs4TkYwcnRMQW50WUZvMFJUZ1hPd0ljNHc4dXBaRnE0bnEzSFRGclVUd2dFZXprNTJrSi1ET0pTYkJ3VG1OTU1YeV9YRm52RXd2OEQySTBTYkh6anlNNjhxYVNweXZPMQ?oc=5"
+  },
+  {
+   "t": "삼성화재, 상담 위탁업체 해킹에 고객정보 18건 유출",
+   "s": "브릿지경제",
+   "d": "2026-12-02",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Bb3A5ck92TkhmdlJaejctejA2TXdyUklWZDNmNWJEVmRraHpweWlFMHBHa2lLV3E5dDFhTlFFcVJVVTN3NmdFUW5wUi0tN2huaV9qbWk5dkFydw?oc=5"
   },
   {
    "t": "삼성화재, 위탁업체 해킹에 고객 전화번호 18건 유출",
@@ -177,16 +177,10 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoTFpYRDR4a0JEWUlrMmoxSDBoZ0xkakNhSlExSFVUa2JieVBlM1hhelpTbHNISWNzRUQ5VExoVEhMZUo3bjJsNkFzM1RWX2xGV1hzNXBrVzdFeC1Lbmp1ZjdwdDFiNmNJTzRz0gFvQVVfeXFMTTgxc21pMzB2Vk5aT3ZleDFRblJ3TmRiR0M5NjQ0dF9IN1hITEJXRThKZTJMSmV2dVBZbVNlc1VlVFpXWkFJcFNMb2ttRTZiVTRIVU5WOTZJa29aRHJXdi1HZ25YZlN3d042UEZCYnJJ?oc=5"
   },
   {
-   "t": "보험업계로 번진 '해킹사태'···삼성화재도 고객정보 유출",
+   "t": "보험업계로 번진 '해킹사태'···삼성화재 협력사도 고객정보 유출",
    "s": "뉴스웨이",
    "d": "2026-12-02",
    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80Nm9RbTRTYUZfektMYjZNNHhEQi1PeWJMYXNEbm01T3NsRnhjZnRLenBlTllyQzhfVXdERlB5YXdkaUNtVUtjWUo3ZmgzMEhZOFlDdk1USkswNFI0LS1jT0NZSV9PbUpXZWc?oc=5"
-  },
-  {
-   "t": "삼성화재, 고객 정보 18건 유출… 위탁업체 해킹",
-   "s": "IT조선",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JRU8xWXBnRWJiSi1SVmQzSlNqQ3JUVWZPRVZ0R0FHdEt1LWVuMXRLQVg3MXI5S0RUX0cwV3R5WkJmMHVOR3NRcElwTTkzZEN0OTYyVXhmdE12OTlhaS1YWUlWMUZvYlc0NFVmbXJ1WUhIaElU0gF0QVVfeXFMTklFTzFZcGdFYmJKLVJWZDNKU2pDclRVZk9FVnRHQUd0S3UtZW4xdEtBWDcxcjlLRFRfRzBXdHlaQmYwdU5Hc1FwSXBNOTNkQ3Q5NjJVeGZ0TXY5OWFpLVhZSVYxRm9iVzQ0VWZtcnVZSEhoSVQ?oc=5"
   },
   {
    "t": "삼성화재, 상담 위탁사 해킹에 고객정보 18건 유출",
@@ -199,12 +193,6 @@
    "s": "세이프타임즈",
    "d": "2026-12-02",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KclFGSG5XcXFDVmUtblBFUTFDanJQY3lpRVpqRzJCSVlhYl9HRUhvclFBTFJ1MjdnUFBkRUpja3k2RlNXZWtrLUdCX3ZjNzdxOFE1a0pkQXVDN3dhaEVXLXJnTm5rbWpFUGN5UkFDY9IBc0FVX3lxTE8xNnM5S3ZaSm9Fd0lHVGRQeGZMVE9yU25DMGxoZGoxbURUVmpfZVpuVDlLMnR6OUdXSHlBcVA5Q2F4Vi01Y2JSU19MTGk5UWlPcXYyUU1zcWxmNGxIQ1o0WVFpVlBKcTBYSWlDNHYzeEZLVWc?oc=5"
-  },
-  {
-   "t": "삼성화재 고객정보 18건 유출…위탁업체 메타엠 해킹 여파",
-   "s": "뉴시스",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KQ19SUDBjS0lETHBjX2RBd1pVZjBsX0J2Q0tNY0NaNjB4a3FtTG9mREhMUEctcW1FZkZGdDZZdG5COGhvRWtVamZlM3JGTjYzdUw1TVlIbG5HWkFEV3pUY9IBeEFVX3lxTE9VOHlqZ2dHOWZiMEtlcmhCQW5hTU52c19Za1ZIOUVJUk5fbFBGc05TMVhpY3YxaEJ6LVJyYTF6R2hPQWlsNnlOUlkwaml0QkRONTd3V1VnMnFFZGFLdXE4ZTBmcHFfdkpuWV9iaC1OdWtlU2NoYXBqVQ?oc=5"
   },
   {
    "t": "삼성화재, 위탁업체 해킹에 고객 18명 휴대폰번호 유출",
@@ -241,6 +229,18 @@
    "s": "뉴시안",
    "d": "2026-12-02",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UeHN1SlFqNDZsUmdmU1YyU1pfdy1NeXhpSURZQlBWVVRxRTE2QjlhQ0RxWGZPWS1Xd2c1aHN0VEdfMkUzSkZab196MExtZGxHVzhieGx6QUZ6cExJckRGQlRuMmVMbGJINTY0Rw?oc=5"
+  },
+  {
+   "t": "한화생명, 고객 169-설계사 119명 정보유출 \"시스템 점검\"",
+   "s": "데일리브리프",
+   "d": "2026-12-02",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxQzdvczkxVmItR0lqZGp2MTBZaGpuLVJWUlhDZ3lNZ1FuNjM4Vmd4RUh3S0g1UHNXSXZERzNpRlA3UVA2bGtGaXVCcjRrZ2JSQXhtY0p4eHY4X2VLbW4xMmdmSUN3MDVRdGJaZUlB?oc=5"
+  },
+  {
+   "t": "한화생명도 288명 개인정보 유출…보험사 두 번째 해킹 사고",
+   "s": "알파경제",
+   "d": "2026-12-02",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00d0dITlc5Z0phSWNBdnV2S0xOVFIxWThzMS1YWVNoQ2w3MTZ6Vi1GdWlfWEpPMTd3ZEZ3b1I3MWFvNklFZ1hSbkdxc1p2azNYcllmcldqZEVPbnIzakFPLXJPYzBrTVZtQ2gzUHd3?oc=5"
   }
  ]
 }

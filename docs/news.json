@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-03T14:40:47.789Z",
+ "updated": "2026-12-03T18:15:12.681Z",
  "count": 40,
  "items": [
+  {
+   "t": "NC다이노스 이용자 개인정보 유출…“2차 피해 주의”",
+   "s": "KBS 뉴스",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vNllDWGt3aWdkeUtqWVIzVzROaXc2c2hiOVZSZVQ5bkZzVWM4VGFsOURwOUI2ZU1Ia2Zwb2ZyX3BTWTRrTGVXdHFzNXc4akRfVkhNUEE4a0FJR3pvdU5wMElCQUxyZw?oc=5"
+  },
   {
    "t": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
    "s": "데일리시큐",
@@ -19,12 +25,6 @@
    "s": "연합뉴스TV",
    "d": "2026-12-03",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTXRYQTdXS3RRYlpkVFBKQmFEQUZVLS1mS3ZRalE3TkJtSGt0czBhRVRnX3BLZE4yamcxZC1KeDY1dl9TdENLNHlQcmFoTXdROG53TVdlVWtfUktFMzNfM2xPMGM2Vms?oc=5"
-  },
-  {
-   "t": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한",
-   "s": "전자신문",
-   "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFQU43Tmh6a1U3T05xV2t6bEJtMEN2bkFrM0NsQldPZHZLSTNBeWRINnZuVHhleUg2dnpiZnp2NkdIMlhCVHBDd2p4eGcxQQ?oc=5"
   },
   {
    "t": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
@@ -63,12 +63,6 @@
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zeHRNRHhFYU5tYkxpbEtjajZVRmFna2ljbnNfRzc1Y0JZb21oRGYxeHo0YzVGUnVOZml4SER3NU1yV3NPSGtDbEVwLW9xMVd5RGRFUjNWdG1HU1dkTDFLX2h2OUJIUEQtNWRZNXQtNNIBb0FVX3lxTE8zeHRNRHhFYU5tYkxpbEtjajZVRmFna2ljbnNfRzc1Y0JZb21oRGYxeHo0YzVGUnVOZml4SER3NU1yV3NPSGtDbEVwLW9xMVd5RGRFUjNWdG1HU1dkTDFLX2h2OUJIUEQtNWRZNXQtNA?oc=5"
   },
   {
-   "t": "비대면 모바일 결제 ‘망고페이’ 3차례 해킹에 1400여건 개인정보 유출",
-   "s": "보안뉴스",
-   "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nbEhZR0ZjemhnbVAwcGxsclJ6SzR1LWs0Tk05WmV3cUNGeTNjdXh4cmZUUnR2N1VNZVN4cWxZdUFjUjZkT3FKMGItaHNEc1NPYm04a1BFaWQ5NURkYVROTW13aV9HV0xSNXlV?oc=5"
-  },
-  {
    "t": "굿닥, 이용자 9만여명 개인정보 유출…병원 접수 내역도 포함",
    "s": "서울경제TV",
    "d": "2026-12-03",
@@ -96,7 +90,7 @@
    "t": "[단독] 대한민국 전체가 해킹 당했나…올해 개인정보 5700만 건 유출",
    "s": "시사저널",
    "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pVFJ2MUlIeTJQNXQ2SUFraXY2ODVUXzNYUDRvTFV1UHVqUUNxLXRZRldVTmtsdDgxREgwOEJNMXp6MDJ2RHJzVFF5SUh5TDcxajZXbERMVlM0LXhmdVJZU2hfdXpOM19rSWZJSVhVZ9IBc0FVX3lxTE9sZnZKT3hNYkhhd3NkS2VQbWxCci1Tb2ttNXlIZWx5c3RCbkNXRzROeGNQUEw1MTFMMzhIa0RRWkptY1RJZWI3X0xETTFiYzRRbjF6b0o1UjV2ckNRMm05X0twRjhaVUN4VE91TDZaM0dEaVk?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sZnZKT3hNYkhhd3NkS2VQbWxCci1Tb2ttNXlIZWx5c3RCbkNXRzROeGNQUEw1MTFMMzhIa0RRWkptY1RJZWI3X0xETTFiYzRRbjF6b0o1UjV2ckNRMm05X0twRjhaVUN4VE91TDZaM0dEaVnSAXNBVV95cUxPbGZ2Sk94TWJIYXdzZEtlUG1sQnItU29rbTV5SGVseXN0Qm5DV0c0TnhjUFBMNTExTDM4SGtEUVpKbWNUSWViN19MRE0xYmM0UW4xem9KNVI1dnJDUTJtOV9LcEY4WlVDeFRPdUw2WjNHRGlZ?oc=5"
   },
   {
    "t": "[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’",
@@ -118,9 +112,9 @@
   },
   {
    "t": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
-   "s": "매일경제 마켓",
+   "s": "연합뉴스",
    "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12R0Q1WFZPUHZHSWpyQ2lNRzhBRnZORGFlRHZoZGpzNnMzMlJMNXFVU1VEOEdlU3RpV0pZVVZERkVSQmZhTkVGUGt5bGRIeGRMM2c?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxaF91MmJ2ejRjWlRxMDQyTEhtV2VwVUJGcmttYzY4djFpRUNnMDdqWTMzRV93eU52ZXZFNjIyRjJOVFRfV1pWWlVJV0QzQXlKQzM0YjE1YUNoS0xKVC1DM9IBYEFVX3lxTFAxaF91MmJ2ejRjWlRxMDQyTEhtV2VwVUJGcmttYzY4djFpRUNnMDdqWTMzRV93eU52ZXZFNjIyRjJOVFRfV1pWWlVJV0QzQXlKQzM0YjE1YUNoS0xKVC1DMw?oc=5"
   },
   {
    "t": "한국투자저축은행 유출 대부분 '대출 신청 고객'…당국 점검에도 해킹 이어져",
@@ -135,16 +129,16 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBncEFORENmM1JMcTNVLVdzRVRLczdTNjlaQjd5c1VwN01vRVRVaFVGamFrbnZZSWphMXBsMlpRcFNsLTg1bVdGeThiUHR1bUpmLUtQQVlEYV9OQ29pM1ByLU5taWlCeUN6MGFCZQ?oc=5"
   },
   {
+   "t": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
+   "s": "데일리시큐",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cHgtSFdDRWw5Zk4tVjJBejdjdTNHNGU0RklqRUhUTlpWTG1BNEZfeWY3V2FQUUJpeXUtRWdUY0lhdmhSYk81N3R0VWdCOF9iYnNlUFROSG5sOVRoXzd1UUdKcHExemNGNlZYVA?oc=5"
+  },
+  {
    "t": "삼성화재, 위탁업체 해킹으로 고객정보 18건 유출",
    "s": "데일리브리프",
    "d": "2026-12-03",
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lX0c2TVItM2sxRk4tWWZZdmQ4RVg5VTZiQ0xwR3R1ZG1SeEk5NXpUMmpyWUhkQ0FheVR3blk0aVlNQ3BvdG10NkFfdGd2X05xQU5EbDdaSVNxenRYcDNxdEF3b0oteHZrM25JSzlB?oc=5"
-  },
-  {
-   "t": "원익H&X 자회사 굿닥, 9만명 개인정보 유출…사명 변경 이튿날 사고",
-   "s": "팜이데일리",
-   "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZXNZcUUzaXZuQXN5VTVPcWJEMzFJZEVfQlRoOGVMaUxFV0toSWd0VEFtV29ySTY2amFVcDBXcWF0VjFpLWZ2VTZ2S1FnclNNWDhXd2x5Z09oaFc0U0ZRNW1PSXU1aUl1WWIyTmd3?oc=5"
   },
   {
    "t": "프로야구 구단 ‘엔씨다이노스’ 개인정보 유출... 유출 접속 키 악용 공격 탓",
@@ -241,6 +235,12 @@
    "s": "전자신문",
    "d": "2026-12-02",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IQXNma3AycFV3ZDBrdTBqeXQ1d1V2Z1VfREhWbGRGTDZvNTIyRklJTEtLM3lSZ3lzUEJHSklnMUt0U3NhLVkwek5tRWNBdw?oc=5"
+  },
+  {
+   "t": "삼성화재, 위탁업체 해킹으로 고객정보 전화번호 18건 유출",
+   "s": "월요신문",
+   "d": "2026-12-02",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HRVc1eEFVaVI2VkRxNmFfUF9ZT0VnZGJ6T0xlc2NQQ0tVc1hkclpxY084RmxLNnJpZFotY2taZFYwMjFKeGZBd3dLbk52UnhnZmpBbUxrX1pfSFM1V2NaWGg4QUdBaFV4S0E?oc=5"
   }
  ]
 }

@@ -1,18 +1,36 @@
 {
- "updated": "2026-12-03T10:55:21.602Z",
+ "updated": "2026-12-03T14:40:47.789Z",
  "count": 40,
  "items": [
+  {
+   "t": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
+   "s": "데일리시큐",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWWR0cTU0RXZINmw1UG1ZNGhEVjBhZExrMmxJRDFxUHVnUWQyWVdYX3pGb1VTWmhYdFJONk9aLXV5MjRZX2pVZHNZMHFKTU4yMk5Ra2hSb01nSHNuVHFHUHZoZ2o2cFM2bThKWg?oc=5"
+  },
   {
    "t": "서울시, 개인정보 유출 배상보험·예산 없어…주무열 시의원 \"사후 구제책 마련해야\"",
    "s": "열린뉴스통신",
    "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zTUtPelU2Qy1ZaEpKbkFXN2pHczhTQTVSV0hIckExR0xxOE0xdmxMZnJ1LXpGRUE3ZnNNRkRSNExXRlFXSVpFYUo1Szg3RGdVZk5JUVZiV1pwWEtTaFVubTcxZnE?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jVk9zbWlVX1F2ekxvVjlNQ0d0LUlRSkZyUHdNcF91WHprU1R2ejNHSmtfMzg1S3FmZGxhbWRqbmNWZ0x6ZWVuLUYyT0I0SzBCWTZQQWE5V25NSFRvVEVNcTQ1c0I0QQ?oc=5"
+  },
+  {
+   "t": "프로야구 NC 홈페이지서 이름·전화번호 등 ’개인정보 유출’",
+   "s": "연합뉴스TV",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTXRYQTdXS3RRYlpkVFBKQmFEQUZVLS1mS3ZRalE3TkJtSGt0czBhRVRnX3BLZE4yamcxZC1KeDY1dl9TdENLNHlQcmFoTXdROG53TVdlVWtfUktFMzNfM2xPMGM2Vms?oc=5"
   },
   {
    "t": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한",
    "s": "전자신문",
    "d": "2026-12-03",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFQU43Tmh6a1U3T05xV2t6bEJtMEN2bkFrM0NsQldPZHZLSTNBeWRINnZuVHhleUg2dnpiZnp2NkdIMlhCVHBDd2p4eGcxQQ?oc=5"
+  },
+  {
+   "t": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
+   "s": "데일리시큐",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOV3F4WnlPS04zd0J3VUI5NXZwRzNjaGZ2NFVvanc3OXNVLVRnSzg4emtHZlFzUFNaLXZuU0tSNHllaHpxSEVhOF83cnQ1Q2JqazVJbUxCVG9QTXNOTjlsRHprUk1veWVPQjl0Yg?oc=5"
   },
   {
    "t": "여론 따라 달라지는 기업 제재?…'개인정보 유출' 과징금 기준 논란",
@@ -27,10 +45,10 @@
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ca3Y5T3VOWGNoSkZCSS04MEZoWDBfU2NvWWVQZ25hUm5WYzhXU0NFUVd3V0w2Tl8wTjM5OXRabUVoOXlidk4ybVZPUUx5U1Rsel9yT1oybFFZTzZFWVgzdm9EcUZYUTNoZEhST2JRZkd3dw?oc=5"
   },
   {
-   "t": "NC 다이노스, 비밀번호 등 개인정보 유출",
-   "s": "뉴스경남",
+   "t": "엔씨다이노스, 개인정보 유출 사고…이름·전화번호·주소 등",
+   "s": "Chosunbiz",
    "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xSGVaTUxKb09NMXQ4UlloUXZBdHJRMnFpaXNQRUlFNl9JNmQyOE1vWGl4WGtJd0tzSDV4OFhtYm1aZWVNcl94dUU3emRld0RUN25NMjdpN09DbUd4QnZ6aHlQTDRhUU5a?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEJhM3FoelZLVzN4Q3hYaTI4bUltLXdtRkxMUWxFd1M0U0gzcm1TSEwxNXNiZ3ZjOGZzQzBUVFRmT3RSTndNZGJ0czVTbmRnMFFkbXZpQWpqUWVIZU45Zk9FZnBnRTB0ZTE4TjdGSmxlUXMycmY4U0VnU0tSSE9Ua2l3?oc=5"
   },
   {
    "t": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려",
@@ -39,16 +57,16 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NjRtSm1HVE1wZlZRZTBBeEZoRHBPbUt3MGh6X3FpUHdwTU4zT3dFdDFaUHpzQ0J4SVg2T3FNaFgtWFI2YW94N0NMajRSbVZZX0FLOHNUQnY1eFF6dWF0UnpFN25ueHVxeXNz?oc=5"
   },
   {
+   "t": "우체국·한전까지 개인정보 줄줄이 유출… 정작 피해 보상은 어렵다고?",
+   "s": "더퍼블릭",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zeHRNRHhFYU5tYkxpbEtjajZVRmFna2ljbnNfRzc1Y0JZb21oRGYxeHo0YzVGUnVOZml4SER3NU1yV3NPSGtDbEVwLW9xMVd5RGRFUjNWdG1HU1dkTDFLX2h2OUJIUEQtNWRZNXQtNNIBb0FVX3lxTE8zeHRNRHhFYU5tYkxpbEtjajZVRmFna2ljbnNfRzc1Y0JZb21oRGYxeHo0YzVGUnVOZml4SER3NU1yV3NPSGtDbEVwLW9xMVd5RGRFUjNWdG1HU1dkTDFLX2h2OUJIUEQtNWRZNXQtNA?oc=5"
+  },
+  {
    "t": "비대면 모바일 결제 ‘망고페이’ 3차례 해킹에 1400여건 개인정보 유출",
    "s": "보안뉴스",
    "d": "2026-12-03",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nbEhZR0ZjemhnbVAwcGxsclJ6SzR1LWs0Tk05WmV3cUNGeTNjdXh4cmZUUnR2N1VNZVN4cWxZdUFjUjZkT3FKMGItaHNEc1NPYm04a1BFaWQ5NURkYVROTW13aV9HV0xSNXlV?oc=5"
-  },
-  {
-   "t": "우체국·한전까지 개인정보 줄줄이 유출… 정작 피해 보상은 어렵다고?",
-   "s": "더퍼블릭",
-   "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNbzhrQ1RjQmluek5FcmtLNGUtcHRwUzlRNHFHdHBYT1Y3V1RmYjZpSUx1OWVVSmdnUlBVamdRbGl2QUxSbjJPWEg4RGJvRngxSGctc19rdzBzYXo4WGQ2WDduak9vUGctWFJV0gFvQVVfeXFMTzN4dE1EeEVhTm1iTGlsS2NqNlVGYWdraWNuc19HNzVjQllvbWhEZjF4ejRjNUZSdU5maXhIRHc1TXJXc09Ia0NsRXAtb3ExV3lEZEVSM1Z0bUdTV2RMMUtfaHY5QkhQRC01ZFk1dC00?oc=5"
   },
   {
    "t": "굿닥, 이용자 9만여명 개인정보 유출…병원 접수 내역도 포함",
@@ -61,6 +79,12 @@
    "s": "아이티데일리",
    "d": "2026-12-03",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16U3FqLVhwaWFVdWpLV0xxVUJ1dWpMNlpwWC1tV0RPNXYxQmJ1VlBnSm5qakRwZlh0TExvemcxQWRWbnpMN0V4WXU2eUNGbW5ueXFOdkNScTI5bnloQXpiLXFuWlcwZlFQ?oc=5"
+  },
+  {
+   "t": "NC다이노스 개인정보 유출, 내 정보 유출 여부와 조회 방법 확인하세요 > 뉴스",
+   "s": "진해신문",
+   "d": "2026-12-03",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVam1WUGlqUzVEdTNDdEVrbG0wZVJqUGJYZXdqcGRzREFsRF9WS3cxSUZZZ1h0SVlHR1ZZLW5oMXdaanNEZVE3Q09Fc1lCaUtLUkpDQUx1OVA1QnhLMzlQdTJ4WTUwOHdTM01ub1JfMUZubHBEQkJicWI4blA?oc=5"
   },
   {
    "t": "굿닥 이용자 9만3332명 ‘개인정보 유출’",
@@ -105,22 +129,10 @@
    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QWlNJY203YVl1Tmdyeng5cU9BWncwR1NFTk5rRkRTYlByd0VtSDVwTFdPNnRFc29LWWNNRkdlZTBxbllpcGFFdVdKaFY3MDhuWUFYLTBjeWo2MjBmblE?oc=5"
   },
   {
-   "t": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
-   "s": "MBC 뉴스",
-   "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oeWd0WUJEVGMwdEU1TlRzQWNEWjBQUjBhRTY5RXZua2RQYlhVTWdJT1IxdHJaYkxZV1dKUC1mRUdNZFNGNmZteUoybWRYRmxSNDkzZ21VaV9xYnhyOElJV1hpcUZCUHVhMXFZcl9KS213SWRKWjFn0gF3QVVfeXFMT0JhanlnTGtYX2RxcnNsRkJiVFJDS1BVaWtWNTl1MU43LTlLYWZlNEY1eWYxa3NkTlcteVhRbTI3bWswM3NEdE5iSzRfOGZqTWowTG1HZ3RMNlpjMXl4M1NHY2NiZHdvdU11Z2xJYzI5QnBRWnRMMHM?oc=5"
-  },
-  {
    "t": "비대면진료 중개플랫폼, 9만3332명 개인정보 유출",
    "s": "약사공론",
    "d": "2026-12-03",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBncEFORENmM1JMcTNVLVdzRVRLczdTNjlaQjd5c1VwN01vRVRVaFVGamFrbnZZSWphMXBsMlpRcFNsLTg1bVdGeThiUHR1bUpmLUtQQVlEYV9OQ29pM1ByLU5taWlCeUN6MGFCZQ?oc=5"
-  },
-  {
-   "t": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
-   "s": "데일리시큐",
-   "d": "2026-12-03",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cHgtSFdDRWw5Zk4tVjJBejdjdTNHNGU0RklqRUhUTlpWTG1BNEZfeWY3V2FQUUJpeXUtRWdUY0lhdmhSYk81N3R0VWdCOF9iYnNlUFROSG5sOVRoXzd1UUdKcHExemNGNlZYVA?oc=5"
   },
   {
    "t": "삼성화재, 위탁업체 해킹으로 고객정보 18건 유출",
@@ -151,6 +163,12 @@
    "s": "뉴시스",
    "d": "2026-12-03",
    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NTjk1YlZkY2gtSDROTC1sNU5vWjNhOGxBSnR4R3FwN2l0V0tNb0tud3VSM1VnUTk3ZGRxaHEzX1F0c1Vua2IwdzBlMmQyOTVzYmthUld3djdGUlBqa2w4MtIBeEFVX3lxTE9nUEJpaERKdFR2eEw1LXg0QUlkNkxlSU5JdnBaR0ZESGhueE5DbXIyZTFaTnAzVG5pZi13V3VINTV4Zk00RnFzWGdDNGU2cWRkelZackltMUpOZjM0N3ZWUWtTaGEzbEtpSUVsU2x0cTYwSUlxalBvNA?oc=5"
+  },
+  {
+   "t": "개인정보위, 한전 개인정보 유출사고 조사 착수",
+   "s": "서울Pn",
+   "d": "2026-12-02",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nM2Z1X2pLNjJVZDc1M205QVNIS0w0NGtESlZnMURidFlrQ0J5dGRoOVM1dUF6M0FmeHdMclB5a0tidWx4OTBaMURQTUhONjZ4OFE0aldxRXFtSmp0M1p3NVVn?oc=5"
   },
   {
    "t": "인천대 학생·교직원 개인정보 500건 유출…연구비 관리시스템 해킹",
@@ -223,24 +241,6 @@
    "s": "전자신문",
    "d": "2026-12-02",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IQXNma3AycFV3ZDBrdTBqeXQ1d1V2Z1VfREhWbGRGTDZvNTIyRklJTEtLM3lSZ3lzUEJHSklnMUt0U3NhLVkwek5tRWNBdw?oc=5"
-  },
-  {
-   "t": "삼성화재, 위탁업체 해킹으로 고객정보 전화번호 18건 유출",
-   "s": "월요신문",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HRVc1eEFVaVI2VkRxNmFfUF9ZT0VnZGJ6T0xlc2NQQ0tVc1hkclpxY084RmxLNnJpZFotY2taZFYwMjFKeGZBd3dLbk52UnhnZmpBbUxrX1pfSFM1V2NaWGg4QUdBaFV4S0E?oc=5"
-  },
-  {
-   "t": "삼성화재, 위탁업체 해킹에 고객정보 유출…“관리·감독 강화”",
-   "s": "뉴시안",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wdWI5NzhkaEZ5b0hQXzQxQ2xtYzJWUVBWZ0NUVDgyMnROV0o3VGNxdUFxNUI4cUNVN1Y3MlNyX2pSdlMzRngzQWVVS2ZsRDJ5LUhKWVhUa29mN3pwVU5hdDVFM216Vk14RHJVSw?oc=5"
-  },
-  {
-   "t": "삼성화재, 고객 정보 유출...위탁업체 해킹 사고",
-   "s": "포쓰저널",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdEs0d1BYQnVKdkN5Y1ctSUNvSGtOQXpodGx3MWp3Y2JFRFFhS09nUlgyZ2Z5Y3UwVlRVNGIySjZ5M09pRG5wSUNIVGxwaHR6TE5YWXh1X2VCODNWczZwZUJMMU4?oc=5"
   }
  ]
 }

@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-06T17:05:39.334Z",
+ "updated": "2026-12-06T21:06:46.052Z",
  "count": 40,
  "items": [
-  {
-   "t": "공소청 검사 등 1.4만 명 개인정보 유출...추가 범죄 우려",
-   "s": "YTN",
-   "d": "2026-12-06",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HbUdjTF9XZktrcDlOOWRNNFRpQ0dubUdfUGpxaXZhN3VPU0lRMlVQOHFwOEsxWGpLSHJud1lvdlBRNWFLRm10WXMwUUozTlh4UU10ZWdDeWhTdlpKc1E?oc=5"
-  },
   {
    "t": "“안 뚫린 곳 찾는 게 더 빠르다” 유통가 ‘개인정보 유출’ 비상",
    "s": "중앙일보",
@@ -15,10 +9,10 @@
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9peGx6N0dsRXU5U2NoUkV2UE9BRWRxdk9Uck1wR1FtZFhvcXF0MFEtSU1IaHpRcnYzdVc4WlBzQXVwbnFFcWE1bWRwdGlwMm5qMXNOeFpn?oc=5"
   },
   {
-   "t": "공소청 복지사이트 해킹… 검사 등 직원 1.4만 명 개인정보 유출",
-   "s": "법률신문",
+   "t": "검사 등 공소청 직원 1만4000명 개인정보 유출…보이스피싱 주의보",
+   "s": "주간조선",
    "d": "2026-12-06",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0a3JMWFFLQW0yd2xfbE5nSXRLemFfQjU3VFNuT01od21fNWlhSmZOSG9hMjNVU0xYYUtyTGh4RHA1dE9Fenc0MHh2a3pORWszcEJRMFJ6WGEzMURDQmRSRk5weW1HMVZraXZibXln0gFyQVVfeXFMUGNzV1JjRUkxYkNMcHVJa0s2em14VlQ3cGZYelVYZE1zOElHRDcxSkZXRk9OLTBqSzRnYWw4eHBZQUVzeDJ6b3JDTnAzTGtrMkNvYWVoLUtELVhzaHF3M0FlWUR6cndqWkIwS1llOWcyRmhB?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nQml2U08xOXo1UWcyb1JMUWpTWXVnZC1lY2ZrVm5qRnFZRkRMaVhHLTQtbkJmZkNzX2lfYTBIUlFVUE4zYjB2eThrMWhsNEd3X0pEeUJ1c0hrS1M0LWc5RkxRWUZVUkVtT2xJ?oc=5"
   },
   {
    "t": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
@@ -39,12 +33,6 @@
    "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EY2dqeU5HNHMzS0VhOXNqU3RSU24yRnVuMnptVkhoLTJwbkRfYVNZcnR2RHpWb1hVdV94ZEJXamFLelFOd3NpWF9KVkRqQldsVzJYeENQYWpmd2h2?oc=5"
   },
   {
-   "t": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...개인정보 유출 가능성",
-   "s": "뉴스핌",
-   "d": "2026-12-06",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14akM2MVBxOHFxMkJySFFtX2c5cHF4Wjh6LUxYeGE3LXFGRnJfaHhwd3hpMHE2eTFMbTkyczNETXFtcUtXRW5YVmxyeEpCZno2T0VJVHc0alNnWGV2?oc=5"
-  },
-  {
    "t": "공소청 전·현직 직원 1.4만명 개인정보 유출",
    "s": "매일경제",
    "d": "2026-12-06",
@@ -61,6 +49,12 @@
    "s": "연합뉴스",
    "d": "2026-12-06",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVDk5OGUwc2oxeFEwaU1EaFh5ZmI3aU5CblZRQWl3eGdJLTlUNW53WkNqVDU4TktwcEZFSnM0UHo0b2ZKNWhQV3dfZ0F3emVtM3lBeVpKUnB4dzjSAWBBVV95cUxPQnVONXJEN185UzlrUnphVnZTbUdfOUk3LTNPcFY1UWZYTjNtTlU3bWdHVHQzenhXZjdhajB1a3BROHRSdjl6NWFkeWJNM29VdmtoS1JkTVpxaXltTEw5M24?oc=5"
+  },
+  {
+   "t": "공소청 직원 전용 사이트도 털렸다…1만3927명 개인정보 유출",
+   "s": "문화일보",
+   "d": "2026-12-06",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiTVd4bUo1M19xTDZZT3ZGcFNmSk5oeWVHX3k4WUJ0Yjl5bHZvZkEzb2JJdmhYajZqd3ZyXzdwc0VxQlFBWGp4dVRHRG1wNXNL?oc=5"
   },
   {
    "t": "국회, 금융사 해킹 과징금 '최대 매출 3%' 추진…ESG 공시·디지털자산법도 심사대",
@@ -99,6 +93,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlbXpKTWZUekhQQzdhNWFnV0trQXVKZnV3ZWtGeS1Mb0IyYXJnYm1NTlhsc1cwODFMcGNILVZSUXdmTzFyTUxaZ0k0VmtyQjl0N2xRZFpObXJXSEtKTldubHYtX1RaTGMzWnhkcg?oc=5"
   },
   {
+   "t": "11번가도 개인정보 유출…잇따르는 이커머스 보안 사고, 기업의 책임은 어디까지인가",
+   "s": "https://www.ppss.kr/",
+   "d": "2026-12-06",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TzJ4RnEyenBwOW9qSWNZNDg2aUpXSUx0TmRnbEdiV2t5aGlrckRHOC16VFpZb05weldib2VlRXVkek01V1hkc0l4OEpRLWRFUE1ySzVWTEt5c1BXOVZXUzRzUS0?oc=5"
+  },
+  {
    "t": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황…고객정보 유출 가능성 조사",
    "s": "매일일보",
    "d": "2026-12-06",
@@ -127,6 +127,12 @@
    "s": "지디넷코리아",
    "d": "2026-12-06",
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KOEtweUpqa2FuVGp6NnAtempaY0s4UEljVGxyZ01HMVJPY0lObDVUYkVBbVNvc21zMjU2c0ZtMnIxYUN0LXFoeDBMQ0ZRRW94blRPQlR3?oc=5"
+  },
+  {
+   "t": "국회 금융입법 본격화…해킹 과징금·디지털자산법 주목",
+   "s": "SBS Biz",
+   "d": "2026-12-06",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uanNLX3BCbkpfME1aYjlaNEdhZV9BQjJ3UEZEQW85b3pNSHAtakQwN0VrSkJnMHlwSEJybkdjZlZsWDRKYkRKYjZnWXBZRTVZb2hv0gFYQVVfeXFMT1RySnhxa2hFRDZkU0xEWElUaE92b19TTWkzZkhQR2FUbjJyMEE4RFpiRENtNEdKWFBXZVlKVTlDSHFpYzFkdnNCVHJkaUwxcExDQzlXSkFhNg?oc=5"
   },
   {
    "t": "11번가, 개인정보 유출 사고…7,485명 피해",
@@ -171,6 +177,12 @@
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVjE2QkotanRfVDN3R0RtUF9LbWpZcU94YlFTWDFOeU0zWXYyZWRhQTIyRVU3N2lRMVBEanlYSy14OFlTMmh6NnZPNEFMZGdmQWs5cmVxSDBSX3gtU0JRazRPanRkekpZeGhadzFYONIBc0FVX3lxTFBwbXlrMEFOb0lHcmJKaWJudk5aS3dZNE9xSWtoYmprUEltN2V4cmhqaDJvbGxadndKS0tZWWtlY004ZmRlbkgwZlZYUW84bTJkeW1ETG9JVlhCNHVKeXVSNVJZaWVXZFkwU3VaWlFTT1VGWWc?oc=5"
   },
   {
+   "t": "11번가, 7485명 개인정보 유출 사고…외부 시스템 침입 정황",
+   "s": "한국일보",
+   "d": "2026-12-05",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xUGc1ZVFscUVuUHRVb0NXQTl5cVROWGlDOHZua0w5VDluSXYtWGZ5YWdidEJlbElpT05lSGpFTGxWV0pOT1k3c1MtcUkwczR4ZklZaW1CZTBHRHVDNG1pV2phM2E5akcyTVdFdEVFaGxsVVXSAXNBVV95cUxOcVBnNWVRbHFFblB0VW9DV0E5eXFUTlhpQzh2bmtMOVQ5bkl2LVhmeWFnYnRCZWxJaU9OZUhqRUxsVldKTk9ZN3NTLXFJMHM0eGZJWWltQmUwR0R1QzRtaVdqYTNhOWpHMk1XRXRFRWhsbFVV?oc=5"
+  },
+  {
    "t": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해",
    "s": "동아일보",
    "d": "2026-12-05",
@@ -181,12 +193,6 @@
    "s": "에너지경제신문",
    "d": "2026-12-05",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LLXBVQWJZenJuSm52dmllbGx5XzFILVAySDlCVzZGb0dVeDJfdWlnTjdzdm5pRUZVeEwwcXNhUmctT1NmbGVsWHNzNGVXbjVsVTBRTmNhTC1VWDg?oc=5"
-  },
-  {
-   "t": "웅진씽크빅, 해킹 공격에 고객·교사 등 개인정보 212건 유출",
-   "s": "KBC광주방송",
-   "d": "2026-12-05",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BTU9qZDZFcVpkV0c0aFNSeTREWFJyUDJlZkp0VTdDd0VpNERKd1o2MTh2YXhyRmppdkVJbXlEemQxNHpZUlpMb0pUdDJ0VG9sXzdaZkZENmlFbVVoRE1sOA?oc=5"
   },
   {
    "t": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
@@ -201,10 +207,16 @@
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzNZcFFYbkthcVJDY2xoUjRGNzJ2OXNmeG9rNU9STGJ6ZW9BeExEUkYyUTQ1YndCeUhuTS01S2p6YlJXUWRBVWdZMy1iODVnTmpBYWZnY2xEUDRNMU44ZUJsLVdRYmxnSnVaSlFBUVhxQ1pwN1oyZjRmZUtrb05CbEdTMFTSAZgBQVVfeXFMTlpsX0I1cWw0a1F4cjk0Y3RqN0tLUjNSQWdiNlFXQVI0eC1xR2REOVZyRXF2WU15eS11UHEzN3JGY0V1OS1hQWxkUGNwOW14ZzQyRDFjNEppTXlXLTg4cWVTMGxRSGNsYmx1b1g4VmxFMm1iYVZZWGlHNnpwekExV0dWT3pDdjRPS1lPMWZaeWhRVnd1eFczTmE?oc=5"
   },
   {
-   "t": "잇따른 해킹…“건수보다 ’무엇’ 털렸나 살펴야“",
-   "s": "연합뉴스TV",
+   "t": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
+   "s": "디지털데일리",
    "d": "2026-12-05",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HVzl3eHRTaUE5QUJnUFd5aVh5b0tzb2pwR21tT015UEVSZVBkUjdYY0JMTXlrVW5uSXdSX0t5Y21WTmF6RGdaa3FkTHc3bXhFVGZwdWt2TU9KSDJWTk1iLXJSTmQ5UDg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82YUpFRGx4a1FBdFJ0a3M4Yi1JSzgxU1pidTRUVHUxSkVMS3R4WkxvX2lRbEd4ckxkRDZ6REMwUGxVUGZfRnQ1eEMzLUt3RTRPLXFLWTJMM1JzcklYZ29OQUUzdG0?oc=5"
+  },
+  {
+   "t": "웅진씽크빅 해킹에 개인정보 212건 유출…고객·교사 정보 포함",
+   "s": "강원도민일보",
+   "d": "2026-12-05",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qemI2X3FpRnBaVzBkblJoSnN4d1dyOWJaRThKNU5UMERub3I0ZVBLRllsZy1XX1l5YlVzcVkzVFQzOG5QMXZObm8tRDN2a3UxSmVWQ0ZJa2xhYWNndXBtd1U4ZEx6X2c?oc=5"
   },
   {
    "t": "웅진씽크빅 해킹에 자녀 개인정보까지 유출…계열사 사고 두 달도 안 돼 또 뚫렸다",
@@ -225,22 +237,10 @@
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MlRsVEl2ZnpJeXhNVEdlb0xudWxDYkZyQXZsaDBDT2REczJYZkRLNHh5RUxoZHpHdFA2ekVTdFNidXdZZDJnX1ZGVkp1Y2h1MUxRNUoyVnM2RFnSAWBBVV95cUxNMjhFM1VEWl95LUNoNkVtd3RoenBUcUgyd3lsTm1jOE5KaldFbkdXYS13eVp2RGZ4eGNyV0huNEUzbHB3aTN5UUVzaGI0aEtlcUROR3Vuc1pBMzhIOWtiNEc?oc=5"
   },
   {
-   "t": "11번가도 개인정보 유출 사고…고객·판매자 7458명 정보 샜다",
-   "s": "더팩트",
-   "d": "2026-12-05",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mb3ZQcjVKNjNxRDdqSzJBdGRHWGI0enBDaXhPbWpNVDRsRmMyZ05reVdWNTF0ZDdrRmF3bmpERDN5WFJPWnNHazktNWpmY0tYTU9ERNIBVEFVX3lxTE1mb3ZQcjVKNjNxRDdqSzJBdGRHWGI0enBDaXhPbWpNVDRsRmMyZ05reVdWNTF0ZDdrRmF3bmpERDN5WFJPWnNHazktNWpmY0tYTU9ERA?oc=5"
-  },
-  {
    "t": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
    "s": "지디넷코리아",
    "d": "2026-12-05",
    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WQjc2aTJSRjVpRkhLUWU3UkxWcFVVRG5xNzlPZXNUdi1SdzQ3Y2p1UmlSbVlxdlNOZVpDd3Rwb1hqa0p1eExuNklLY0RfWUJwWmpOZG53?oc=5"
-  },
-  {
-   "t": "11번가도 털렸다…판매자·고객 7485명 개인정보 유출",
-   "s": "강원도민일보",
-   "d": "2026-12-05",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fLXpGSXVJSFBlblhUY1E2Ylp1YVpVU2lYd24yTXZnLV92RlpuUHRjcmpjUlM0NGZtT3MyWGEyWFJscURaNVBKNlZuemw2QWxBTjJVQlBBdDJiaGFScGhjNno3UVJGQVE?oc=5"
   }
  ]
 }

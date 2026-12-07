@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-07T13:42:27.698Z",
+ "updated": "2026-12-07T17:21:11.015Z",
  "count": 40,
  "items": [
+  {
+   "t": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UN2I3RnppUXl6bzgzMllaMXFoVVlwUkcwOUVpYWI3eWVxbmRkMlVoUTgzRU5acDhVd2t1NF9hZkUxOHJJT1V1UWNZaEgzOEx2RHR1OUZKSXpzRUowX2c0SE84QlhXNnJoVFNSVw?oc=5"
+  },
   {
    "t": "미국 대형 에너지기업 NRG, 해킹 피해… 고객 개인정보 유출",
    "s": "시큐리티팩트",
@@ -45,6 +51,18 @@
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUMXdEOGZLVGk4WnRHOGRMUVJfRlMyVnNwd3IteGpqd0tOWV91bWlDYWRUTnVzUGk2Yk5oX0o5RmJUb3p5RGR4OGw3OGNVa1lxLVRHTjdpSWh6eU9RLVpyQk5yUTN6UHVUVG5oaWVzX2ZxSHZKb2dv0gF3QVVfeXFMUFQxd0Q4ZktUaThadEc4ZExRUl9GUzJWc3B3ci14amp3S05ZX3VtaUNhZFROdXNQaTZiTmhfSjlGYlRvenlEZHg4bDc4Y1VrWXEtVEdON2lJaHp5T1EtWnJCTnJRM3pQdVRUbmhpZXNfZnFIdkpvZ28?oc=5"
   },
   {
+   "t": "LF몰도 고객 15만여 명 개인정보 유출… 이름·생년월일·연락처 등",
+   "s": "한국일보",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yY2VBVTU0TnZ5blZwcm1nTnp6UXFjRGhibzA4dk01d1dWaFpJZVRJQ2psRWgyV0drVmhCeUI5MmF2cDY4eHg3NDYwZF9JbTkzWS1CcHR4Q181QUczVU8xUzFHNHhhY3hTQlpENGFlRXhNQmFmblpz0gFzQVVfeXFMUHhWY2ozVzBBRWFGMkFRTXB1T2JwWFRkaWx1R2ZZTTZseVhqTWRJR3ZIWmdhZWF0U1BhZHlzMEtrYklBWGZKakFlZTcwYkx3bk5TSUpvMWl2QXZJVmwydGZ3enNUSzc2XzRLamlBY01xa0VyYw?oc=5"
+  },
+  {
+   "t": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려",
+   "s": "보안뉴스",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NjRtSm1HVE1wZlZRZTBBeEZoRHBPbUt3MGh6X3FpUHdwTU4zT3dFdDFaUHpzQ0J4SVg2T3FNaFgtWFI2YW94N0NMajRSbVZZX0FLOHNUQnY1eFF6dWF0UnpFN25ueHVxeXNz?oc=5"
+  },
+  {
    "t": "송경희 개인정보위 위원장 “개인정보 유출, 새 위협 아닌 미뤄둔 숙제”",
    "s": "한겨레",
    "d": "2026-12-07",
@@ -57,16 +75,16 @@
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rSlEzYm5POGE4clJxb3Ywb3p3ZFdYTkFVYUpQTk5FU241SC1GRGxwOGx5MzNmbFpOX2k0UkNja2hQVEFib29UT0hVOENDV1FTTjI0ZHJVVnNBVTBmT2pWM01hM1RLams?oc=5"
   },
   {
-   "t": "국책은행마저 뚫렸다…산업은행 고객 216명 개인정보 유출",
-   "s": "www.ppss.kr",
-   "d": "2026-12-07",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zSkxEaUc4YVhRNG1zdl9jYWRKYi1xQndfX1pKT0FjdXNSY1FNLVFUa0tMaUkyS3k5RVVyeV8wckkxN1FaM1JkQU5LMmVHVWU2NE9vajhfQ2p5Z3NJbUhSMUMzSVg?oc=5"
-  },
-  {
    "t": "산업은행 해킹으로 216명 개인정보 유출…“주민번호·계좌번호 포함”",
    "s": "KBS 뉴스",
    "d": "2026-12-07",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvMDI1dy1LWVA1SGEzUzNfRWNlTHlsYnp3TFFUTFVSenplTlpnYktpbGp4LXRQcWJOZGoxRjdvdXpqRTFDU1VMVGJpWlBGZEh5V1dYa2Z6RXBnbFE?oc=5"
+  },
+  {
+   "t": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
+   "s": "데일리시큐",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZEd0VHBmckJYZDgwWlJGZkV6b3l1V1hZbDRodWRwdXFmSUVSMHBWTnB0Q3ZxWVhBcEpITVVKWnhpT21rWk1xQlFEcjNFb1hlWnQycFNybURJUTZ6RmNmeEV3Q0FKLTBzVS02Wg?oc=5"
   },
   {
    "t": "금융사 해킹 땐 매출 3% 과징금…ESG 공시도 의무화",
@@ -121,6 +139,18 @@
    "s": "글로벌이코노믹",
    "d": "2026-12-07",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFl0SkJkQTlCSVFpRm9XQXZzVmN2Y09rS1piLXRWdS1OaWpZM1laaTFVS25HNlpIcjR4b1F3dHdDd1BEUHVTbGdWLVpnSnNRTEJ4a0NWRDlrR0lmWXJLaGM3dHV0emdVX0oyQXdFa3c1SmlXZzBQeG5sYy10RTU4bmtRMTRGLVJ3U3c?oc=5"
+  },
+  {
+   "t": "LF몰, 고객 개인정보 유출…“2차 피해 없지만 추가 피해 예방에 만전”",
+   "s": "뉴스투데이",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBR0plMzU2d1JJbzJCZW05RjNDZkQ3WXRLZ1ROd0J1VkFTVURmaWRHdnVKMmJ0WmJ3WXVyQmJsWkVCVklxYXp5WVdyMndsSHRIT2s1STJWTGVtNTJ5a3c?oc=5"
+  },
+  {
+   "t": "산업은행 고객 200여명 정보 유출…주민번호·계좌까지 노출",
+   "s": "파이낸셜투데이",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02eEhLR1lnUFA0RGxrNmZmNk9qM1A5YXJDMFJNQVQxS2NzUGVZd1hQOXJqVHBnUXRfX0lOeS1DM3Nuam1qWVlSY0drcVBRcENPbjBjeEhjRlAtSmhnWU1FREJLMGgwdU96TVHSAW5BVV95cUxPOHJVNmlBV2NGWjE2VFZCOTl2aG5fbDhubW40Wkg0VFBRTy1OTEx5cWZCM3F6ODNlOG1jM2ZiNFh2RUNNQmtyQV9FNWo3SEZBdjBjUXd6dU85Yl9NRHp0TFdfY0FZT3VVbk5CTXkzZw?oc=5"
   },
   {
    "t": "LF몰, 외부 불법 접근으로 고객 개인정보 유출...당국 신고",
@@ -211,36 +241,6 @@
    "s": "소셜밸류",
    "d": "2026-12-07",
    "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aSDFvV2xwT2pkdXg1Mjc3QkFNSE52TERISjhqdkt4SDRiYXd2bHl6OTF6LWx5M21lUGpUMDlleHhmUTVtNUxxUDJrMVpqNC1qUFY5Y0lCUFh0X0tYeUp6SEh1Y9IBbEFVX3lxTE5EbjV6LUU3UW9jbnFaQWh6OGUzcjBvLW55ZTVja201XzlnUjNhWlVCN1JBVERjRDJCVHdIZlhvc2VoNkZUYVNrVVNCaGJIS2xEbXNCSVFlTUpFcm1hckI2UUlSUXpiTW9mWWhONQ?oc=5"
-  },
-  {
-   "t": "LF몰 고객 15만여명 개인정보 유출…\"2차 피해, 아직 확인 안돼\"",
-   "s": "뉴스핌",
-   "d": "2026-12-07",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yMDNPMktDSDBldTNXalFRTGpCa0k1b1U1NF84bDU0M014VlNtcW1qZnVsM2JxTnQ2d2R2eVk5a0U0S3NzV3EzWTFpaEdPQlJmbGhrREFQMWtmLVBt?oc=5"
-  },
-  {
-   "t": "한국산업은행, 해킹으로 고객정보 유출…주민번호 등 13개 항목",
-   "s": "서울경제TV",
-   "d": "2026-12-07",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2MEZvalh2aElOQkZ3RDE3UEF1STBuZVNFRVNZSXlTdi1CUy1lXzNZRWoxSHBrb2JZdHhwN3pHMFlhcVFSb2RjQVJlVWdzNTRrSkZSeFFxSHJycFhJbFI1UEg4LU0?oc=5"
-  },
-  {
-   "t": "고객정보 13개 항목 털린 산업은행...국책은행 보안 역량 '뒷걸음'",
-   "s": "핀포인트뉴스",
-   "d": "2026-12-07",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93SFZpa25HekVKTEVjc0tZZWZiYmJhRjRXR0l5OUJ5VkVRQ2ZYcmRjUVlIN3pBYW9nUHRDRTVVVWhHZk8zajlVWWxlMW9fZVlHTk9sZFdSd2dxekx5a3dESllUcnI2RHlWSjJHajZiWmJ5dExFZXpz0gF3QVVfeXFMT3dIVmlrbkd6RUpMRWNzS1llZmJiYmFGNFdHSXk5QnlWRVFDZlhyZGNRWUg3ekFhb2dQdENFNVVVaEdmTzNqOVVZbGUxb19lWUdOT2xkV1J3Z3F6THlrd0RKWVRycjZEeVZKMkdqNmJaYnl0TEVlenM?oc=5"
-  },
-  {
-   "t": "한국산업은행, 퇴직연금·뱅킹 해킹 확인... 고객 정보 13종 유출",
-   "s": "보안뉴스",
-   "d": "2026-12-07",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4a1FCczVBSldFQXVjdkNFVDlCSGRMd1pMeEFub0l5X21IYXk5TVFyUVR2WnZFaFIxc1BEeW9FZ2V2YVBYZGh3dHV1ZmNPdTdqVTZMTmRoWTV0WDdCSy14X25aVTBocFRCdGlJ?oc=5"
-  },
-  {
-   "t": "연쇄 해킹, 국책은행까지 뚫었다…산은 보안인력 시중은행 5분의 1 '정원 족쇄'",
-   "s": "전자신문",
-   "d": "2026-12-07",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RV3RRU18zbXY4MzdNbE9tajVyOU52R29xTFUzMVJpZ211elJxemdjMndmWUthTTE0SjdiNVY0S2RvS2cxcUh1clVVSHJVdw?oc=5"
   }
  ]
 }

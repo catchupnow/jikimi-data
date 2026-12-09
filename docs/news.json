@@ -1,18 +1,84 @@
 {
- "updated": "2026-12-08T21:09:40.781Z",
+ "updated": "2026-12-09T01:41:20.876Z",
  "count": 40,
  "items": [
+  {
+   "t": "개인정보 유출 올해만 1019건… 무너지는 대한민국 정보보안",
+   "s": "경인매일",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5bk8zN00zdk84TkJCclBUa0Q0ZVUyaWhCNFJnT3dfVkRuN1Y2QVFtdkRxVnRlRmR2a0pzLVB2ZE83cVJYRWxMVllKNmhZT1dZRTJ2a0g4ZXFocHU0SWcwRUFDR0J1U2ZW?oc=5"
+  },
+  {
+   "t": "NHN페이코 해킹으로 606만 명 개인정보 유출…현대카드도 80여만 명 유출 정황",
+   "s": "뉴스21 통신",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iZFczdEJJTkpjT21RclpaSElpUHVOT21yTW9pekhiTE5FVVZKMm9Ib3JOdmV4RU1jd01UUDhuY0lyUWdLM1hMaThkYkpITFA2V1RobjZR?oc=5"
+  },
+  {
+   "t": "현대카드, 가맹점주 개인정보 유출…80만건 규모",
+   "s": "비즈워치",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZTEhkNWtFN0NxMDdVT0g5U2pqZFBOU1I2YzVxb1FVQ2NkMlhWQkxHaE5vbjJ5NTRRZzdyemNydVh0YWtMWGZfcWtVS0tlVjFQdElpVFpJV003ODM1SXdhWXNTYzVCNVVyWE5v?oc=5"
+  },
+  {
+   "t": "산업은행 해킹에 퇴직연금 고객 216명 정보 유출…13개 항목 샜다",
+   "s": "뉴스저널리즘",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KZlFtTWFMS2FSNHhmb2x0Zm1OVGNadXBlOFhCbFgzcXlqa1Y3MG5xZzRvSjBBODMtU1UxTUJMYktUTldPMGtpZy0tMFR4My1KaVY0bHRobGp1bFE0azdWRlZZMlNRY0RON0lz?oc=5"
+  },
+  {
+   "t": "페이코 해킹 '606만 회원정보' 유출…NHN 9%대 급락[핫종목]",
+   "s": "뉴스1",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DTnFFX1loSGJMckRkdFN6WFFNMHhhS2t5a0dBWnl2dHJuTjVlQW9takVqQ0pNTm5IYVg4Skp3REFocXoyTGxhOVpXSGotRGdvQm83UTYtalJtYnM?oc=5"
+  },
+  {
+   "t": "[특징주] NHN, 570만명 개인정보 유출 사고에 장 초반 10%대 급락",
+   "s": "연합뉴스",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSa3BxMWVfdGk5VndDWkY0c2xyMzRnUHpYT0ZGd0JqRFRBN3YwOXc5STNZdFA2WENEVXFDZWF2ck9BY19aYkxzaXhtV1RETjZaRXdsZkpuTjUzWVXSAWBBVV95cUxQaHZGYVl2RnhySmRqV2dUazV5VW0wYU5ZSzl0LTZ0ZGwyRVZEWUItTmpHRXF2dkJpNHZFTk1TbHE4MVhGUllCbUdZY2NEbFNqS2NKNU9zUWtGMWxPWUtCZW4?oc=5"
+  },
+  {
+   "t": "[개인정보, 안전지대가 없다①] 커피 한 잔·여행 예약도 불안…일상 파고든 개인정보 유출",
+   "s": "에너지경제신문",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yN2tyWFI2TVVlNkU5Qk5nUXg1NExWTS1QLThiM0Rkb1JxN2xiQ3JLMV9sd2pQOF84WTVhdGRlS3VYb20zVk9kRklWY3Y0UmQ4V2JIVkZoVTQ1bWM?oc=5"
+  },
+  {
+   "t": "현대카드, 가맹점주 개인정보 80여만건 유출",
+   "s": "데일리브리프",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QOUc2VmFwZkluSzFEcUZHVTFCanl4ZEhBOGV6ZTBHN2J6ZUV6TVJwR2t2ZkhOb0hJLXBkXzVrbkFRdU4yTTY1YlZUWXVCXzJvX1ZYYkd2amR1cnBjX3BhalgtYjRVSHc5QWwzbEZ3?oc=5"
+  },
+  {
+   "t": "산업은행은 왜 개인정보 유출 다음날 '98억 보안관제 용역' 공개했나?",
+   "s": "데일리브리프",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTmFSNDVuM0RadUVhTlE3V21vYVVBT0d2RDNVSEI2TTRBdkR6cHlfTFZyakFxS1ZkOHRaQlFPM185dHptdWNTMlJ4NS1tNmg5bWpQNU1GWGJBdldNNWFlanFTdUNzZHYyY1UtUGp3?oc=5"
+  },
+  {
+   "t": "현대카드, 가맹점주 80만명 정보 유출…개별 안내·금전 피해 보상",
+   "s": "뉴스인사이드",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBUlBvOE8wQ3VfZGh6LXFfZ0xRclczVTVCVlVLY19vdlR6cDVxRE94ZmNTX2JTRl9WWWlvajBzOWpTSGpmSFAxUkl2TzFVQ1p1TEVIbkItQm9QZ2hwMnpjQ0ZXV0tBS2R3WlVzbFZB?oc=5"
+  },
+  {
+   "t": "활성회원의 3배 털린 '역대급 해킹유출' NHN페이코…기관·경영진 중징계 가능성",
+   "s": "뉴시스",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCRnUtOGFVT3pvLUxWUU0wNV83RFJKOWhnYXJhdDlEQ0s5dVU2ZzBxbTVacWtIQ0RTUmFzRHVzLUo0aEdzQVVOXzFuNy1xVzZOWm9vOEVGZGJEQWdhLTFBMdIBeEFVX3lxTE9tUHBXYXJRZFlEMUZhRGhFOE00Z3JGdnRDcHhjamNyQnN2SnJkRFBfVUxJR1gwb3ZjSm44cXViNTdINHg2WGxmV256MmVPUjJXVExCbFlHSVJGXzNTV1V3Z2lQV050TDhKZWJweExUNC1hUUE1bk0zTw?oc=5"
+  },
+  {
+   "t": "NHN페이코 606만 명 개인정보 유출…경찰 수사 착수",
+   "s": "연합뉴스TV",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MTTVPV2pTQ0xrWnUwS1IyTTVRczJ1NmtGRWNpY2NzZHBvSmpnUlJYWkFYeVR3Tm8yNTVIOEc0ZjlDVk1EeGF5RE11azVTeFJ6amdLdHJOdnRJS2VkYWRmMWpTLXM3R0E?oc=5"
+  },
   {
    "t": "NHN페이코 개인·가맹점 606만명 개인정보 유출…계좌·주민번호 포함",
    "s": "머니투데이",
    "d": "2026-12-09",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yV0ExVTh2ZXFEOFpQN2FXaUdpd3R2bXNhMnZMWXJhRFZESDRROVExSUxkSWtvdk9QM05yTmVXSDVPcnpIRDJJaTRvejVlZngxRUxLdFYxREJubTFRSEVKeTRiRHBQc0nSAWxBVV95cUxQcGhWWXJNMjM4R2RHMjA0TDFWQ3FxdmFEamdYS2ViZ3NPQmpySG4ycEM2azRzdlBSTXl1ak9oXzR5WGlOQU1qRzlvd0pmUlRHaEFWcl9kNDJZWFNEU0pURTBxcVFjU0NrbExBUjc?oc=5"
-  },
-  {
-   "t": "예탁결제원도 해킹 공격 받아…일부 개인정보 유출 정황",
-   "s": "뉴스토마토",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jM1VTSnN1VkY4SU9NdEowaEFLTld5N0NvVEhrSXBZcDdLTHNDbm1xRWluSkxyUF91MFZqRHI2WjRBN01vZ05jN0pZLTFOai1DckFDRndMVlp4QThDbW1HYQ?oc=5"
   },
   {
    "t": "삼성증권, 유출 고객에 3만원 지원금·보험 제공",
@@ -33,10 +99,10 @@
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1heG1IYVB1aGgzVHdxR0tERy1qVnl4NElqQ0FaVW4xd3hCOThvM3h1Y3FVWDdvUXVsWGQtZWxmWnJXcnMzRnpOWEs0S1dtZ1h6dHNzRXh5V1NoNDg?oc=5"
   },
   {
-   "t": "해킹당한 NHN페이코 ‘개인정보 570만건 유출’ 서울청이 수사",
-   "s": "JTBC",
+   "t": "호주우체국, 고객 약 500만명 이름·연락처 등 개인정보 유출",
+   "s": "뉴스1",
    "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HOHVET1ZaTHRFNUFjZ2lsM0ljMHRWZEZ1cmx2aWl0endiV0R2el9aMG5oTUpiWmZTbTRhV0F3SFdwLUxiZER6NEM2SnUtWTB4ZVhCdQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FdnEyWE9tVFRrNUh4V3RNRHFHTy04M0RnVFV1QXc0NkpYNjJ2MVVuV3NxbWhGcjFVcmZyZ3dHYlNuNV9KcWhGZm1neUxWLTQ3V05ZNEhNbFZ2MUdaRmc?oc=5"
   },
   {
    "t": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
@@ -45,16 +111,10 @@
    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wcmtFZERHUWtJMmVpNU1LQlBLWjk0M2JjaFJmY2Y2UC1yVDFOdnVWZV8yWVZKTEM0eHFrRU1PbDc1VnRCMVk4RmJIaEh4dS1vajBoMUpwMEIzS0Zva0U5edIBYEFVX3lxTE5wcmtFZERHUWtJMmVpNU1LQlBLWjk0M2JjaFJmY2Y2UC1yVDFOdnVWZV8yWVZKTEM0eHFrRU1PbDc1VnRCMVk4RmJIaEh4dS1vajBoMUpwMEIzS0Zva0U5eQ?oc=5"
   },
   {
-   "t": "현대카드, 개인정보 80만건 유출…카드계 첫 사례",
-   "s": "연합뉴스TV",
+   "t": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출",
+   "s": "서울경제TV",
    "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WeFE1alM1TnpnSjJyV3RJQzlWRjhhSWZPWFhSdmdnTE5fX1BHVHJUUTd2SVFUb3JkUVVTNVlseTBIV05oRTF2ZWNsTnotQTJnV0l2WlpPM3JHcHVOY09tWjVKdzFjZTA?oc=5"
-  },
-  {
-   "t": "경찰, ‘NHN페이코 개인정보 유출’ 수사 착수",
-   "s": "KBS 뉴스",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV2tmSDh5N2hVUGZ2R2hiR0lFQTBCTGZ4eXlKejh1QmwyUC1sX21mR3I5MDhiOW8wRHR4bXplWEkzbkRLdVZYUjFac1hqSUhzb3R2WVpUTk5Nb28?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yNlRCQU1LWDdGMEVpVXZZUTJWMzl2ako2UFFMOFFRY19NWjE3WGE5N3pQODBLOXRIb25mMGNsX2NpRTk0Y2NQZHRieDJSbU5mSVQyVlhrY2ZkRUFnT2V5SllGRmY?oc=5"
   },
   {
    "t": "현대카드, 해킹으로 가맹점주 80만 명 개인정보 유출",
@@ -67,12 +127,6 @@
    "s": "재경일보",
    "d": "2026-12-08",
    "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sSUhoUFN6MnJuVW50ekxGZ0c5Q1FCNmZrMDNIXzZJNFg3N1JfWUFENjRaQlhpQmF2LUx4bzMyR0FrV2JvYjVDWjNNWQ?oc=5"
-  },
-  {
-   "t": "경찰, NHN페이코·현대카드 개인정보 유출 사건 수사 착수",
-   "s": "뉴스핌",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lWkFPYWY4WURjbFZxbWZtNFlMd2hBZXBKTHNpV0Z1NnVldFI4YTN4TGZURFlwNXJFTmpUX0d5d214X2VzWlFKVWc0RVdCV2doZmNHbDJaZ1M1N292?oc=5"
   },
   {
    "t": "현대카드 80만 개인정보 유출…피해 규모?",
@@ -99,16 +153,16 @@
    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RWVpYZUVoOXM2X3RabzJoNWplT0pzdlIxdFZ0Vk1HQ3Fxd3YwSXZsamFKRThCYmoyMUpsOEZVSFE1RkpFSWhkNVdEV3NWbjdSdUhrX2pSSm9kTzBManh5RQ?oc=5"
   },
   {
-   "t": "NH투자·삼성증권 이어 NHN페이코·현대카드까지... 경찰, 금융권 개인정보 유출 수사 착수",
-   "s": "조선일보",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY0lxNTlDTVFNMVc0X0hmR3JELWhEWkNCYlVBeWR3dkZNbkxwYkRWRzczNFB0cEtGR3lTUzNjdzlnU19MRTd0SWgyTE4zWWVMa1lvSmxPNER0UnNXWVdvVG9FY2JNck1KVWlPZXJwdHVHYmVvUTdncjlQaGpFdmtBU2Y3bXlDZw?oc=5"
-  },
-  {
    "t": "현대카드, 가맹점주 80여만명 개인정보 유출",
    "s": "뉴스토마토",
    "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLdmR2REZ1RllWMFNLSUhyS3lDdk05NmhoQTh5QklUVndic3lSQkhMS2xIYnYxd0NqcktwamZMVjNtXzdIVS1sellHcGpHWmVnc1dpTWJQLUxBVXp1VGFyVA?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81MlhYQjJvdXo0WFVlYWcwLVBnTVlGaXh1cjhoenhRUnRGZEtEMzZQaHdBblFjaE9HWUJ4YTlJRmtSZlJlOGNNN3NZbHgzNnZYZ083N2MzSnVVZ2RDbFNWMw?oc=5"
+  },
+  {
+   "t": "현대카드 해킹으로 가맹점주 약 80만명 개인정보 유출",
+   "s": "대전일보",
+   "d": "2026-12-08",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhZ0VnXzBaTU9FVXlobzVKVjk0LWM3cWZmcjFLV0pXZEEtS0lnekRBeGFuazdrVUhpY0lRck9HYmFoMVFaVV9ZYmM4VzVqX3djOWc1TkU1VW1XQ2lHNm5fTVBxWW1WaHg5NjNYRjktcHdQclXSAXNBVV95cUxQYWdFZ18wWk1PRVV5aG81SlY5NC1jN3FmZnIxS1dKV2RBLUtJZ3pEQXhhbms3a1VIaWNJUXJPR2JhaDFRWlVfWWJjOFc1al93YzlnNU5FNVVtV0NpRzZuX01QcVltVmh4OTYzWEY5LXB3UHJV?oc=5"
   },
   {
    "t": "현대카드도 당했다···가맹점주 개인정보 80만건 유출",
@@ -129,16 +183,10 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zbzhVcFJqMUVuZ05vSUlGU2pnckdwQ2I0VTZjSEtFNDJsTWphN21ocC1oR3E2dzI0RXp2WGtUclAzZF9aR19XLWFPVmgzTkJRckFYZWoxdW0zanJLaGxnV1lvdXV5UXVvOUZj?oc=5"
   },
   {
-   "t": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출",
-   "s": "연합뉴스",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fTG5ycDBHcXJMcG1YNHFXell3U29JMDBIdXUtcElSbDhuVHYzNEx5Qi1ZamVsMlJ5OThGX2VXY0JGYlI0YmpWV2FUNEtuQWJ6cHJYa19JaTc1QmvSAWBBVV95cUxQLV91TndOZTRrZWhaTzA2ZXk2MzVUS1dfQ3Qzb3pqRnpwVXR0Q0JzV1pwUUZ0cm9Zd2J2UnJxeURVUUIyY1FuYURJV3ZwcktYS2tDTFNVT3EwS2JvNG1OMnU?oc=5"
-  },
-  {
    "t": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
-   "s": "경기일보",
+   "s": "MBC 뉴스",
    "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FeGVQRDJ6TnhZdEFDT2tWemtkSHJhT2NvYk5iR2ZDRUMyTkZ3NXhhUjhUZEJmbFdlZGQxcDVtMjYtYU1xVHYxNVRjNlpTNjVqQncyRVY1Y0lWNmc?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxVEVXWm52MDgxOHJIbUY2U0liX0xfblRWaExQbmRIRkluNlZ2SWZ3OWVTT3FzdV9vRWlCSXZoX3hyU3hTVGlOalFjblZkbmZIVWw5aC10bG9MZkJRWDhQblhmalJUUTJBTUdNMW44Q2F6Szll0gF0QVVfeXFMTnF4SWUwR1hjTElsSVNpb01OUkxxUnJUVmxIclpwMmZoY1hKNXNSdi1EUHpPVmtNVEZnZnBqVElldEM4cWwxLTVUeFpJTUp3ZXdJU3pOaDhpazFpT3RTR1JNVGgwc3A5NHBGbmZtekhqeGEtSmw?oc=5"
   },
   {
    "t": "카드업계도 뚫렸다…현대카드, 해킹에 가맹점주 80만명 정보 유출",
@@ -165,6 +213,12 @@
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1raVZFSnFrWFJubXhPeE05OGlYNmV1Zi1vcEswTXJLTVJzZm93SHlKUE03QS03UFI5cjVrT0NmRE5GRE04eDRYZE92NTAyUQ?oc=5"
   },
   {
+   "t": "NHN페이코, 개인정보 유출 사고…결제정보는 미유출",
+   "s": "Daum",
+   "d": "2026-12-08",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KSlM4VEVTejJaOGdpa2swaHl1dGtITERwOEJPZ053cHVxa3E0Z3M4R1V1WjhLdXpHeldpS3A5RnVvS3ppT1E?oc=5"
+  },
+  {
    "t": "파르나스호텔앤리조트 해킹 고객정보 유출…추가결제 주의",
    "s": "메디컬투데이",
    "d": "2026-12-08",
@@ -187,60 +241,6 @@
    "s": "디지털투데이",
    "d": "2026-12-08",
    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZYllsZ0s5bEo1eWpnRHM5Z2dTLVJDVHpzUzJfY2kxbnpjaGpTU2EyRVB2TlBfRjBrUGRQd2VaTVIzMXRudXZBVXJ1MXlBdUJ5Q0hhajhVeklRRHY2RUx1MmxQdnJSTkUyTmZQclMxLTdhUUU?oc=5"
-  },
-  {
-   "t": "예탁결제원 증권대행 사이트 해킹 공격…개인주주 정보 유출",
-   "s": "뉴스웍스",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jNjRoamJTOGY2ZTBEZWhHVEZRSHR3Ymt2UzVwWExwYXFNUzViN0UxVWt5dEszTmVka1V5YTRrb056d2pwcUd2WDVtVHdET0tBQ0hyU0N6RXE5VVRCcWFqMF9SQlFkMGxXRzlPTnVCWdIBc0FVX3lxTE84WWN2ZjhLV2VlcEoxaWVET2s5cWlhcWt6aTBFWHZPWlE3OXMtd1ZFRG80Zk9VWE1rVzgyVnFPZGtDMU9sMUpISWE5MzFjSC1Hd0ZLaFNSbm96aUhjRnBmT2dXdkpvMEkxR3BvZURPSVV1aGs?oc=5"
-  },
-  {
-   "t": "NHN페이코 해킹에 606만 회원정보 유출",
-   "s": "뉴스토마토",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16V01KQVAzc1prT1oyS1h5eXBFQjdZMmc5U2dmdWdMS3ppeHBtc3N4MEFUVHVrajFsOWpfeXZGVXRXeVRRWFYyQ0lOSkNvdzV6RnV5c25BSE1EM1IxYnd3TQ?oc=5"
-  },
-  {
-   "t": "NHN페이코 해킹으로 600만명 개인정보 유출…계좌·주민번호 포함",
-   "s": "동아일보",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YMUU3clFEWG1MX1piWFdPV3JwUTJnY3o0c0ROVGRneFJqRUQ1UFRfTVp5c3Q3YXFkRmJPcFNGQ1l5SnBMV2lKNW11WGo0WTlZcnNYWFJjanRXSGFCU2pJTmNzbUE0Z9IBZkFVX3lxTE1YMUU3clFEWG1MX1piWFdPV3JwUTJnY3o0c0ROVGRneFJqRUQ1UFRfTVp5c3Q3YXFkRmJPcFNGQ1l5SnBMV2lKNW11WGo0WTlZcnNYWFJjanRXSGFCU2pJTmNzbUE0Zw?oc=5"
-  },
-  {
-   "t": "NH투자·삼성증권 개인정보 유출 2만1천여 명…증권업계 보안 우려 확산",
-   "s": "폴리스TV",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90TERyQjMxeVhyU3MxaWhLSDRyRm5kQ1h2TWJMYnI1bnh2a05HelVTYmxMSlh5azcwOGNXQ3FOWGxUajZDSkhvUjBjWnhwdEwwSnFhU0ZVZkJKWllsc1ZDczF2YWc5Z1hhdGc4?oc=5"
-  },
-  {
-   "t": "NHN페이코 해킹으로 개인정보 600여만 건 유출",
-   "s": "KBS 뉴스",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Hbm5pY2h3ajZUeEhfTFJuQV92UDRkRXMtdHp6cEh6UzQtZ1lyeWZWV2FJS0tZMXNLbWgzMEdoSl9mLXVMc2NjYW1zdkJyd0cxazhKUmItNXhEdEE?oc=5"
-  },
-  {
-   "t": "예탁원 증권대행 홈페이지 해킹 정황…개인주주 정보 유출 우려",
-   "s": "조세일보",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBU3NVb3F4TVV3Zi1KSVRCTG1qSWRQeXR5R2RnWmNsSTlQNmxJZG05dW01aVh0dlBfdXVrdXFPdFVfaUppVVFaa3BULTFnNmo1YWJrVFpsdE5Nb0Z1U2tMY0lCazNpSnFLV3FnRDc0bm1UTmRi?oc=5"
-  },
-  {
-   "t": "NHN페이코, 해킹으로 606만명 회원정보 유출… 계좌·주민번호 등 유출",
-   "s": "천지일보",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OU25fdm5PNDdXdDQ1ajBLR0lRcVRkVEZTdExhWFFzMDFSMno4LXR2VEcyMjlueEUwMVBsNXpTeWsyN2NUYkE5elc4ODY2aHVpMFlqSTVUQVMweERMdlhzbGtMR21XWW5rd3c?oc=5"
-  },
-  {
-   "t": "NHN페이코 606만 회원정보 유출...일본 NHN테코러스도 해킹",
-   "s": "디일렉",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BalV0SklGc09oOEFjWjdtN0FYdGxXUVpoSnlpQlhEOU1RbmlVOHlLNFpTXzNhZTgzNTBYRzlVWlhXNUhVUEt1SmZCR09Bamh4Ylc3bHVRaGJjd1RJcXVubGtCeFF2dw?oc=5"
-  },
-  {
-   "t": "NHN페이코 해킹으로 606만명 개인정보 유출…금감원 현장점검 착수(종합)",
-   "s": "뉴시스",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11eHRubkxlT1pmU2ZKX1VxUnNmRGZGeURtZjlFTmRUcXZMd2hzcFJzVlpqOHNPcXpEbUFtNVlpaEhoaFRNbjJYaW1qTHA4Y1Y3ZEgwUGxjbWg4Z3IxMmpaUNIBeEFVX3lxTFBVc3VraDh4cVp4akJFaVpiZ3N0VnJMTVBPMUJOQXNrYjhUOEtCREh2NVNMMXFnUTFucFgwMDREam5fU1ozQVBJdk1RMlcwdXRDTk4tMmxyTXNXZG43dFZ1RkRCOGtZTkpLdm5CYkFTMTlXSzFrbWNWdw?oc=5"
   }
  ]
 }

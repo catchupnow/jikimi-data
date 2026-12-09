@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-09T17:49:01.990Z",
+ "updated": "2026-12-09T21:26:28.941Z",
  "count": 40,
  "items": [
+  {
+   "t": "NHN 해킹 도미노…페이코 606만명 개인정보까지 뚫렸다",
+   "s": "한겨레",
+   "d": "2026-12-10",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Ny03Nk9DMGhybWJWbDVSMDYwQVV3dkRZMHpsYXpTQzJnOWhsd0ZHSGM0bXZESEFpa3NjT0d4SlF5cXhLVFUwc3hSd1JGT2Z3a1VrNXRkcTBySzBrNWR6bg?oc=5"
+  },
   {
    "t": "스테이플스 고객정보 또 유출",
    "s": "캐나다 한국일보",
@@ -54,7 +60,13 @@
    "t": "NHN페이코 탈퇴회원 개인정보도 유출…“문자로 통지”",
    "s": "KBS 뉴스",
    "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vaGJiRms4alVVaUdrVW15cFZqS2oyRlBhWUxxLUxRSUZrcmMxOEVaTGhoS3JNeWUxbm5FOU85OHBtdG93OXQwMlpQeEczTU5YSnRwdzVaQUhUVGhuOURUUFI1M2RHUQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1USVlwV0xrT3JrRm5ULUI0R2V3NEpBUFI5SGZZVjlDdnpHSHItUy1wWE9qQW5iaUlfdEVXU0l2Z1B5VVl4ZTY5cVE3cVc4aVJfbnFSRTlIbEYybEk?oc=5"
+  },
+  {
+   "t": "[경제진단] 금융권 연쇄 해킹에 칼 빼든 국회·금융당국·예보…금융사 책임경영 시험대",
+   "s": "https://www.ppss.kr/",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96WGR4bmVidnVuYkd2UmNWS1U1bTVvbTluT2JTTE1fQUUta2piQVM5d3lYb0VoTlVRb2V4NDlBbHRZZmVGQUpxN0hXWXhucldCZHpaVllpdUZqZFVkOTdMUVpNM2c?oc=5"
   },
   {
    "t": "웅진씽크빅, 개인정보 추가 유출 확인…이름·학년도 포함",
@@ -93,10 +105,10 @@
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XWloyamVNSFhleU5LSzRNSV9mbi1PZXBIZk5rNmFHZ0dBUjlWdkZsNkVVT1BXdlBPMlFQT0JQSllNX2dlV0dFbEE2bHJWV1dGNWN4NTdENEdXdUnSAWBBVV95cUxOYkpsMC12WU1tenA0eklxdnVGT2g4bmZhUkZrZzFXeW9FV0Z3bDMxNGc1SnNwWWtJVjJwMjJDV3I4TjJXNUd1MTVGc21kZzJHbk5Pa0tHcTF1dnZFUjFRWnY?oc=5"
   },
   {
-   "t": "SOOP, 해킹 공격에 일부 이용자 개인정보 유출",
-   "s": "매일일보",
+   "t": "개인정보 유출 뒤 명의도용·금전 피해 입어도 64.3%는 구제절차 포기",
+   "s": "데일리시큐",
    "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oNmV2QmNRZW5QMUdPQTNhUVVfUWdyc1hUa1VVUVlYOGU4Ym5tSzE4R3RGYzNocHlIQVlfQjg1czlyaFlJbnhIaFZiNG82eDNrVWJlQ2ZmTDNkMnN6QmlneUREaVo?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lbm96LVpDVlJFMk5jQzMtMWF2OUJ5eWgtUGRicmFxQVJfRnZBZWJaeFRFX1lKdWFxOEtiUVBhZ1VVbXY5VTdPbmdzOTBDYzNKZ2RJRnhCQVd1blBnTWFkaXpsV2NCNDNzcE5qMQ?oc=5"
   },
   {
    "t": "해킹 피해자 64.3% “구제 절차 이용 안 한다”",
@@ -127,12 +139,6 @@
    "s": "연합뉴스",
    "d": "2026-12-09",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xakR2bExuOWlqOXVLUktQZUFwRzdjbDFvMVB3dXZKU1VhSzlYWmFoVktiYnlQN2Utem5ETElUOVF5YjFjUnZJMldwWEdSeEp3TEoxOWFEeWdTX1nSAWBBVV95cUxOc2NQUU5jU0l0c2hBNGZwT1dtUG5TMXA1bFhyd25aWjM2UVJ0eUp4d2hZamNNbkNfMUJXOGs0aWhGRlEwOTRtYWlvaGVRS0NYZHMxQVVxUUlwRVRsTFRfeEo?oc=5"
-  },
-  {
-   "t": "현대카드마저 뚫렸다…가맹점주 80만명 정보 유출, 금융권 보안 비상",
-   "s": "지이코노미",
-   "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84dF9BWXdkamRwQ2R3WV9jOGpaaVZVNnJkUEVDRTlmbWN0Z1FEbW9DZHV1RHRWNEtrNzNoeHZIWXRlWjFydFlmb1RrTFJLczRMLVNEMzdUNzVEcXBnN1dJelowR0k?oc=5"
   },
   {
    "t": "NHN페이코 606만 회원 정보 유출… 광주 데이터센터 해킹 여파",
@@ -214,9 +220,9 @@
   },
   {
    "t": "호주도 AI 해킹 대란…최대 유통업체 온라인쇼핑 이틀째 마비",
-   "s": "KBS 뉴스",
+   "s": "연합뉴스",
    "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kV1dwQ3ZhTi1jWTl3dkF1Z0pZbDBjOUVnYU9kVWlGbGQ4dThLZDE4VmVIRGxyTkZkWkVJQ01JV1NlamozSE5RcWpuRVJWTDFDeTZ0VFpvZmtaRlU?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyT3k0U3lHbXVCUDBJSUxLVXNWdDM5bU9MVndidzJHenFuQTRwZWI2S00wWURITklRSHVqQjU4OFY5aU9UZFNzcm1mZzkzWTRKVTBzR3hHS3pJdURBNl9yRNIBYEFVX3lxTFAyT3k0U3lHbXVCUDBJSUxLVXNWdDM5bU9MVndidzJHenFuQTRwZWI2S00wWURITklRSHVqQjU4OFY5aU9UZFNzcm1mZzkzWTRKVTBzR3hHS3pJdURBNl9yRA?oc=5"
   },
   {
    "t": "해킹 안 당한 업권이 없다…이번엔 현대카드 80만명",
@@ -235,12 +241,6 @@
    "s": "MBC 뉴스",
    "d": "2026-12-09",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LRlBBanZWZi1tc0JOYXAzYTJaOHlTajFDWmR6ZUxuQzRzZU5wczB6cE1fX09YcXZ3ZTNZU1hWMjluN1ZoRHVBcGVyTGV6LUEyYTFnbnpCMzcteEllN2kxa1Rnb2dkaWpEM0JleWQwNU9WWXNqSGIzTNIBeEFVX3lxTE1aTWdNTDNYLURtSlB4dURQNGtGeDRRTEhNdUxaaVFtYTQ5aGotYmRZUDNiUFhGX2NvdWhMbE9PdjhxdzI2ZHN1N3hhdTRScU9FM2h0RHRzZElqSEV5MFBROVFkNVhKOWpiYkE0MFo4cUdxTm5rcWRnZQ?oc=5"
-  },
-  {
-   "t": "[김재섭의 뒤집어보기] 개인정보호위원장 송경희 \"개인정보 유출은 보안 숙제 미룬 탓\", LG엔솔 공장 셧다운 사태로 정신 차릴까",
-   "s": "비즈니스포스트",
-   "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kcFQ2dFY4bFRJbFJfdTNQckIzYnBFNjNoeGRyWGs3d1g5d3dDdjJQcDRmWXdWeFUzUzNZU0t5cGRCNVhmUjBxT2tiMjZIU2Q1Sm13anZ4ckFBS1hPcVZMRkVadUVGUXpVZTFVYnZsYzVzRlE?oc=5"
   }
  ]
 }

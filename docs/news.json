@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-11T10:02:42.748Z",
+ "updated": "2026-12-11T13:59:39.423Z",
  "count": 40,
  "items": [
+  {
+   "t": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZmZsSi10eXljUDl4MzlmN0ZmUjNJclJxU0hHTGJVbFRSbWdWSlRMWnNteVo5UkxPUkU3R2MxMjJhenJLc3FkMWNMRDZVMFBMZUl6dmhheE94dmJQOERnUnJDd2xvbk5LTzVzYg?oc=5"
+  },
+  {
+   "t": "BGF리테일 해킹 피해···고객 개인정보 497건 유출",
+   "s": "뉴스웨이",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MOEdOZnhCM0VVdExRZFlHcDdaY2pkdkhHYTVZTm1KMzNoU2ZyTTBvdWFnV2hUVWNiZFpNUnRvUDhGRmhSNnRlM0lURWh2TmpJWWxIakVZdlpMMUx4WXl2R0R2bWlickFzVnc?oc=5"
+  },
+  {
+   "t": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
+   "s": "데일리시큐",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcFZiTmpNTmRNSzR6RkVpSks0WjZNS1lVaGNLWnRsSUdxNzZtYzdGOHJCMlUxTFhydkNDVzdybVNTMjNGVlFtTGtiLTV4TGRFeXFzMVlqNWQyOEpDa0RYYkdZaXMwSDFlbWNFSg?oc=5"
+  },
   {
    "t": "CU 고객센터 해킹으로 개인정보 497건 유출",
    "s": "연합뉴스TV",
@@ -15,16 +33,40 @@
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS09pZ3N6aUtreXo5dDN4UWFLNW1jTTRjQ0RlTlp1MUFNbmxJTEszR2pPRm1rd1NKbDJCVDdGVmFjX01VckdPTFUyZUNWaURNYnUzX2E2dVd5M3U0UEdrZEc5a3ZkN3RzajNWOVlYRGJrdnhKUFYxQ093SkNuZEYzNg?oc=5"
   },
   {
+   "t": "NHN커머스 운영 '기아샵' 개인정보 유출…차대번호도 샜다",
+   "s": "딜사이트",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSb0thR2k4WjU5M0QwTC1uQkZoU2xoT2dUMi01ZTZFUk1DQkQwc3JVQzZPNVE0NGNTV2FLeWF6RTk4YXFZMFZDNFkybXppc2s?oc=5"
+  },
+  {
    "t": "CU 고객센터 해킹으로 개인정보 497건 유출…BGF리테일, 시스템 가동 중단",
    "s": "데일리시큐",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcGN2RUU5VWo5S2xLcXJFU3c2Mnp3Q3FSUUZRU0NscHVEZ0RJbHhRVnY0YzdTNGxTZTVGTTJrSG5YSzJLcmhBY2ZmUUZ0V1dyTHNUR00tSFJxVEdlczJoRHkyeDlqWlZCcFdQbg?oc=5"
   },
   {
+   "t": "BGF리테일 고객센터 해킹…개인정보 497건 유출",
+   "s": "이데일리",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmU0eU56cm5zRWFUWFdRVHhEWXUzemxsOVA4NXB4dzNMbC02U20zeUlqNHdZV2M2c3lJci1ZcjBGOG9MV191OUh2WS1XbFg4VF80dlRBTWZwN3ZuOG1wYTFVb3dzdDE4RGlQVmJFeGVSNW5BeUVOTkd6QUxPMjJmNw?oc=5"
+  },
+  {
    "t": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
    "s": "머니투데이",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5"
+  },
+  {
+   "t": "[단독] NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해",
+   "s": "IT조선",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PeVFHXzMtX01RVlJHYVZPdnViRjZVNUVTSHh6dS1PREhGYlNDTDhqSDQxWVRfbGpTMkp3UlZ6cUtHTjN5eGswcFZ1UTdoXzZ3T0NSVXJRWHdOd0VzZ0swbkU3Y1NlbVl4R19jSW1YR3jSAXRBVV95cUxOTDZoUUExRVIyb19YTFlDSXdIazNQZV90NzFIaUMzdkZSa05XNVEwNHNWbzZZcHExZGRKVDBPbTJFSXlnSXVZVVZsNV9KQUFvZFpNRjJzb1I4WW1hUHNhaWJWanZOYk8xTV9pS2tyNms3a1VuaA?oc=5"
+  },
+  {
+   "t": "CU 고객센터도 해킹에 뚫렸다…BGF리테일, 개인정보 497건 유출",
+   "s": "지이코노미",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LTkJvUVZsY3BqV3oyWUR1N0RlYmRVUHVua1NFUElkTFpnUjJXNnZDcVUtaGFsMTBJNTVYMGlZZ0RONkRCU3hQNTRuS3Z5ME1GMUtvZzE3STRjNF9LVVZCalVGYjM?oc=5"
   },
   {
    "t": "CU 고객센터 해킹에 이름 등 개인정보 497건 유출",
@@ -45,10 +87,10 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ydTVoalotRUtmQjYyNTlVa1FWdnF1TUNuc2xnNkgyQ0VjeDFSWE5DQXB1UzZ2cm5GejF0MTlXeW9NTmNkcVFwZXNNc0Fxbll1QV9MUzctU1dQN3pGR25HU2VXRlNNVVZHV2I00gFrQVVfeXFMTjJ1NWhqWi1FS2ZCNjI1OVVrUVZ2cXVNQ25zbGc2SDJDRWN4MVJYTkNBcHVTNnZybkZ6MXQxOVd5b01OY2RxUXBlc01zQXFuWXVBX0xTNy1TV1A3ekZHbkdTZVdGU01VVkdXYjQ?oc=5"
   },
   {
-   "t": "CU 고객센터 해킹 피해…이름·전화번호 등 497건 유출",
-   "s": "MTN 머니투데이방송",
+   "t": "CU 고객센터 해킹, 개인정보 497건 유출…\"즉시 공개\"",
+   "s": "프라임경제",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PZ1d5OUJCYWl2anhtTjQ2NjZhdUo5Tm52NmUwX1dSODBVNTRzS0ZJX0VlTWMxSlE1c05XUVotSXl5R1BsY3pvZDZzTTFySERJQWRodWxMdXdyTTNVUGFN?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTNmZuYlBGSXlMdkRtUDdSS1hEa05lbXI5d09aQWpNNUtFdFB3blYwQlJKTFZ1QmxLT3BiaWF3aDV5WWlhQVRTc1RYblFxR3NJVDR3NTlwMmRfcmVjREVpamJhcw?oc=5"
   },
   {
    "t": "‘매출 10%’ 과징금에도 해킹 사고 잇따라… 보안업계 “세제 혜택·기술 지원 확대해야”",
@@ -81,10 +123,10 @@
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zcHVmZVp0YTVFeDhwanNyd2JLN1RWeWtGUkZQbl9KZEYzWjVnbDhWTmpYTnFzMUpJR05KSUxlRFV0Wm5DUGNLSUFsMDh6Z1ZPV2N3Qk1vQTNOM3pLeEFlN1ZnT04wTjA?oc=5"
   },
   {
-   "t": "CU 고객센터 해킹에 이름·전화번호 등 개인정보 497건 유출",
-   "s": "연합뉴스",
+   "t": "강남언니, 7월에도 172만명 정보 유출...수술정보·사진 등",
+   "s": "지디넷코리아",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4R3V2V1RiR2VaVHhrS3VnM0tRV2dZV25TaDhCa1JNRExMSnRDVTBiMjRlOXN6WWstajJkSklFdnhxdTh4aS01aXljaGxkV0ljU1lfRG5haXp4Q3J4NWxWVtIBYEFVX3lxTFB4R3V2V1RiR2VaVHhrS3VnM0tRV2dZV25TaDhCa1JNRExMSnRDVTBiMjRlOXN6WWstajJkSklFdnhxdTh4aS01aXljaGxkV0ljU1lfRG5haXp4Q3J4NWxWVg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iZW85c1l1WkNrYTNIMWRlVW5tRmtfZ0N1Y3pNQ2JUS29vVVM5dTJtQk9TUmloeW9ZbnRWdnliZXlEVUpnVC1xd0JmSnlld256bV9zSWxR?oc=5"
   },
   {
    "t": "극동대, 학생역량강화시스템 개인정보 유출 가능성 공지",
@@ -97,6 +139,12 @@
    "s": "서울Pn",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nM2Z1X2pLNjJVZDc1M205QVNIS0w0NGtESlZnMURidFlrQ0J5dGRoOVM1dUF6M0FmeHdMclB5a0tidWx4OTBaMURQTUhONjZ4OFE0aldxRXFtSmp0M1p3NVVn?oc=5"
+  },
+  {
+   "t": "개인정보 유출 신고 1,019건 급증…개인정보위, 기업·기관 긴급 보안 기술지원 가동",
+   "s": "데일리시큐",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5odnlnMXM3Vnl6dGxlVElMc1d1Y1dLcHFIYWVpVTZJWnNnZnU0bmtuY0o2SktYWnJyRGNjQUg3SjM4SF9wVXNObzJFcFgtQjhuV0NYX0xRc1o0Y1VzMVJsYkRUQzU1WUwzazUycQ?oc=5"
   },
   {
    "t": "알뜰폰 개인정보 유출 잇따라…연내 민관 합동 보안점검 착수",
@@ -117,12 +165,6 @@
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11SUg5NkI2SDRyc2hGM21aNEppdnNkd0RMU0VhX01BU2U2WUM3a0JZMkhFX1czSUtRNFlqWGQ1bEJuNG12alpXMmpGLW0tUmRXVzhjdFVwRXd6OUNPeXh6STF1QWk4cmtsM0JCTDVR?oc=5"
   },
   {
-   "t": "예탁결제원, 해킹으로 주주 63명 개인정보 유출",
-   "s": "쿠키뉴스",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vRmIxbjhCWXdtU3ltY2ZnUFNRZW96UWl5VlMteDI4eWpMS0FaS0VSSEk4VmpnVXNDazFGYzVNVDJtOFp3YUFWbHZCa1FUUkExaHRaaHJzSjBzVVJvYnFqV2d1TQ?oc=5"
-  },
-  {
    "t": "롯데온 개인정보 유출...\"외부에서 불법 접근\"",
    "s": "한국경제",
    "d": "2026-12-11",
@@ -139,12 +181,6 @@
    "s": "내외뉴스통신",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sWGxVY2lUWG9YTkplZEprUXdySEVjR0tjUWxjMExOWWZGTXRkd1VnSnU0N1RRY29JaWtvZTNVSG5CR1Y1V280bm50ZERoOVc5MUVsX3J2ZTRtRWpHdmVxU05EeXp5YjlqZk1WedIBcEFVX3lxTFBKdDRIT2dsRjhocm1WaU5JSXg1VTN3aThPQlFMelc0MjNUdzA3MmlYbWF0SzVxQzREeFFIbE1meG5LM0pJdkpZb3hqSlhjaVlZMDdxMDMtMS1UaURpdHh2T2p0U3lQc01MSDVoVUNELTM?oc=5"
-  },
-  {
-   "t": "원주시, 개인정보 유출 재발 방지…전 직원 특별교육",
-   "s": "연합뉴스",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRXpuSmRjX01abkJVZ05IQkRhVkNDQXJEbzV5WkVUdTh3Y0Z2blZhSE0yWjJDMWJvcTB3bE9CWGYxbkN1bzlTTnZ5NHR4azQwUUxDNTZQV25IZlE?oc=5"
   },
   {
    "t": "코웨이, 해킹으로 고객 7만8000명 개인정보 유출",
@@ -168,13 +204,13 @@
    "t": "초등교사 개인정보 '45만건 유출' 아이스크림미디어 17억 과징금",
    "s": "세이프타임즈",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1INGxIQ1U3a1NnMnB5TVpVS1FKbzRVVVhzMHFEOVlSaEQ2UUc5aFEyejJCeWFKZjRYVkxnNDRBYTNfdW5GN3NHN1B2QjdFNERNc0RVR3NrWGJRUkpvWkhUeEVuWVJSOTV1R1VFYi1iU3RVcHfSAXNBVV95cUxNSDRsSENVN2tTZzJweU1aVUtRSm80VVVYczBxRDlZUmhENlFHOWhRMnoyQnlhSmY0WFZMZzQ0QWEzX3VuRjdzRzdQdkI3RTRETXNEVUdza1hiUVJKb1pIVHhFbllSUjk1dUdVRWItYlN0VXB3?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXTDl0NVptcFNIMkJDUGkydlFSUk5XOXM0TzgtLWhBdDFzbVNxZ0lXY2JqeVZqa2NUN0xmZzVhWmwyWXZsMlV1a0M2X1RMTVJHNFI4Tlc0N2s2MFRhLVJFMFF6QWRhcjhwSmxIa2UwMNIBc0FVX3lxTE1INGxIQ1U3a1NnMnB5TVpVS1FKbzRVVVhzMHFEOVlSaEQ2UUc5aFEyejJCeWFKZjRYVkxnNDRBYTNfdW5GN3NHN1B2QjdFNERNc0RVR3NrWGJRUkpvWkhUeEVuWVJSOTV1R1VFYi1iU3RVcHc?oc=5"
   },
   {
    "t": "롯데온·코웨이 정보 유출 줄줄이…일상화된 해킹",
-   "s": "연합뉴스TV",
+   "s": "연합뉴스",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96Q0hFUEVobldKcG1yOGstNDFJLUJCUDA4Y1UzU0xlZC1FeW1GZWgxMG10QXpoaGFISUl6RmNfWUtkakxBTS16TXVLWmdURXJmSTB4cUhISlBvVExYc3VxYm1lU0x5Qjg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5acGc0cGdJWTdackhPakhzY2pSejlBTG9Jb3ViLUloMC1UVFdyZFdlR2hkb2poU29NU3hCb3NJOGlCSHNxQnNUSVE5N05UZFlxV0lmd1diS0xKUGktbldrUdIBYEFVX3lxTE5acGc0cGdJWTdackhPakhzY2pSejlBTG9Jb3ViLUloMC1UVFdyZFdlR2hkb2poU29NU3hCb3NJOGlCSHNxQnNUSVE5N05UZFlxV0lmd1diS0xKUGktbldrUQ?oc=5"
   },
   {
    "t": "교사 개인정보 45만건 유출 아이스크림미디어 .. “기본도 안 지켰다, 17억 과징금”",
@@ -201,46 +237,10 @@
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zVzVaMTNydTFiYXJ6S2Z3NVA3cXFqWFB5ejh6VTg0Z3JVQ2ttYnJLaU05TF9HbnZNeDN5NUxUd0x3akhqUERWdHU4b2JSaHlzcnRQVWt6bDNweXpYcGtqNVdYRVkxV2I4bkdXRnNReURUX0pDVi1IY9IBeEFVX3lxTFBUMF9fTlBDN0hlUE80RWNQbXlmNXl6THAybWM4UDZubjJoTWt5QllmcEY2SnoxbHBrV0JuZ0djVDd5Ql9fZnF0QlJSTmQ1X2dVUUh1LWR6V3JJOXhYWkRITElpOVBtc1JGTlJfZ2otVHRFUVNhZXd0MQ?oc=5"
   },
   {
-   "t": "중소 금융사 60억 털렸다…석 달 간 ‘약한 고리’ 해킹 47건",
-   "s": "국제신문",
+   "t": "코웨이, 모바일 주문서비스 해킹으로 고객 정보 유출…\"재발 방지 최선\"",
+   "s": "하이테크정보",
    "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajM1S0h3MU5NMEd4NXM5cE9yZndMTmdjQl9Qblg4MWk3OUFwWlU1QmpxQUpscWRyQVVaY0s1dUNRbktPbDdwa0lWYUg4N0pLdmJkZThFc1FzMjVrSlBXMkxBbkZQVldkMFE0SkhMWExLT2o4NjNoZkZtX0RHQXl6ckw0ZUk5TjloeE9SQWN3?oc=5"
-  },
-  {
-   "t": "롯데온 회원 714만명 개인정보 유출…이름·생년월일·개인통관번호 포함",
-   "s": "한겨레",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SkR6WG9xbnZQRk0yVEN1T2JxOEt1cWJSeU54bDVZQXJZaFBlLXFPLWNqZm9nUlNOZnFGRFlyVjFkamd5dGdfUi1UV2Y2UWNkN2Y0bUhTLXVOVzZWV01KMjRya1hMMVdl?oc=5"
-  },
-  {
-   "t": "\"또 새나간 개인정보\"…유출 기업 10곳, 소비자는 오늘도 비밀번호를 바꾼다",
-   "s": "복지TV부울경방송",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rM2ExaklvRjNydlljUXM5aWxHd0Y0QzNrUzhnX3JRZkZjSUtiOVpYZklQTUdwNWkxZWpxMXVGQXZzRFkxV1B0dzZnQ0ozUHQ0c2Vkd0FWUU9ZN1BzNm5QakJpT25scjh5?oc=5"
-  },
-  {
-   "t": "[해킹에 무너진 한국] 금융사·공기업도 뚫렸다···국민 개인정보 누가 지키나 ②",
-   "s": "공유경제신문",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2VV8yZnhxZmgxQU8xX3VoR3R6RzVTRTZQc2RYdUwtRnFjQUJqbkg4UVRfTTdlc1o4dmpRLWNXd0RlZ2d3RGZBMkJWdFRtX2hNb2NZRldzaXJVT2piVlpENmtuWnVlS3JGb1E?oc=5"
-  },
-  {
-   "t": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
-   "s": "보안뉴스",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLVmlWeGpoblFENUk1dmdDUm9XaTVuOVZLX1NZNGFNYXMtUjRCMlYyakVMU1dxS3l6Q1QzRFpLTXpqQ2NoWXhvVDdSd0hLOHNHa1NraE5RWDN0VDR2MHdTM09IaW13a2QtZTln?oc=5"
-  },
-  {
-   "t": "수천억 과징금에 고객 보상·보안 투자까지…부담 겹겹이 [쿠팡 정보유출 일 년]①",
-   "s": "MTN 머니투데이방송",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JNlRyYjlsdXoxamtjQk9HWk1yZFJvdktRT3FrbXV0clpPTUR2T2QteUhnLTIwVGw0aWppcUFwckJmWGo0UVptczdtOWpDU0pqbXNGMk9RUXRQS2cyNFc4?oc=5"
-  },
-  {
-   "t": "롯데온서도 개인정보 유출... 714만명 규모",
-   "s": "조선일보",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGFsQjhoLUNmOHBoX1B6M0JGcVhPcG9PMUNZd0Q3WGRJYVEyTlVyNjE3dTdsdjRwY1ZYakg0ODBldDRLVDkyQmRzRU5JVllWaTZ1MnBPNkJHYzR3UHA0TlhjZ3c4SnMyXzNKaElzUmNvTGxJQ25KV1psSjdSLWkwR3NNNFJRLVRLV0E?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6bk1rZmxBai1pOHh4Y1hvVDNaU3FFOHJsMGFOVktOMDkySXFua0tubWR6RUpoeDd3QV90TlFDaTh2dE05RVdlajJFbkE2UC1tbEVKNWlUVkRudWtuWUd5QzRUWC1hNmtIMXc?oc=5"
   }
  ]
 }

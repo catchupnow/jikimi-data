@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-13T02:02:10.271Z",
+ "updated": "2026-12-13T06:22:27.044Z",
  "count": 40,
  "items": [
+  {
+   "t": "기업은 처벌하는 식약처, 자신들의 개인정보 유출엔 어떤 책임 질까",
+   "s": "녹색경제신문",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XSm9IRFFSVld1a0UySFNWOFE1S0F3ZkdqdGlsdUh4NjR3TXZHd2xZMnlralFFS0VGZzYtbEY0ZkZaYVRzNTR3bXdSQzhOVENydV9XclZKTFJsVy1JVU5oVFQzT2U2bHVs?oc=5"
+  },
   {
    "t": "개인정보 유출 왜 반복되나···데이터 집중·AI 저비용 공격·사후 제재 구조 탓",
    "s": "글로벌E",
@@ -9,10 +15,22 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01ZXdWZ2Y2dWF5WlFzZHRfQlZyZk5ZNklmTjQxQVVqc2tTeWVXOVNXdVVBS3BpVHZVZF9zazNHaENxU2Q1bmE0cC1WR1NZWHUxUzVKSnNTVGliNHpyVDNPcjJoYW5QN1BOd3Fv0gFvQVVfeXFMT0Ztc2Z1OS1jVG5SVTlDcElBclRzMC1vRDB5bVkwc1dtaUdXVEF6V0ZDQUJYOXc4bC00LXJWMW9qQkpfS1NxbkhKT1pQRnhZbmlFZ1FvTk1jNTQ2czZ4bTItT0xPdEp3UkdpQVVfb053?oc=5"
   },
   {
+   "t": "식약처 포털서 118명 개인정보 유출…“삭제·비공개 조치”",
+   "s": "KBS 뉴스",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DMnA5cmpqVUcwVEtsa0pXTlpnZmVQV3luY21pZXRIMXdqdVV2OWRpbnpwRUNmdE1Vd29FMHN5NlRlX0dfMHd3TUxmMmdWUzZrRDh2RGJMSW5Bajg?oc=5"
+  },
+  {
    "t": "꼬리 무는 개인정보 유출…업종 불문 뚫린 유통가",
    "s": "글로벌이코노믹",
    "d": "2026-12-13",
    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHRyNWktYnFvbnlzR0JvVW9HdmFRQ1NNS2lod0IwVUxDeW55U1U4TFpMQkJhSXZTb2paRVg1Yk1Fa2RsTG5NSk9PTjE0bmp5eHhGT3dCWGV2V0lJb001Y19yc2hDVmlXM3g5Wm1tbWs2Y0syS3otd3VkNk5jcDIxOFZfcw?oc=5"
+  },
+  {
+   "t": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털렸다",
+   "s": "JTBC",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CdFp5ZGdZT2RiTE9fb3BqMnpuSGFadTl5cTN6dlpHT3ZTVVpfTGFyZ3VLeUJoRENQMkFsakVvMWhVa1NhdndvY1B5cmd5WUZ3ZlZGcQ?oc=5"
   },
   {
    "t": "공동현관 비번도 털려…풀무원, 57만명 개인정보 유출",
@@ -75,12 +93,6 @@
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UY3Nmc25BZFVjelZ5VDhBQWZSNWYzU09TQ2ZFck9qRGl2RVg3SUZMWEZzTGRwWkt2cklRUHVZcWZWUDBrWVdiZnVYbzFZYldmU04zZ3dLNm1FUWh3OHZjSXhQMllOMU81blhKYWNTTjlseWFv?oc=5"
   },
   {
-   "t": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함",
-   "s": "전자신문",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DR1dIOF9oZ3o4REV0ZXZVZFNuVVlmUVhrNExiejg4UnVHbi11SFBTMnQzNzBKenFSdjdOcXg4ZENjenRfWWljSWtOT3hoZw?oc=5"
-  },
-  {
    "t": "풀무원, 온라인몰 해킹으로 57만 명 고객정보 유출… 보안 관리 '빨간불'",
    "s": "글로벌금융신문",
    "d": "2026-12-12",
@@ -129,12 +141,6 @@
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yeUZRVlM0QUN6bVp0eENyN3Y1UFp3ZVdaWlRnTXRFUDJtdWhnVlQ2cmVudF9neXdlZVYtYWtFR2tIYjJwejFncWdfMVh1ZmliZmRCOHliSjdacHFZZERnd2QxaW9rdFFoYkZrc21jeFo?oc=5"
   },
   {
-   "t": "풀무원, 고객 개인정보 유출… 공동현관 비밀번호 털려",
-   "s": "IT조선",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PeDg2Ull6eEswbHdrbWF0S1RWTWdrbEdRTEZjUnNvTDhyeVJCVmxZMzhhRjNiN3hlLXd0Nk9FMzdaYlhkNV9kdzVQT3V1dThFUWNwZnBOTUdDSEZWOFlWR3VGbnFXRXFoV1ZCd0FrTFDSAXRBVV95cUxNVkxnX1ZseUsxdlIxMFUyNk1qbTU4cnZwSHU1THNoWk1BcWEwQng4bm1MMUNMdUNOcDQzWHVWRDlUVVpkaFNhZ0pmaW1CRlhEamE1ZHZsMEtQVWJkRG1fRk5MbEpRZXJCNC0xbzJYaDJKZzlteA?oc=5"
-  },
-  {
    "t": "공동현관 비밀번호까지 털렸다···풀무원도 고객 개인정보 유출",
    "s": "경향신문",
    "d": "2026-12-12",
@@ -165,6 +171,18 @@
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ZlJYeGJjQ2stV0tiOERSc0xvb05uMUNCeTFzcVdNZ0NESHNhY2Rjdm9wRmFrQS04S1gzdVpESS04Q0MyRFJnNlBlQ05IT2ZkQ1JMYUg3Qk1VZ19oRGlIazEweUw0enRIZU1EMEw4WQ?oc=5"
   },
   {
+   "t": "“현관 비밀번호 바꾸세요”… 풀무원, 고객 개인정보 유출",
+   "s": "문화일보",
+   "d": "2026-12-12",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuR19lRG5la0E0VVRGOXh4UHZUQjhZVVdoZ3NUMjNHQ19mVjYtN0oxS1Rqa1dCZDRhZXFIS20wZlZ2eUh5amVHbFJmSHhBYmk4?oc=5"
+  },
+  {
+   "t": "가입한 적도 없는데 왜 나한테 유출 안내가?…12월 국내 해킹 중간 결산",
+   "s": "이즈보험",
+   "d": "2026-12-12",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGVvY2wtNUxDUndsRUpyMFRGcnZjZ3RFM1NTN3J0Tll4X3V3OHdKaWJLZThScnk0S3VHYmUtbW5qR1ZBeG15bjE1c1hCTkF5RWtvMzYwLW9nSWRLU3ZhM3VpUUtpU0wzUXhfbDB5UFl5cjI0YWo0M2x1ajlxbTl0UXlkUzR0MUxURlNXR244SHhNSmhfUFJfTFNn?oc=5"
+  },
+  {
    "t": "글로벌금융판매 개인정보 유출 정황…전 소속자에게도 안내 문자 발송",
    "s": "이즈보험",
    "d": "2026-12-12",
@@ -189,6 +207,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUlJHcGZEc2d1dEJwYWRNVnpBMnRfWVRGQTA2WmdqcUxVWURMSFFrYllKdDBTa01KZ2ZwZDJMUTFENGx6MU1uM3k1Z3pmU2k5c0hCVEZGWm9KbW42QVpybFZSS2FtOTBnMlB2WQ?oc=5"
   },
   {
+   "t": "깃허브, 5월 해킹으로 기업 고객 정보 노출 확인…내부 저장소 4300개 유출",
+   "s": "디지털투데이",
+   "d": "2026-12-12",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yRTVQTUpqOGlJWkZnQWcwNms1SEptVlBmZlEydTB5WWI3MWYwZFJlWlpKZkxTX0Q4cWl1TnRmU3hLU29wSTAyclJIVy01N0ttZjdQVzRhSXNHRjd2bU5sNzlBWmRZS212clhrVm5mOTNObGs?oc=5"
+  },
+  {
    "t": "中企 잇단 개인정보 유출 무방비...\"인력·예산 턱없이 부족\"",
    "s": "뉴스핌",
    "d": "2026-12-12",
@@ -199,12 +223,6 @@
    "s": "뉴시스",
    "d": "2026-12-12",
    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lbGVveFFfTDlfMlloUl8xeU5mMFFvbkk2V0Z0Sm5DVzF4dzBrRHA5YzNSRGhJNktpak5FZXZxN1VkUmJQc21XSFp2THNtUVlRMzR1em9USUFMdm1uczl3ZtIBeEFVX3lxTE56VW16WG9ydWtZVVZXXzlFMjBMcjBRNHMyZnFGWHEtOVg0WXdkWm1mbVR5ZG9OaEFoRXlrOEJUMk1IUzBuS3VXZkR5MHlLWFoxcy1RLU1VQlhlNzJJa3FRQWxVa19XWUxjVXdYSlJUVXJTMmR0NUdYdQ?oc=5"
-  },
-  {
-   "t": "NHN 클라우드 해킹 여파 확산…이번엔 기아샵 90만명 개인정보 털렸다",
-   "s": "MTN 머니투데이방송",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nTzVFRk5XRmdlNUc1c2tSMEZGZ0dSYm94WHdGeEhjbjFLMUFPWVAtTzRvOGVDOU5tTXIwckRsdGY4WmVNZjl1MnpzdnlBTndVZjB6bjJkVzBQNlNvQkpz?oc=5"
   },
   {
    "t": "\"편의점도 털려\" CU 고객센터 해킹으로 개인정보 497건 유출",
@@ -219,28 +237,10 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZmZsSi10eXljUDl4MzlmN0ZmUjNJclJxU0hHTGJVbFRSbWdWSlRMWnNteVo5UkxPUkU3R2MxMjJhenJLc3FkMWNMRDZVMFBMZUl6dmhheE94dmJQOERnUnJDd2xvbk5LTzVzYg?oc=5"
   },
   {
-   "t": "BGF리테일 해킹 피해···고객 개인정보 497건 유출",
-   "s": "뉴스웨이",
+   "t": "NHN클라우드 해킹 불똥 ‘기아샵’으로…고객 90만명 회원 정보 털려",
+   "s": "글로벌이코노믹",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MOEdOZnhCM0VVdExRZFlHcDdaY2pkdkhHYTVZTm1KMzNoU2ZyTTBvdWFnV2hUVWNiZFpNUnRvUDhGRmhSNnRlM0lURWh2TmpJWWxIakVZdlpMMUx4WXl2R0R2bWlickFzVnc?oc=5"
-  },
-  {
-   "t": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
-   "s": "데일리시큐",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcFZiTmpNTmRNSzR6RkVpSks0WjZNS1lVaGNLWnRsSUdxNzZtYzdGOHJCMlUxTFhydkNDVzdybVNTMjNGVlFtTGtiLTV4TGRFeXFzMVlqNWQyOEpDa0RYYkdZaXMwSDFlbWNFSg?oc=5"
-  },
-  {
-   "t": "웅진씽크빅, 또 개인정보 유출…보호자·자녀 이름 등 탈취",
-   "s": "연합뉴스",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zRzFzSWUtdGpLaTBIakdHOFVtMDJqUnR5LUVjWjFyaHpSMG1qczhaSU1hQk1vRGRoTnI5cWplZTlUMGxJR1JRcUVJTmU5ckdxa0JIQl9sYlZDUWPSAWBBVV95cUxPVndMZnZVbFlLX0R4eERDY0xoaGhjNk5HSHZ0dVBrLTZlNWNFUlhHRWwtSFRBbFZMX0JXUkdFMmdma0lXSGNfNllSSktWNlZ1cWpGSmlvNzRYVkpjRlVPOTI?oc=5"
-  },
-  {
-   "t": "NHN클라우드 해킹 여파…기아샵 고객 90만명 개인정보 유출",
-   "s": "뉴시스",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16SW0xRGNKTDdfM0MwazhOTENNTFVXdFRmcXpvbWZJNk9PZ0ZxSUY0ZFk4S2NneFJfenI1TFEtUGxuRy10LUpOQ050WlR4Qk5QSkplTFg4Y3hTeExKTGdpbdIBeEFVX3lxTE5qd2pWQk5WNzYtcXpVS0RhbVgxSWhhdWxZTi1XbHBTOVdhR3N5QXFRU1d0dUZFZlhDVlU2MklYNEF4MVVuZ3FvRXBXbVN4Q05MWFRHV0hLZll6UHIyenNhSll4c2wyWGlzNkQ3YlVEN1cxN2RFem9KRg?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWpBazJMYloycUVMT01IZE1XX3o0VmxEVERjaDNfZ3BvclNxUDQwVmh5TzZOc1ZlUTJuZnE4ZWZlUmRtRmUyajBaUUhPcHNWbUNlcGM0OXZBUmh3UU1Kcmc4VGFhUlBkWlI3TTJ1blBGYWVlWmt1Q3pONjgxcHo3Zl8telc?oc=5"
   }
  ]
 }

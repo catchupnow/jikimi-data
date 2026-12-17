@@ -1,24 +1,192 @@
 {
- "updated": "2026-12-17T01:26:29.672Z",
+ "updated": "2026-12-17T11:01:23.316Z",
  "count": 40,
  "items": [
   {
-   "t": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+   "t": "우리은행·SC제일은행도 뚫렸다…은행권 잇단 개인정보 유출(종합)",
+   "s": "이데일리",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUVLVFBjTElfT0J1TnRmT2NGOV9TTUdvc3ZqcXpITmlJVldES1hROUhzRGZxRFYtanNsQ2VTb05IbUNiLVU3RUxpVldkZTRFdnFvZUJUWERsbW40MHowQ3lCRUY2ajR0UElvalZITnR1SjA5d2VyV3hsVFNzTk5hbA?oc=5"
+  },
+  {
+   "t": "우리은행·SC제일은행도 해킹 피해‥개인정보 유출",
+   "s": "MBC 뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FWjV2bEtZc2F4VVptMUNMbDRsY2FyVllySkpxbUJoYmt1eEpPYjJsZFRwVVdMaEJCR0E4Y1ZqNHVBSjVVSV81N0pHclFnVWhEaTZWNFRGckl1aWxHbDJ6M19pNGdnRDhWYXhXZmM4WW1yM09ocEs5VHpR0gF6QVVfeXFMT1VTSjlvQlJzc01Tcjd3LUdXS2F0cHdtR2tZQkdDUC1oZ2Rpa1RiS3YzODJ0TjV3dUNoQkVkY29acVpkTXJwMHExQ2ZBOTdiSkNoYXIxWUlsaFVfMHNBdTJKLWNVbENGaC1lbWJSOHI4bFR3bkpuZE82MHc?oc=5"
+  },
+  {
+   "t": "우리·SC제일은행도 해킹…개인정보 유출",
+   "s": "KBS 뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GV1BYUU16aTVfYVotdHhmenVSM0xNbXhVNUZHQ3ExQzYwSXFxZEFwcy0zQVhfdi1MVjNDNGd3WGJXY3BKZk9Yd1lBQWVnUkE1aVlKcjFIa2JsSGlZZEJPcTVnY0ZSdw?oc=5"
+  },
+  {
+   "t": "티머니모빌리티 결제 서비스에서 개인정보 유출‥결제 내역 8만 6천여 건",
+   "s": "MBC 뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kblFwQUNIaUdmZ2Y2QTFiR3lOWUVjcUFVdXNJLXBtMWx5S1YwQS1PRnl3bWhzQUdKTG10Z1FKTlF1ZVVWZ1JxWDNHT252bUxpSjFnZnRvY2llaVo3Qk01ZHh6RTctb3h1RVhfS0ZIYnRRbGxDYXfSAXZBVV95cUxOZ2NnaUVjRGRyYkxwZTNHMkxYcFNZUlB2ckFiRE5OX3pZQl9WWkhBZzVJRm1Xc0JkRkdGSThaYVhBZm15TTdHeE9iOWttcHJrMEVWSVkySEpLS2lyd04wLWQtZVBxSG5jX0NoUlBmMjg4N3hPV19R?oc=5"
+  },
+  {
+   "t": "시큐어링크, 개인정보 유출 사각지대 잡는다…'SL-Guard' GS인증 1등급 획득",
+   "s": "전자신문",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHQmlDd28zLVI3aGc1bFA3N2lRUHRfanhjampMTHZqNG9DaW0yQXlIMXl5WGtnNkh1WEx6M3hQV3dBaUdraEVId3JQMjg3QQ?oc=5"
+  },
+  {
+   "t": "개인정보 유출 과징금도 보험으로⋯보험개발원, 특약 가입 추진",
+   "s": "이투데이",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54ZnlGdGdDWE1FYTVyTnpVSFZtMTFhbENKNVloWmdvY21heGpRX3daeFVkMWZ6T2p3SGVnVV85WEFjM01mZVYyS0hBand6MVh1ZWpabw?oc=5"
+  },
+  {
+   "t": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상",
+   "s": "연합뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ta183NFlNWDFhZlZXYUprTWpLaXVyWGRXYXRMMjRpN095NTQ5NFJGU1o1VUwyY3N1b2lrYldpNzF1R1dLVzlMV0dUVEF4MnVGR2F0eXZDM3BzY2vSAWBBVV95cUxNN09qOHF5dFNtZURYNld3LWF3Q3R4VTRXTlB3bExJaUN6OGF5eUJNdGI2cl93eDJhcnRBQXNhN1cwMERZUU04SGlwY3RHVXE5T0dFRlFlQnlxa1VxcWhRenc?oc=5"
+  },
+  {
+   "t": "우리·SC제일은행도 해킹 피해…개인정보 줄유출",
+   "s": "뉴스토마토",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcmF4NmhfcGNQclhnRElsNXZCMElFcGJ5eF9WYlJ0NmRLeFZveWg5LTd0NVYwaWVZNUFCbTFtZER4WlJrTUpYaVNRU3U1a2cxcDBnTjM5MUpaZ3p2Vk9EVQ?oc=5"
+  },
+  {
+   "t": "티머니모빌리티, 개인정보 유출…결제내역 8만6000여건",
+   "s": "한국경제",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGVYTS0yY2lYNWNQcTkzaGtMYk5Vb3hLV2VGVVk4b3U1OG5hMFktelRrdzFlQTJjX29PeF92VGFVejFmWDdiVk9NWTkwYVJkY1lXeThKOExyUQ?oc=5"
+  },
+  {
+   "t": "우리은행 'AI해킹'‥개인정보 1만 4천여 건 유출",
+   "s": "MBC 뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OUG9fanpEVDlSQ2UwWlpZdDRSSEVGMTZtTExhcy04Vkx1VE9yNG5TTTYyMnFsVHgzTmtCdVZCUTFTMlZTcXlKQmpLU2xSOTFydTRwTGViRDlvZk9UOENlWFBfQXdZWk12QWJWR2ZrbTgzLXk1OFI5ZG5n0gF6QVVfeXFMT0UwVmYxQTFVZmVvbVg5S2QzMGVWTVozeVZZQzBlSlRyeHdYVjhGYWk3ZVZHMHlqRGhrWUJRTWpHRWhCVGxFQy1SSllSdXZ6MjJMbVBwR1VIVmZUZ0hEYmdfaW1pOVJyUVFnMFlOZHpZQVhmWHB4NGMyQVE?oc=5"
+  },
+  {
+   "t": "우리은행도 해킹에 개인정보 유출…피해 은행 8곳으로",
+   "s": "MTN 머니투데이방송",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wT2FWbG5abnNFT1N6aF9odjV3aHMySUIwNzRFSGVJaVhfUTJmcEVZR19EbmxWRWtmSzItX2hXcXRNMnhBTmhTczNoNGNNU1NhQl9YWVQxMTQ2bEZnU28w?oc=5"
+  },
+  {
+   "t": "우리은행·SC제일은행도 개인정보 유출…4대 시중은행 모두 뚫렸다",
+   "s": "전자신문",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkRUpBbE1TdEhPNlVmV0VBLUJ3WFJJTTlHUUxOQ01JVkVfVk83ZUUzUFBONUpGN0JqdndMdGNKcHpCQzFBQmpBN0pZRjZnUQ?oc=5"
+  },
+  {
+   "t": "우리은행·SC제일은행 개인정보 유출…금융권 보안사고 잇따라",
+   "s": "서울경제TV",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qVTVrOXVGYmdFekptTGMxa2dHYkN1cE1jMVhFa1hQV2xyb2ozM2NjNnB3VlVFb1ZXS1hxTXFSajVDLVZIMFN2UUJIeDdMYUtCRGZBeUdUNS1rN21ISHlZS0dVdlU?oc=5"
+  },
+  {
+   "t": "우리은행·SC제일은행 개인정보 유출⋯금융권 보안 비상",
+   "s": "포커스온경제",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93UWE0YWtVeGNNUUNxamY2bzFIbEF5aXJiYjFzSmc0ODFEUng3RjR4dDQ0YWR4QzlZeEtKVEM0SHB0eXVkVVZPZEZZdkhNa3JWNmktUEZLb2ZOREdyVlln?oc=5"
+  },
+  {
+   "t": "우리은행도 뚫렸다…행원 개인정보 1.4만건 유출",
+   "s": "딜사이트",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OSzVHalpTeUdtRi1OaEJhczR3YkYyclJ0NTRMNDM3a0MzT24wRzVTRE9fTm5NVmdoQWlyelo4MXlMeFRqVWcxVHNOZXJCeXM?oc=5"
+  },
+  {
+   "t": "[속보]우리은행 개인정보 1만4000건 유출…SC제일은행도 236명 정보 유출",
+   "s": "채널A",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RWlOek1DLS0tNW9MR19aWG5VSml3YVZQYzNrQWpaaHoxZ09qS0Q2Q0w3QlhqRzZKX1ptaEwtOXNwVEZnOTU4UWhTdlZFZlZMY2R1M1h0bGJJUXQ1R2fSAWNBVV95cUxOTUV6SXZBeURWTWVDWkF4TFBvQ2hDaF96MktENkwwZjJ4RkJ5MVl3VjV1VU9fcDhLRy1HSzBUVGc4RGJ4ejdNSk1LaGtpY2pVSS0zRVg0SzBfTHlod0xQRlBMU0U?oc=5"
+  },
+  {
+   "t": "우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보)",
+   "s": "연합뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN1hQdlVINUVXRlJyakpQSWxzV3VkY3JaSnNrZWR3bGRJN3RMMG1IUWVZaEg3cUR6b1ZzZ2hyekxIU2xnLV90cXE0cmhTX0lVOW56ck1SRG16amfSAWBBVV95cUxQY012Sk81Y2I5TGF4a25HWXhSMWxQcXlfc2hfZlJ3eE5EeXQ5RjZBcGV6anM1dHY1cVgyMGNESkJpQUtxTWRaR0U3MktycVpVcWlCY3gwbjFCZENBU1lndG4?oc=5"
+  },
+  {
+   "t": "SC제일은행 해킹으로 고객 236명 개인정보 유출‥계좌번호 포함",
+   "s": "MBC 뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TWg1R3BibjdieG1UOFpZRDdfVFliZng0OUEtLWNyT1VPX3NJVVBnNEVMNlpnNUtYV19KUVNscllEU1RFa2F6OHRJeGZfN1A3d1E1RHVwZXNQYWs2OWZMOEtrdVMwUHREaTRqbzdPTUZ3Ql9DMFHSAXZBVV95cUxNYlhkWHV0OF9YRFdYZl8zMnJteExUdlBUYjZLUUtRZmQ0WmJFYUFzSnBiMGk5bGZ0dFJFcTlUekRPclpleVFvaHRodEpISndUbTN3V3ZJeDlaTlVWdTgyV1VvVVJsdFVGX09LMlhUX2RUeU02M0FB?oc=5"
+  },
+  {
+   "t": "우리은행, AI 해킹으로 개인정보 1만4000건 유출",
+   "s": "전자신문",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbTZDc01jZW9rZlNrU0QtR25SWnh0cHVhOTZkb2xfZ2JYMmM3ZGMzZTdBbWZYQjhHMEVhbGVJQXpEVks3Uml0S0xORlRNUQ?oc=5"
+  },
+  {
+   "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+   "s": "보안뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5"
+  },
+  {
+   "t": "OK저축은행, 개인정보 유출 518명에 명의보호 서비스 제공",
+   "s": "뉴스저널리즘",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNd0dBQ3o3N1lBaU1VTWJEMXlGSXBJNmxvMlVpejFIR2I2OUlSdndJaC13ZXpIUENfWWVXeDlNRC10N3VzaEd1RThyQWRQdFhRZDJEZzh0VHQ0eGNpS0lGbkpxalRYaWxKV2pn?oc=5"
+  },
+  {
+   "t": "우리은행 해킹, 개인정보 1만4175건 유출…대부분 직원 정보",
+   "s": "동아일보",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jb2RoWXNYNklEZ3ZqdjVZWE90ZHl6U3VuQnRYQnNNTjVWaFl3WGNwNWp3RzJ4Zk5zNFZtdGdTa3htQ0dDTXFHeFl1a3NLVm84NnAwcmRqa0tyZ3pzdWl3S3RkUFhKdFAtVUQ0aFNZLUs1QmlCcUHSAWZBVV95cUxPZFdiMHFwV1lGY0JZMEZsQjFTMnFTS3hLQks5SG9YcXUweHM5U25pLVgxQ3Jad1NnMHBwbTY4TXgwZzF1Y0k3NTlZdWpIckgyNkR4U1VmZzRlM0RkbHpHX1dXTlNuZUE?oc=5"
+  },
+  {
+   "t": "우리은행·SC제일은행도 해킹 피해…고객 개인정보 유출",
+   "s": "KBS 뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQcWJocV95U2NiSFZBVHc5UVkzSkFhbDltV1ZpYThfUTdhVEhlUFRIcklEVDZxUjJ0enFVWUJSVzBCQkdjdlU2NTFab0ZPMGZKZXF2dVNxZGVOc0U?oc=5"
+  },
+  {
+   "t": "우리은행도 AI 해킹으로 개인정보 유출…1만 4천 건 피해",
+   "s": "연합뉴스TV",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RZU1vc2FvdDlpRGdQQmRFT0tHUGs4ZVhpRDJnLVZDTlJON2xIb29tWlBqcGZYZnRnamZjY2N5N0M4QWw2S1U2U3RtaWZNWTdzTWluY21Ha0VHN3NKMzFXUEhITTNkZWc?oc=5"
+  },
+  {
+   "t": "우리은행, 제휴서비스 해킹…개인정보 1만4000건 유출",
+   "s": "디지털데일리",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vanQ5aXNhOUFsWXpOTjBoeVczVlFuamZZUE16aE1Pa3ZRLWNJRWRfR09MYXY3UkNXbzhHZkhNNTUzWXBDRVlpN0dWcV9sd1hYN29SMjlYOFI4eE9lU3FTUjJaTEY?oc=5"
+  },
+  {
+   "t": "우리은행도 AI 해킹에 개인정보 1만4천건 유출",
+   "s": "연합인포맥스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tV1hxSEFRNC02VF8yV0llemRqUjI5X25LdUJ3TUoySElrMll3WkY1UFAza3JCcHlnQ3YwckFfMUlpZTAtbElrZ2FRWUlfaTBTWXN4QnV6WFFFbmV2VUJiUG5ua05tRmFTUnN1SHdRYlA?oc=5"
+  },
+  {
+   "t": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
+   "s": "연합뉴스",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSmtRampUbG9yZUZZYVpfeVZCcnVUNkUyMnEwYjAtZG4zcWUzeFp5Wm16MWlWWGhsUUY1eTFKQ1pSSTMxalpCRHdWektXY0lZajdrckRXMThGdlnSAWBBVV95cUxPSXZFazQ2eEs0NXcxamcxVG04ejNrc1dCaUFfc2JmQ0ROMm1RVXVCQUJtNUgxY2tFNWpINXhtZm04VExWVEJkYUwxTEdZTy16c3lPdWpRYzVOTlB0VXBsSU8?oc=5"
+  },
+  {
+   "t": "[속보] 우리은행, 제휴서비스 시스템 해킹…개인정보 1만 4000건 유출",
+   "s": "부산일보",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02bDRIaXZ5SWl0NTVlYW9wdEMzR1dXLUlvdERUNjhYY3BKcERyeEZCQ3lQU24tM19qTkwyNENTbkxOOEVjN3cwUW5HTDdpNVg5NURndW8yV295TWlrQTN0ZmdsSjdHaVhJVlYwZFBFU2lMRll0UDVzbg?oc=5"
+  },
+  {
+   "t": "’공주페이’ 개인정보 유출 의심 정황…긴급 대응체계",
+   "s": "연합뉴스TV",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RTHF2VkhwbU1TbXhPVmg0dVZQeVBqWHljLXZHWWNJa3VoaC1YcFZaRVZxa3NhSnlZdEZzN0NNTWRKOU9VYWpQeEJ0ZDNDbnBIODFFRmFBMWhpdWs0eVpOTFZlY3ZsZTQ?oc=5"
+  },
+  {
+   "t": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
    "s": "데일리시큐",
    "d": "2026-12-17",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tRjlmaXdQNHk4SDNLSEtlMDRnRFhBcHZDM3JPYURmdVpNMjEyeElyOENEV1dPaERYVVF2dzU2cmRYRXBZNzd2VmdhYUlDNzZZNmxzbHJvVlBqXzJBSlZCbmVLcWNWZmtpT1UyWQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41Szd1cTQ2Rk1tUmw5bl9QaUUzTmU0eng1aGh0SVRZVnFfVWNnZ1YwU1hXaXVwT3cyWDZSR202TDU1cjlkR2xUbzRjU2hpRDAwVS00Q19TU2dTaWV2a1pZV01hMXZpSjBkZ3FZRA?oc=5"
   },
   {
-   "t": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\"",
-   "s": "데일리브리프",
+   "t": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영",
+   "s": "연합뉴스",
    "d": "2026-12-17",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoOGhqNlJwaEk2SDJDSk9wSmo1SXhDZWl5ZDFzZ01nc3lkQ3AyZmlXUVJCTDJyaDFqOTUwSFVXbjNqbmZYdTdxcHZTUTNyeTRaZTJWQWJfRlRKYTN5NC0yYmQ5TlVUVEk4alFNZURR?oc=5"
-  },
-  {
-   "t": "공공·민간 안 가렸다… 경기남부 3년 새 해킹 55%↑",
-   "s": "기호일보",
-   "d": "2026-12-17",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04Zlk2MFNMSVl5eFJ4SHJORy1uQU5WR1AyU0puVVp6cldnOXFtck0zdDJzQVN1ZU9hQWN4ZW5SbGpBb0xCZ09TQ2xpUWIzTVMtVzRSMlVEM3B0QlVFc21EU1RQMVIxbXlsTm9kNnFpdw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRTRYZmhDbUVENjJ4TGlGcDV4V3hEbEtwaHQybllGYkxZTGZMMnV6VUhfeTd4VFBxYVlJMERUd1dfYlUxOFhOQVl2X3BNal9BZzlzdlBzUVJ6M03SAWBBVV95cUxQeC1nY1JUSmg0MUJhMkpscDh3Vi1TaV9yeXFPYy1vM3Y2cV9Cdzdvcl9PQk1iMDNhWnhKRVprRmdxWGZ5eXJlMnJ6VmdyZEwwWG5iTXZlczZ1REk2ZTFEUEQ?oc=5"
   },
   {
    "t": "[차가운 강남언니③] 172만 해킹 보상 '입꾹닫'…힐링페이퍼의 셈법",
@@ -31,12 +199,6 @@
    "s": "약사공론",
    "d": "2026-12-17",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtaTB1ckZYbjBQWDhibS1fZnA5SmhvVVREcHhYUENFQmRHWDFTMzA1ang0REpDOGpjckNUOFFPWXltU19YN21Ka0lqZWFDUHZ2V0d5eGxBcFVCWHZuaWxzRDZpMTVSMHBHa094WA?oc=5"
-  },
-  {
-   "t": "OK저축은행, 개인정보 유출 고객에 명의보호 1년 지원",
-   "s": "코리아리포트",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oazV1SE1RZGN6ZlJBSUhQOHVhc3BiVzN5ZTFJcGtTU1M1dk1FNXR0MTRlcWE5SHRRUjF5MHFFcGxEY1M0VVJOR3pfT1pGQXlDMkw0XzZNTVY1RkdKOHNjQllPN3V3N3Y4TGl3aS1xTjY?oc=5"
   },
   {
    "t": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
@@ -57,12 +219,6 @@
    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeEt6MTZrSFRKTENmVzhWVzR4dy1ZUU83c1pMTlpVcjRwT01qb1JjSTlFcm5Ka0RuTzhhMmlyV2Qyd3MyWlM3NnNlM2x1OHNkZkkyUFE1ZGtOekFuUmQ0ZmxVdEJBVms3cUxVMFcwWC1xMXM?oc=5"
   },
   {
-   "t": "스마일게이트 개인정보 유출…이메일 등 6953건",
-   "s": "시사저널",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSaVVobTI1Uzl2UnRUdHc4MTc0WjNxbEF0YzA1ZWpfd0JsSmNFTDlNWWlOWlhsVnMyOWtVSEpyZ0J5c1RhZUpjSGNPMnhwUDJpV1pISWhPbGNEYTEtZzFBakhBVjRDR3Yyc09Qa3FSY9IBc0FVX3lxTFA4VUlONHJxaTk4VmJRTW5Ba20zcnYtNGdDV1dDTlR6Vl9PZ3FrR3N6LVRaNU1MS2xLZThNRzEwUmNYNC1WMWxadUhqWDR5SjZuRXoxRFBYcUotcUdOZl9VbXVpTDBUeEdPRE5IMFdXdU5pNDg?oc=5"
-  },
-  {
    "t": "스마일게이트 해킹…개인정보 6953건 유출",
    "s": "디일렉",
    "d": "2026-12-16",
@@ -75,172 +231,16 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95T1dNRlFYSzdRTWdKSm1Wd1psemZ6Qm9VRU4tQXlqRFJtaFl3Yy11MERKVlFQQVU4ZGtYaVU3S0F5bEVHUDBqLVJqWlBGV3FXaW41RkZjY19CU1p6Y2I1NHRJUWJXWHBqX1BZ0gFvQVVfeXFMTzRxMHcwWmNQMzRMWlRuQktiaXlqTmhtOU0yRzlBdGplLUFTM2VfMDJSeVlXQ1J4RnpQMmFsUlpKWW53OXoyVjhOYTg2bG5pOXRuQ1hZb19HbjFFZzVPQ0JqSXFUTzI2WTZzTEVMYWQ0?oc=5"
   },
   {
-   "t": "OK저축은행, 개인정보유출 고객에 1년간 명의보호",
-   "s": "연합뉴스TV",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1abXFwVzF1aEtKbUY3NkFFN0Z0VklrUkZPcEVKTzRld2VSTTctY0ZFaG1DV3BoWFBRdGd2cDBLTWZrSlIta1poZVpUb19aa1lsc09TTzhuY3RHbkpURFczRWNmWC02Q1U?oc=5"
-  },
-  {
    "t": "OK저축은행, 개인정보 유출 고객에 명의보호 서비스 제공",
    "s": "데일리바이트",
    "d": "2026-12-16",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWxab0J1M2cxNzlfcWx2UzNwWFljT2RYQXpCMWc5UHBhNUFmbV80SGloNHBBWWhaNDFERmEtLTBabmZzVkY2WF9zWUhqZGNDRnpaMjRWWVBaeUpqVUE2TVlTTFpNbVF4LTZObGdfOTQzdUQyVlB2Vk54RVk1bUt1Y2ctSi1fa3FuZ00xNy1aR2FJb1FRNFE?oc=5"
   },
   {
-   "t": "바이버, 해외 IP 공격에 고객 615명 개인정보 유출…172명 추가 유출 가능성도",
-   "s": "전자신문",
+   "t": "SKT 개인정보 유출 과징금 소송…개보위 심의 공정성 쟁점",
+   "s": "뉴스임팩트",
    "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kVzJlSGN5c1ppRjgtdVVoWF9xYy1CcmZTN09CU0xKVkFxUlI3eFJEWGxseWdJZGx1MVQxQnUxbmlSTFBwQmkxd3p6R01rQQ?oc=5"
-  },
-  {
-   "t": "더존 '해킹 시한폭탄' 현실로...고객사 \"불안해서 클라우드 서버 차단“",
-   "s": "디일렉",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ndG5TOHljZ29KNHBjT1FCR2tBSjN6LXMyYXNNdTdON1Q0VVVfRGhiejJqTWRMcmxsWXFqYm9FcU9na3B0cGFxdS1iYUEwY3FadGIzMmpuOUVPUTJPR051dTRGNFFDdw?oc=5"
-  },
-  {
-   "t": "OK저축은행, 개인정보 유출 최대 1000만원 피해보상",
-   "s": "메트로신문",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5dUc3LUE1WkZRbjJXRlJLQ0QzWEdYLXJZZGl5T3NmTVVNU1VWOEJrOGVVRkRvWEJDc1Y1cGlzajRQMXotUUZHb1NPM2lRTk5HVHJTUXhJM1o0QkhHdWxXMQ?oc=5"
-  },
-  {
-   "t": "스마일게이트,이용자 개인정보 6935건 유출... 내부 시스템 비정상 접근",
-   "s": "보안뉴스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5TWJGXzFCWlN5bW9NdGNCWE4tM29YZ1BUQnRoSGRYczFBakNxYjBTdml4RHlfMUhxNWVhazhfekpFbEFTZGZFZ0JXQUljRGNhMUtiVXRXV2ljQl9CVGxVWFZfWUVhMEpVdGNv?oc=5"
-  },
-  {
-   "t": "스마일게이트, 개인정보 6900여 건 유출…주민번호·결제정보 미포함",
-   "s": "아이뉴스24",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlemhhM1ZrdVRzMlNDU0pNU1VWNGJjYlZjam5tc2lPRE5YSDZ0dDUta1ZwTlZtbExOVE9QcWxIdWR1TVdhOXRPaDlxYw?oc=5"
-  },
-  {
-   "t": "OK저축은행, 정보 유출 고객에 명의보호 1년 지원...금융사기 최대 1000만원 보상",
-   "s": "우먼타임스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oaDZyQ1E1ajFHS0lEQnpZRVR0YVVyeER0TmIxNHAxTEtXUGRwUjl4RWM1TkFKdmlQdktKcTQ1X3hqelh1ek5mT2pzNDhaNkVVeEdyMWRrMnppNmI0YVh1dmpkNjVXZWFfSk5ZQUZIdjHSAXRBVV95cUxNRmtVNGVQQi1nMHlmZXlIUkJOTDNsbzFfblZXUW96RjZRTmVha1FYdVlNUk5fR3JiN1lpU3FPSGg1RXoySVQ4Q3FBdWVDcVZmX1lHS21SVkdXRWpGQk92cTZZa0g1d21WaEVyQnVOcVR0YVF1Mw?oc=5"
-  },
-  {
-   "t": "스마일게이트 개인정보 7천 건 유출…주민번호·결제 정보 불포함",
-   "s": "KBS 뉴스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02QndFTG1VZG1ILVNkYmZNTXJvQnNRYk0xS252NWtBNEpaQmc3RTJSOWVaWHVYa01UdTl6dmZPdVFxT0o5MkNfNXZGYmxnY3pTM2dQdnc2RUVzbjA?oc=5"
-  },
-  {
-   "t": "OK저축은행, 정보 유출 고객 전원에 1년간 명의보호 서비스",
-   "s": "뉴시안",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTndGdFdhZDYtZXBWZHFkVnJWam15OVhQTERnYUhrMXdOWEpzQ0VTaVdZOW9ITDRFOHlfVmpJTTk2WHdZdk44MWlycF9WZWF0RmFmLTUxQTBxaDhhSktHYjZENEtVZkFvMi10bQ?oc=5"
-  },
-  {
-   "t": "저축은행 연쇄 해킹 그 후…명의보호·피해보상 온도차",
-   "s": "뉴스웍스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fQ196THpkQk9TOHJvdkZ5THJkelRGeWw4bnpMWHY5LVRXTURibThMVVplTXhxRV8zaUoyRVQzUjN3eEJrR3c0eFhRNzZuVnJ2dW5MOTExLU9xeWNPQVFXUU9MeDFZcjZoeDkyREp5TdIBc0FVX3lxTFBXWEJTb29vT0FRWGcyVl9BcDZsUzVlOHZXT1FoRGtsYmRqSVhBcVVYd1BmS0haVng4eUhJbEdxb1RPaldTRlYwVzdJcElTSXk0WHRXOXQ2NF9yODF2VF9rVncwMnhqRl96dEZXcHBnQ3Rtd2M?oc=5"
-  },
-  {
-   "t": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
-   "s": "데일리시큐",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mYlpPSEx5UVZ3RDJCdlVwMlFqYXE0SnZkbHJQcXpuRndld1FUdWUtWTZZcVZ4M1d6UmJWbGpXVVpMVmN2NTZvcmxLOXBNQTI2ZHpPYWFMSEJlQTZmX2JtZzU0bEYweDlYYUVnRg?oc=5"
-  },
-  {
-   "t": "OK저축은행, 개인정보 유출 보상안···명의보호 서비스 1년 지원",
-   "s": "증권경제신문",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzdUhLZEZhZEtmb09VNGkwUWdRTEdyWkx2SmlYM29hakRVaUF4dkhuLU1oRWRBaDhkZjRRSDNCR2QyRjU0V3ExOE11S0w2VDJmRGlScE1BSDh4X2p4Nk5YTjFncExURmNueVRrVWo4RXAwOTDSAXZBVV95cUxNaU1tY0dDZktMd3FwQWxMRU1MWlNPTk9sd0VocmVlUkc1cVh0N0RrVkdRWHJOYm9GZ216NzZvNVU1NmFZdnZoeWVBQlN0b19OV0NQNHN0ODdFTmRfOEcwMnd0T2wtQXRGdWNIVEpPXzltdlhvU25n?oc=5"
-  },
-  {
-   "t": "[뉴스워커_OK저축은행] 개인정보 유출 고객 전원에 명의보호 서비스…금융사기 피해 최대 1000만원 보상",
-   "s": "뉴스워커",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VUTdfaXozRmtzVnFHTnNXNG84b0lsMVo0MGE1LTlZNGw5N2lzamtuWXAzaDNJNHZ0UnJKZ1JWT3dUOF9UZTdwS3hJb2RONnZTUzhaV25ZdXZOb3hUNjFWVFJ2dVBCbGhySEdDVWN3ZUXSAXRBVV95cUxQaTg5SEVGOVhkWnFwY3FwM2szZmp2RXNEV0JsRFhxUVJ4MnJ3ZEFlMVdsT20za0pqeWxIS3JHeEZ5WFlfRHI1THA2QzVFT3VFZGsxaVE1UjdtUmw1Nm5ibzhCaktyTk4zZndRYnRUUEZFZlZ0aw?oc=5"
-  },
-  {
-   "t": "스마일게이트, 이용자 개인정보 유출… \"결제정보·주민번호는 아니다\"",
-   "s": "한국일보",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwTF9CS0M3Z3g2bGFER0pBWV85RDdDUkJUbmwwT0REcXYteEVqcFV1M2tQUU10UGhaY3RRTW1qTF9oOVdLR2JQbTJDaDk0VmZvM0c0a2t0cDRfblRVdjV2dlJmSTU5enVyeG9XeHp6RUl5U1HSAXNBVV95cUxQMExfQktDN2d4NmxhREdKQVlfOUQ3Q1JCVG5sME9ERHF2LXhFanBVdTNrUFFNdFBoWmN0UU1takxfaDlXS0diUG0yQ2g5NFZmbzNHNGtrdHA0X25UVXY1dnZSZkk1OXp1cnhvV3h6ekVJeVNR?oc=5"
-  },
-  {
-   "t": "OK저축은행, 개인정보 유출 고객 518명에 금융사기 피해 보상보험 제공",
-   "s": "소셜밸류",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40eGxfclBacV94Y3ZlYmpwM3BFTG1vX0prRmFCMjkyR2ZEaGpPYnFrRzRTdGZzYW9SVEk2ZGk2Wk1MNmk3b0tYNFVPVU8ydUt2UDUyQTVlTUNXY3d2S0ZHN25mSdIBbEFVX3lxTE9aN0hFdVNDYm5WeDhFei05RmtIY18wWlBLcmVhRkdSXzVjSXdIZUJLMDBFZTdtQ0Q5aDFJNWRoYzNLTlpubHNEdnZGcjBPV0pVLW9IZkxManpDYTgtUlpBaVFha1RJMDZWRDF5ZA?oc=5"
-  },
-  {
-   "t": "송경희 개인정보위원장 “대학, 개인정보 유출 선제적으로 막아야”",
-   "s": "전자신문",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEU24zRWJtcUNITEdBM0pWVG90S255WTNvOTBVNzNOOVQ1WnJhRGdGWi1Oc29lN2ItaFZSNDdubjBJdzhwOUZjX3MyQ0gzQQ?oc=5"
-  },
-  {
-   "t": "OK저축은행, 10월 침해사고 고객 보상안 마련",
-   "s": "중앙이코노미뉴스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCX1BZQ2V5cjRfNFlRVTJyc2JxVWRwdW5SRkJheXFXUWNFU2ZGNGd4Q0tIRVlaeWtJeHZMUG9YNVRlWG5EN2IzOWJoMWxIdjU5S0ZaMjZJY2E0RnpDQ01LaF9oeUp1VnNpT25uaXdHbm5Rdw?oc=5"
-  },
-  {
-   "t": "OK저축은행, 정보유출 고객 전원에 명의보호 1년…피해 시 최대 1000만원 보상",
-   "s": "파이낸셜투데이",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90WlhkX2M4LXU2Q3dYUXhydm5zVTVDNmRwVG5GMlhUM2VreTBKT2RzRjUxZ1ktVUNJdUU2b0ZjYkFUaFFFYk9FMjI3TGRDVUNVT0VLYzdodWVTaE9sUTk4THFseXVlRFV1VnfSAW5BVV95cUxOVkhlUWJBYzdkLWdfMEpEZnRMMmdqMmRzd3JrTlBYQkIzNGZ2ZFR5Vi1IVGhfVzd6ekVRMGlPdXFhM3BHZE5SOC11WUdEb0xkQXVqOXMtU2NYM0VZZF9SYUVkbHZLakszcUJycDdlQQ?oc=5"
-  },
-  {
-   "t": "본그룹 \"랜섬웨어 공격…개인정보 유출 가능성\"",
-   "s": "연합뉴스TV",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JbEJBdEgxaWhwZDdpTjNsbnJJdkhWaExSMmVTdzZMbGVLZ05ZU000MUxFd01rWm9aMkxZa3lNSFBzcERKSWxMQ1JfRlllWXEtWFhFb3RVVmd4eXR4clh6NDhiVG0wTmc?oc=5"
-  },
-  {
-   "t": "스마일게이트 개인정보 7천건 유출…결제정보·주민번호 불포함(종합)",
-   "s": "연합뉴스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdWxiSjlZVXJSY253RXZ2dVBIRXlfQnE5N2pTNENncjkwQ1RJQTlOTXREZWc4RTU0b3lVOXJFRmtmdVJvbXozQl9WMG45Y1dwNngxbVpIT3pILWvSAWBBVV95cUxNNklTTW5Pb1dYQ3N4dE1wOVQ5c3pWZTNudjVXQTdsVkVERGlMb1pSYl9tYXJhbFk4M2c5a205eElnRGRtajk0cGFmQkExSHlzOWxZbE0tcktrSktoRnNMZk0?oc=5"
-  },
-  {
-   "t": "OK저축은행, 정보유출 고객에 최대 1000만원 보상",
-   "s": "서울경제",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mSlhFamQyVFlZYTBmLVpENE1SeldXU0dZVUNhekxpeGctMWVpTUFLSHR5cTYyeEQxLVB1LW9KQ3J1b19TbTZ2R3AxT3F6NjBQNFVR0gFTQVVfeXFMT2ZKWEVqZDJUWVlhMGYtWkQ0TVJ6V1dTR1lVQ2F6TGl4Zy0xZWlNQUtIdHlxNjJ4RDEtUHUtb0pDcnVvX1NtNnZHcDFPcXo2MFA0VVE?oc=5"
-  },
-  {
-   "t": "스마일게이트, 개인정보 유출 사고…이메일 주소 등 6935건",
-   "s": "뉴스핌",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HNTJuOV9zZmVyajR3dHVyVW00SGdKSG1vZ1N4UC1IekZmWmlPUk8tN1hXOE1Ranc0d0lqLW1qdVJzZXotSkNPSVBwWUliWHVub0dPdVlPYWNwQUx6?oc=5"
-  },
-  {
-   "t": "스마일게이트, 13일 개인정보 유출사고 발생…이메일·회원번호",
-   "s": "디지털데일리",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fX3p0ZkVLMFQwaGVaZVcydGUyelJhOGJ4VU1hWVY4VTdCR2plb0JKRHE2RUV3eV9SNXktdEpDU0l1X01vamdtWWh5aGU0SDlUS3lLSTFKVDNFZTQtOTJkOTJvc3U?oc=5"
-  },
-  {
-   "t": "OK저축은행, 유출 고객 전원에 금융명의보호 서비스 제공",
-   "s": "포인트데일리",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aUndTemRCeG5kXzlCZVowelhRbnVCR29GLU5DQXZiMUdURE4xVXQ2bVBfUnN1T3ppSDRIQWxnQ3kyMWdaM2VkN2xRdV9Lb2dEVFVrT2NpWEpNNV9UTE9ROWJuR2R6OFRTRUNESDN6TFPSAXRBVV95cUxNcDJmMHptT2VoQnJxUkpxTlN5eFU2bzVlSGRzVkYwNDgybEtMWFl5RmRtdXo4RlhhNGsydkhIQ1VsYjZNSXNrOUNROEpYX2xrSEs5MWJvRmNqcVU4S19QV0hMNjFjWW1xUUgxckwxWkdVU2tUZQ?oc=5"
-  },
-  {
-   "t": "아트박스, 해킹 사고 발생…회원 4만6000명 개인정보 유출",
-   "s": "SR타임스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4TXRBR1YtdnZjV1BpaUx2WFFYMEtqc3B3Nk5INGU0Q1Z5eDVjZ2VHWndRVjN4WFd3dm5TTllSaTJYVm1waHRZczJWbnVGcVJfRkZvTGF1NnVYbC1UZWgzLUNZZDZFWi050gFrQVVfeXFMT2hmQ0R0R3ZFSFZnZUpCSDRLZFo4TW5MRmtOQTBoOXIyNW5sZ2NGbUtFYTdRR3hNX25acjItbVM5dEFjMXVHQ3ZyTmFYaHBTUjc0czlwRl9GVnJUN0lteXNtb1EyNWlsaV96WlE?oc=5"
-  },
-  {
-   "t": "OK저축은행, 개인정보 유출 2차 피해 막는다…명의도용 방지부터 금융사기 보상까지",
-   "s": "이코노미사이언스",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jb3djUi13dk00OUpGT1VYYk1xSTI2c0Q0ak1LWjk3TEw0RHIyejB0VFhFUGJ5d1lUS2RkbVFjQ2tUZW1uN1lfUlowYTlIdGFHUndhb091Y1ZyZS1WWmxpS2cyVzlWb3FKanhBZWhHNA?oc=5"
-  },
-  {
-   "t": "스마일게이트, 외부인 비인가 접근에 개인정보 유출",
-   "s": "서울경제TV",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmN1Azd1hUVHBPMEQ1Smh3YU14MGtSa0Z3amJmdlA1ZzZieHUtU1hHZFNPdkcwbUw1X1Q2TGVUR1o4TG1HVGNmdG4yTTdJTHJEUEt4bDZYaU9ZYXdvd3ZaTzh0M1g?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE85TmM2ODVvZGtUS3h5RXBpZ3V0aktEOFR2M3ExT09MZW40SFRYb2NSVnlweW5kWWhsdlRmWHJCY3BHaldwNnNIUEc0SkRZNzAyM24zbGdRb1ZUUVlzdF9mdDBLQ1d1dGlNa2FNSUJEUDgwZw?oc=5"
   }
  ]
 }

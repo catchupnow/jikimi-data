@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:16:43.795Z",
+ "updated": "2026-12-19T19:51:55.745Z",
  "count": 40,
  "items": [
   {
@@ -7,6 +7,12 @@
    "s": "전자신문",
    "d": "2026-12-19",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5"
+  },
+  {
+   "t": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+   "s": "보안뉴스",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5"
   },
   {
    "t": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
@@ -21,12 +27,6 @@
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUTWxRMUJfM3ppMTlUNUhScFlITUs2dmNqaFJKOVJybTZQTDVUcjJzajcycjdocHVuWEhFYUdvTU1oZUktdzN2VVEtaEN2TWloMFdnN3oxRGxCMG8?oc=5"
   },
   {
-   "t": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
-   "s": "데일리시큐",
-   "d": "2026-12-19",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNTNxbnpRX0lZWFNNYlY5SVgxMC1nS2xRekM2RWcwVjE4dDlub0QtUjQ0SzN1aWI1Q1NIdjZxUlY3aUdJS0FfYklfTjc3eXd6Rm80aDBZZDdKdndWOFUta2lMbl84bXVZMXZ5dQ?oc=5"
-  },
-  {
    "t": "영어시험 텝스 홈페이지 회원 개인정보 유출",
    "s": "연합뉴스",
    "d": "2026-12-19",
@@ -37,6 +37,18 @@
    "s": "산경투데이",
    "d": "2026-12-19",
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rRXY1eWxCT1NNTWhzQVFvV0tMdEdSMk1MSFF2MHFhSnV3d2NndmFRc0NfS2Z2MFFhZGUtVldtZUIyX1NlNFRoTlF5amNDRnRlaHU2UmVnbXJ6ODB1Y2FBVmJSWWp1MkZsU3VWWkZQRlXSAXRBVV95cUxNM1FyVERMeU5wdDRGVnpUUDY3ZFlVeUVXVS1nNE85Mk9fLUF3NjA3U3VCcmRBdHNKUVZlX0tHWklLTWdDcHhZaUdPZ3Q1N2xwd0g3NjZLZGtKT3phMmxxbjlXRlNwd2lSQ3ZudlYyajVGZFAzSQ?oc=5"
+  },
+  {
+   "t": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
+   "s": "데일리시큐",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQmdIUXpBekN1c0RwVVhCbVRyNjNiWDZBWF9sVWZEaG5UdGRTemxIQ21vU0paLUNYOFpkdWgzd3JEaGVNUW5EQWt1Xy1ka1I0dWNkbVZURUZUdnhaOTQwMjdta21HRURZMnhYaw?oc=5"
+  },
+  {
+   "t": "개인정보 유출 과징금 대응, 매출액 55% 산정 대상 제외 | 기업법무 해결사례",
+   "s": "로톡",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TcGpFOThoOTF2VE1jUHB6am9rc0FSS0RxNUcwU0JnMXdmTFExcnRPQ0hVaXFMTVVkS3RNUVJiNWJMeEVHb0VpY2cxNEJYOGc?oc=5"
   },
   {
    "t": "금융사들, 정보 유출에 '1000만원 보장' 내놨다…추가 보상은?",
@@ -121,12 +133,6 @@
    "s": "내외경제TV",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FX0w2dGpCRlpoNWtrZU5kNUY3Smtla3paTlI4a1pnYlJXbTY2UFFrY2prc2Z4RWJTbmJJUGtuY1BDankxcFA5bWRISlVlaHhrNUMyYzlUTGNGMjV2V00xNkgtQ2hqSGxwWTQw?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행, 해킹에 통장 비밀번호까지 유출",
-   "s": "조선일보",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN29OVFZTcjJlWjVyVXJPMVZfU3d6Smh5MXNqRHFORE5EOWVRTm5TbC1EUXEyMWxFQVJtbnBaRnV1NEFjNktZTnVBMEhTM2ZyMzJJdFJuOGhaZFVCS1lFc2h6YTVHMXlVRy04Wm01NHExWjR5Uk9KWS12YW5Zdmh2ZnQyUl90aHg4RkJfci1B?oc=5"
   },
   {
    "t": "개인정보 유출 3배 급증…해킹 법정형 20년 상향·CI 재발급 도입",
@@ -235,12 +241,6 @@
    "s": "보안뉴스",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VWdpUUxBTlBNalV5dkdmYzdBM1dKM3hnV2lkM1dvSXlTQWNaUVF3SW95LVEyQUxBWWhzYUV3UjBZTVVlY3dvTW5yN3RuTktnYTI2RTc3TG4wWl9hU1lrUWNFeG9lNnlORGJJ?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출",
-   "s": "연합뉴스",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX3VmVHI0b0RiU25iVk9aSkxtczJRTnBnV3h4eXNfRHNwSV9sRXI1RVh6SC1yeEI4LVdyUjN5TTFGV2tkd0VVa2NuVDcwaDJXSVRaVzIxSkF5RWfSAWBBVV95cUxPZDdsQWhUVVBtakVERVpLZEwtdE5ybEZZTE1GY0V2ZDVVVEZ6djR0cHNKMVdoZFlKQUxYaFNYXzRaQWtTeWNRLTRhanBQdjB6LXpIdktfdUtTYkdZejdBQ3U?oc=5"
   }
  ]
 }

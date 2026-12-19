@@ -1,18 +1,54 @@
 {
- "updated": "2026-12-18T20:35:17.718Z",
+ "updated": "2026-12-19T05:23:12.663Z",
  "count": 40,
  "items": [
   {
-   "t": "보안 투자하면 과징금 감경...대형 유출기업도 해당?",
-   "s": "YTN",
+   "t": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
+   "s": "데일리시큐",
    "d": "2026-12-19",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRnFYd2ZfcVVqck1KZWttU0duRUxNR3FiNUUtVEdQYlhkajcySUJnTjBDYXk2V0V2NlBYTHVQcU5YeDA5Q3VORklzX2trN2lzOEU4S2phMVdMampiNFVBYi1rVWFBaFltbkhjSGJrTQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNTNxbnpRX0lZWFNNYlY5SVgxMC1nS2xRekM2RWcwVjE4dDlub0QtUjQ0SzN1aWI1Q1NIdjZxUlY3aUdJS0FfYklfTjc3eXd6Rm80aDBZZDdKdndWOFUta2lMbl84bXVZMXZ5dQ?oc=5"
+  },
+  {
+   "t": "영어시험 텝스 홈페이지 회원 개인정보 유출",
+   "s": "연합뉴스",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLTjQ0YUk1cF80MTQtX0FIWXNwNFhMVTVkWlo3bF9FVGJjMUlnOEFoaHBuZGdTT2xQRUptSjBidjM4V0RhSlFuSDh1SVdiSENDTDd2VG9RTEhON1HSAWBBVV95cUxPNDdjbjRldEJZTXVpOURhUmlTaG5NSVVldm1scl96WU9aWk5fR0dIcHlzdS1mOTk5V25aNzFJdFpfYnJfLVV5dGpzazZrRE8yUnNHU1U4M0ZVRG1KX2V5SVQ?oc=5"
+  },
+  {
+   "t": "포스코이앤씨 ‘더샵’ 개인정보 유출…고객정보 보안 우려",
+   "s": "산경투데이",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rRXY1eWxCT1NNTWhzQVFvV0tMdEdSMk1MSFF2MHFhSnV3d2NndmFRc0NfS2Z2MFFhZGUtVldtZUIyX1NlNFRoTlF5amNDRnRlaHU2UmVnbXJ6ODB1Y2FBVmJSWWp1MkZsU3VWWkZQRlXSAXRBVV95cUxNM1FyVERMeU5wdDRGVnpUUDY3ZFlVeUVXVS1nNE85Mk9fLUF3NjA3U3VCcmRBdHNKUVZlX0tHWklLTWdDcHhZaUdPZ3Q1N2xwd0g3NjZLZGtKT3phMmxxbjlXRlNwd2lSQ3ZudlYyajVGZFAzSQ?oc=5"
+  },
+  {
+   "t": "금융사들, 정보 유출에 '1000만원 보장' 내놨다…추가 보상은?",
+   "s": "스포츠한국",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByZTVKdjdEeE96NHpuaGFHTVh1STB2THNfZlJiZjFIeWdiS3kwUUNCc3VQR2lsaFE4QVJBb013MFdnRlJZSXN6X3V6NG5GbHVXc3JsVXZyWW43cUQ3NGpuOWJ0MTFIWG9KY3VaOFdqRVDSAXRBVV95cUxNUmJGM2hielp1OFoxNlVVWW9scl9fbzFjUklYX2IwTnJ1M1dENGNIWTJNZVNCTjA0Qi1UcFRPNnlEM3N5MEtnQk4tOVM5NnpiV0FmVV91Y3htVVlrbFl4M21WT3c2N0U0QnlRU2RpN2Qtb0VsNw?oc=5"
+  },
+  {
+   "t": "포스코이앤씨도 해킹…건설업계 고객정보 보안 ‘비상’",
+   "s": "뉴시안",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ORHpnaVNiSndfVGZlM3NlcjZlMUFFd01tb3Y3S2NPT3RmYWp6dlRaQVpncGxCZEVHX2tYM1NOWWI2WmY3RXFmNGlqMUVUNEN6QXA2azAzSnphaHI2emthM1NTVzdURHBKRzE4Vg?oc=5"
+  },
+  {
+   "t": "보안 투자하면 과징금 감경…대형 유출기업도 해당?",
+   "s": "네이트",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoODNlWmxDcU1oMk9VcXo5Tzl0RkNJcWtEVGZDNF9CN0VsMjVybmNkZUhYOTFlRWxWWHFPSFVKbHJlU2FkZXJ4RWM2ZWVnenh0RE5n?oc=5"
   },
   {
    "t": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
    "s": "보안뉴스",
    "d": "2026-12-19",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNHR1cnVTOWh6SEt2NzRyNXp0VlZxeTI1ZWtxRklVbHRmcWdzWVdJVktBZ0pnZ3ZQTkpJR3BwRERtUkRocDVYRmlmc25nQmx4cnJpT3BuQ0JuS29MQjE4T1BHRTlweldSOFln?oc=5"
+  },
+  {
+   "t": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
+   "s": "세이프타임즈",
+   "d": "2026-12-18",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5"
   },
   {
    "t": "경희대서 졸업생·유학생 개인정보 유출 사고",
@@ -48,7 +84,7 @@
    "t": "경희대서 개인정보 유출 사고…졸업생·유학생까지 피해",
    "s": "연합뉴스",
    "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hY2IyNmxIV3VnSVlqVlhZWWxnd1hWMWl0d2o1ZjFlV2tEUXFvVmNzZUhCaURucVFna3RCUmFPdUhIM2Z5TklVVGFqWktQSzdkbFEwQTdWOHpKX2l5TWxuQdIBYEFVX3lxTE1hY2IyNmxIV3VnSVlqVlhZWWxnd1hWMWl0d2o1ZjFlV2tEUXFvVmNzZUhCaURucVFna3RCUmFPdUhIM2Z5TklVVGFqWktQSzdkbFEwQTdWOHpKX2l5TWxuQQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y1VVZDNFZXdWVnY2bVBLd3Ftd2NrVWVSRWUybzNRU285Um9lUWVjRnFLeFlHdHdjaVJrOUlqWkR3VG15Vlh1Qjk0SkljTE43eVZMQ19DYjVRWjjSAWBBVV95cUxNYWNiMjZsSFd1Z0lZalZYWVlsZ3dYVjFpdHdqNWYxZVdrRFFxb1Zjc2VIQmlEbnFRZ2t0QlJhT3VISDNmeU5JVVRhalpLUEs3ZGxRMEE3Vjh6Sl9peU1sbkE?oc=5"
   },
   {
    "t": "상상인플러스저축은행, 해킹에 고객정보 유출",
@@ -205,42 +241,6 @@
    "s": "보안뉴스",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bkVaTXNEcXRBWWQ5Y3pRVnNVRmluM2IxYTZCTzNrODRqc3c1dkxtRUVDcXZ6SmMxMlFUUlB6VlA3RnJUU0tlMzFaelBqcDFQTk16ZVlIbkRzM0pWWFRjRkRacUFKYV9CNUJr?oc=5"
-  },
-  {
-   "t": "티머니모빌리티 PG 서비스 개인정보 유출... 암호화된 데이터",
-   "s": "보안뉴스",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZS3ltellPVjl3WHlHSEotdXg4bzlLWEtBTER6dF96YUxwa1BqMkVHOFNQSHd5WWM0djNtamMxaktBM0hSVTdtZXVRSkxwMnBWa0pzcGQwdlVEdE95RjNLTVBRUVlGMWlfMy1V?oc=5"
-  },
-  {
-   "t": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
-   "s": "데일리시큐",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nQVFDUFppVjZzRHdZSF85UWpHQ2dKYTNBN3JucVh5WFRNbVI5RVNZTTdKU3RDLWEtYjdVWWxNamUyOHBYc0g5ZlBEWkRSb1JRRWl0bmkzSWFHTk9BMHlpdlJXYlE2V3p3MWYyZg?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행, 해킹으로 통장 비밀번호까지 유출",
-   "s": "디지털데일리",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QZjBIVjJBOEkxQ3NWMHZiV3NJeUNDeEE3T0JHcmtHTzZ2UzN6SU9NazAwcXdsVHZudjNYRENyemJIS3ppWGxucU9wdVVOa1NPQXFCeUtPNTF2V3pjdzVRR2VrdWY?oc=5"
-  },
-  {
-   "t": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
-   "s": "데일리시큐",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VlJWYU1QODhjQm9oYV83WGI1eTBnWGdXWnBLby15M0FxVmw5RmE5dEF0RzJSNVpNMzlPN0pmUzUtbU8yMU81bmJ0TEoyXzlRZUs5WTQya0tQOVBvaEpOU1RRRDE0RzVZcU5uaA?oc=5"
-  },
-  {
-   "t": "해킹 범죄 처벌·은닉 과징금 강화...범정부 사이버 공동 대응 체계 재정비",
-   "s": "생생비즈플러스",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWDB3cUxJV2NoaGtpdnM2Y0VNbEl1S1B5aGdzWl92eWZWMGtORXNaUGlZN0l1d3czcFk4YWVvX3RCeGZTa1N3WnYxX19Kd2lFRU00QThjV2JTaDcxeUY3X0xROUFzc2VNSGpSTA?oc=5"
-  },
-  {
-   "t": "AI발 해킹 위협에…법정형 2배·예방 기업엔 과징금 감경 [현장+]",
-   "s": "블로터",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01WndKRkZ2ZkhZMlpDSVRYRmZhZzFtazRiN29nbF9xSVlBNzMtOFprcEU3OHAzbDJMNFF0SUVqZ2d2ZWxtb3NPMDN0eHlBbmJfR3FLMEItUWR5OE4xRXI3aGVZajkxZF9a0gFsQVVfeXFMT0d1bV8zbndrc0llbkRFM0QyVWpYTzAtbWRmMDNUc3N2TTE4dWlqa2NpejJHRDZjMnJ2M0pZMWY1OHo1dFpYRkFCQzQyQk1vRWtsYlVYMTJnVUhjcjZycFNrOTZyNWFuemI0SjYt?oc=5"
   }
  ]
 }

@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-19T05:23:12.663Z",
+ "updated": "2026-12-19T14:16:43.795Z",
  "count": 40,
  "items": [
+  {
+   "t": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
+   "s": "전자신문",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5"
+  },
+  {
+   "t": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+   "s": "보안뉴스",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yU0J5b2dfYm12cjZTbm5hUFllT1dPd1Y0RW9hb3dBdWJtZVdNNE1QVW9kSDRxeU5UNzFiTkdReWhCV09VelJwZzF1dEFJLXNGTWJxalJtRTRyTklTN2VUYVFUZ1c3Q2pCNEtV?oc=5"
+  },
+  {
+   "t": "영어시험 텝스 홈페이지에서 회원 개인정보 유출",
+   "s": "KBS 뉴스",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUTWxRMUJfM3ppMTlUNUhScFlITUs2dmNqaFJKOVJybTZQTDVUcjJzajcycjdocHVuWEhFYUdvTU1oZUktdzN2VVEtaEN2TWloMFdnN3oxRGxCMG8?oc=5"
+  },
   {
    "t": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
    "s": "데일리시큐",
@@ -93,12 +111,6 @@
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11dmxBaHEwa3cyQm41NC04T1BCNXZPMWp0RV9CeUhxeThMTHhValAydkNtQWZTRDVSTjRjeWswWGJVcnc3a3lfTEN6OHBubTlXT1RKcUh2alFTQ2R4dEtEb1RQSjlJSVBoVnpWUkwwRVnSAXRBVV95cUxPbElrMDdkLWlyT3FGMzJpaVI2N3NXdkRoNHJOTVh5c0c2elpueVVnQ2pvYjZPWWY2ZG05c0ZpYWd5WVE5djBKOGc3dTZydkdHTmlnRW5GM0gxaEdYWGhyUDVDY2pPZndVNlkzOElMT0wyQzMxQw?oc=5"
   },
   {
-   "t": "계좌번호에 비밀번호 네자리까지…상상인플러스저축은행 고객정보 유출",
-   "s": "미주중앙일보",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxUkpzdVV1SE1aUEdIWW1aTXpTTlpVT092aElOUE1WRHNnRnJpUEI1Z2M4eDVNM2x6M2tqOUdWSC1ZcVFXdzNMdVREN2UzNklXMlNyaG9XYTFER3RWakV6Vy13?oc=5"
-  },
-  {
    "t": "티머니 개인정보 유출 1년여 만에…티머니모빌리티도 뚫려",
    "s": "서울경제TV",
    "d": "2026-12-18",
@@ -150,7 +162,7 @@
    "t": "개인정보 유출 1년 새 3배로…증거은닉, 매출액의 최대 3% 과징금 추진",
    "s": "CEO스코어데일리",
    "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yRk1pYS0yODlIR0JPTVBFckc2RDBTUzBPUnZ2bkNPa2toR1dYT0FiQ2lMNWxoUHVLWHhtalpMT2N1dU10YVdRWjlJbkdwclhMUVdXcmd0elVJbnlVeWVlajlRM1hxVmdkTDlZ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNckU2SlFvU0p3RmpLSUpZdlNCbFRQdFB4Zk5DYmRVeWdMV3cxUXhKNW92b0RHa29TV1VqRUc0aVJrRk5SWUt4U2h3a0pLbzJyQ2JmenpnQmRZVUt0YUNaaHZnVERQNG9N?oc=5"
   },
   {
    "t": "상상인플러스저축은행도 해킹...고객 계좌·통장 비밀번호 유출",
@@ -169,6 +181,12 @@
    "s": "KBS 뉴스",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BMVgydDlGTUk0VHB4RHVFaW95TDNqNjhzQU01VDFRaFdjWjhUMzktbXcxcWJ6UFpvMnhDak43QlRlaWlnNGh5eEEyMktQOVlEV1I3Z0daRDJNaXc?oc=5"
+  },
+  {
+   "t": "코나미 쇼핑몰 해킹, 고객정보 최대 224만 건 유출",
+   "s": "게임메카",
+   "d": "2026-12-18",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1laHpUT1hLS3RRNEhhQUk1d2JSTGJmamNhaERpQ2dfYjhieE9FRW00VWZuSW9zbXc1VklnSGpvSlJUazdjaHV4bzM0dWtSMzhKdFc3SmMwTWTSAVtBVV95cUxOZmYxZUpNY3RpY05yUTlJcUszRnZoU0dTdnRLd0p1V21OUmhERDdPSF9TV3JsenNfb3pWR0RLVEptdGprZWM5TXVRdUpsTDA1VndFQ2tNNTE1ZzJz?oc=5"
   },
   {
    "t": "상상인플러스저축은행 해킹 공격에 고객 정보 유출, 통장 비밀번호도 포함",
@@ -223,24 +241,6 @@
    "s": "연합뉴스",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX3VmVHI0b0RiU25iVk9aSkxtczJRTnBnV3h4eXNfRHNwSV9sRXI1RVh6SC1yeEI4LVdyUjN5TTFGV2tkd0VVa2NuVDcwaDJXSVRaVzIxSkF5RWfSAWBBVV95cUxPZDdsQWhUVVBtakVERVpLZEwtdE5ybEZZTE1GY0V2ZDVVVEZ6djR0cHNKMVdoZFlKQUxYaFNYXzRaQWtTeWNRLTRhanBQdjB6LXpIdktfdUtTYkdZejdBQ3U?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행, 또 개인정보 유출…통장 비밀번호까지",
-   "s": "뉴스핌",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qWWd1R3hfdEJ0QWJzNVhNMXZzNUs0RWw5MTZIR1NIRklJeGdzQm83RmRiTTNpZEZwUldiMUN6djdxVmJ0bjRWdjBTdW5RdEdXRGYzazh6bE5VSXoy?oc=5"
-  },
-  {
-   "t": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
-   "s": "Chosunbiz",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR0gGWAUFVX3lxTFBvaVdKQVFrdkJGUW5QT084ODRvU3dKUnJtLTctMlBtUnNwOE5nd2VoODVqR2ZFaFozMUpqZlhtT2xGTXBLRUpEYk5UOGJSRGtlS3BmLUxKOU5yLUFodDFIMW05SEttd3RLSHN5ZUxhS1JTMGx0QXVDRkw4c1dTYVZUTXAzUEhwamVRMzNXYnVlRHFNcDJiUQ?oc=5"
-  },
-  {
-   "t": "골프존클라우드 개인정보 유출 의심... 서버 노린 해킹 공격",
-   "s": "보안뉴스",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bkVaTXNEcXRBWWQ5Y3pRVnNVRmluM2IxYTZCTzNrODRqc3c1dkxtRUVDcXZ6SmMxMlFUUlB6VlA3RnJUU0tlMzFaelBqcDFQTk16ZVlIbkRzM0pWWFRjRkRacUFKYV9CNUJr?oc=5"
   }
  ]
 }

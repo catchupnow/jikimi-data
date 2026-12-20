@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19T23:08:21.055Z",
+ "updated": "2026-12-20T05:13:02.985Z",
  "count": 40,
  "items": [
+  {
+   "t": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVDRhVWtEbFFSeHRDUEFPZmFNcXlrc1J5Y1Q2ZXBNYmpkTjZJZFpBU18yV05leEJ6NmVuN3ZJdGNFa3JqeGVMWnF5Q1U3NV9DNld1bFI5NWFlRmhyQ3lCejhoUUJzVDRWV3VFYQ?oc=5"
+  },
+  {
+   "t": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
+   "s": "데일리시큐",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LYzRMTS1IdVJPS2xiQXdTRFNEbjNQZEtPRTVmZGdsQ3BWSXQyYlFScEZicWNCZk1Ja3hhWGhlYVhCRmYtNXhXcTBDWlFEQmVkbXVrY2ZpVVNRaTgzNWxvRE04OXIzclF2STFxbA?oc=5"
+  },
+  {
+   "t": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ETVY0b29GQ041cUVMUGF6MEJrSzA4V3pYVk1EVExkemNGSVRYdU5mdGMtVFFRNVJQTllLS0JDaFh4bEJ0NWV5N1E3czNlakN2dk5fZ2FkelVDeF9BZWR4Nk5uTFBfQUJZcnVtUA?oc=5"
+  },
+  {
+   "t": "[2026 결산-유통채널②] 이커머스 개인정보 유출 '줄비상'…쿠팡 '역대급 과징금'",
+   "s": "포인트데일리",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zMkd1alNnUzRNdjdSaHZvdzE5YmJ0MjFlaHhmOU5NaEExTkxqUzk1a0JyRFhPakRUZ2JoV3pkN1NGQk13M0Q3ZVhHeUltT2F2Y0tVNW52Tmp6QzZ5NDVnQzI1SzVLanRuQWZ1MUFNVWzSAXRBVV95cUxNd28yRlpaSEdtX0g1X2lGSkZEMWc5OHhMX1VERXFPaTRjS1BqXzc2aDlRMDVVd3pPbjFsWkthMkJubVJYUFJOWXFFODJCOTRvME93STdzZlpyUmRwaEZXdVRRajZhOS1rVlR5MzdTbEZNWGpNdQ?oc=5"
+  },
   {
    "t": "티빙, 합병 표류·유출 보상·모회사 플랫폼 중복 ‘삼중고’",
    "s": "IT조선",
@@ -9,16 +33,28 @@
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzVVVESU1Ta0cwb1ZBTjNsd0dGckREVnk3ZWNTTklsLTI2NkphVzdnaHhkZjBfcFlYV0IxUWI3ek81dDJBdlNUOVdDTGIwMmdfRnQzNDFuWERNVGQ1VUtHRFluSFhqU0dlTUxEbzFOQkfSAXRBVV95cUxOYk5qSUNWR2ZQZWpJSXNaRG85MTZyUnF5QWJDVnRTSkJsekVhbGJTN0ZrZHZNaTM1cTktVDVEYV9HYzBBM0hQRDdCR1NPdjBrY2QtWVNHZi1VSEg4M2lKczRhOTFWMkJjX3dRY1dIaWhKcy1hUg?oc=5"
   },
   {
-   "t": "호반 H1 클럽 “불법 접근으로 회원 개인정보 유출”",
+   "t": "H1 클럽 “불법 접근으로 회원 개인정보 유출”",
    "s": "전자신문",
    "d": "2026-12-19",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5"
+  },
+  {
+   "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+   "s": "보안뉴스",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5"
   },
   {
    "t": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
    "s": "보안뉴스",
    "d": "2026-12-19",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5"
+  },
+  {
+   "t": "10월엔 막아냈던 우리, 두 달 만에 뚫려···4대 시중은행 모두 해킹 피해",
+   "s": "여성경제신문",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YU0ktZXJoU3hnSDdGbENKLTRERUNjclpYVVcwd2FCMnlFbFV6cU0zdkZuYUZxZkRteUFEekRzZ0ZqTk5reGJRNm5NTEx0WG9lWXJmOW1BbmhtT3IxNW9pNDhIbkR1TG13d3hBMkJ3aFk3a3c?oc=5"
   },
   {
    "t": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
@@ -120,7 +156,7 @@
    "t": "경희대서 개인정보 유출 사고…졸업생·유학생까지 피해",
    "s": "연합뉴스",
    "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y1VVZDNFZXdWVnY2bVBLd3Ftd2NrVWVSRWUybzNRU285Um9lUWVjRnFLeFlHdHdjaVJrOUlqWkR3VG15Vlh1Qjk0SkljTE43eVZMQ19DYjVRWjjSAWBBVV95cUxNYWNiMjZsSFd1Z0lZalZYWVlsZ3dYVjFpdHdqNWYxZVdrRFFxb1Zjc2VIQmlEbnFRZ2t0QlJhT3VISDNmeU5JVVRhalpLUEs3ZGxRMEE3Vjh6Sl9peU1sbkE?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hY2IyNmxIV3VnSVlqVlhZWWxnd1hWMWl0d2o1ZjFlV2tEUXFvVmNzZUhCaURucVFna3RCUmFPdUhIM2Z5TklVVGFqWktQSzdkbFEwQTdWOHpKX2l5TWxuQdIBYEFVX3lxTE1hY2IyNmxIV3VnSVlqVlhZWWxnd1hWMWl0d2o1ZjFlV2tEUXFvVmNzZUhCaURucVFna3RCUmFPdUhIM2Z5TklVVGFqWktQSzdkbFEwQTdWOHpKX2l5TWxuQQ?oc=5"
   },
   {
    "t": "상상인플러스저축은행, 해킹에 고객정보 유출",
@@ -157,12 +193,6 @@
    "s": "프라임경제",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE83VWdqWE9LMER1X2kyLTQxczQ1MjN1RzJDNHlRelVQcUFtbmg2WFdSODJUVXNKXzRSNkJtZ0JLOXMxcTdOMHlLQ0tVdmN5dVRpMEFxNmZST3h1aFhBZEFnWnFGSGYycDNyZ0RTOTV6aVZCUQ?oc=5"
-  },
-  {
-   "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
-   "s": "보안뉴스",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5"
   },
   {
    "t": "상상인플러스저축은행, 해킹으로 개인정보 유출…계좌 비밀번호 변경 권고",
@@ -211,36 +241,6 @@
    "s": "서울경제",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PR1NoeTFJbVVwSS1aWVg0VDE3VWhGcTJid0FNbVYxZWFiNUVSbmh5X2hodDRMSzM4Y1JXa2ZRUWt6Wk1xaXpDRFFGeC1rSmc2NEtR0gFTQVVfeXFMTU9HU2h5MUltVXBJLVpZWDRUMTdVaEZxMmJ3QU1tVjFlYWI1RVJuaHlfaGh0NExLMzhjUldrZlFRa3paTXFpekNEUUZ4LWtKZzY0S1E?oc=5"
-  },
-  {
-   "t": "LF, 고객 개인정보 추가 유출 확인…이름·연락처 등 7개 항목",
-   "s": "연합뉴스",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yN19TcVd1TGE4U3VGYlc0V1lKcUgtc1dXTXVFNEYwYngtQ3FxSW5JX1VLX1dCNnpOQWRaYnpyVU95ZmFxcUI5N3NqM3FQaUU2bmlEeHh3SG9WU1XSAWBBVV95cUxPMm9vZ3ZHcHBjVTkzTzNpNWkzZU1jdDItNFJwdzQxX0hueVRaQ0cwSlZ5YXkxbEhBUXlVMGhybDBKTk43V3I3TjVMN2ZsVHg1RWdZbV9pRmxmcml5eDl5cW8?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행 또 해킹…계좌 비밀번호까지 유출",
-   "s": "시사저널",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qWUlOZWtpOXBmT3BTckRZbU5SandzZFhOZnlvWEcxQUltcHljR3R1TGJNZXFRbFptSENuVV9vNUxhTTNBWHE2dlI0N2xZTnpHOXZ2SVpaOU9JdzYwRHNOZUlFU1o3VVp5ZlVFVHp4b9IBc0FVX3lxTE52Rlg4RnFiVHJwT2FHWnNTXy1HbjFpdEpZZWFrLVYxRzY3bWhiaXd3YVB0YUcyVkxmWkI0TVVUSGM5ZzNUX3pGSWw4ZGtYaEMyVDNNUmZoQkZTakxCUkxBR1NIcEZqNjFiTHBkbVVaVWJTazQ?oc=5"
-  },
-  {
-   "t": "개인정보 유출 뒤 CI 재발급 추진…2차 피해 차단 강화",
-   "s": "매일일보",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EbkltZVg3dGxQX2J5ZHVzSTJ4dEx5YnlnSkVjR0FIRGlOdVBNYVN0TzNLMDVMS2RDT0xHOUpVTW1aZGs5c3lDTzF4WVlpM1BnOGhGa01QcHRHa1Q2S2JTQkFYRFg?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행서 고객정보 유출…계좌번호·비밀번호까지",
-   "s": "투데이신문",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FcDh4T01vOHRGT0ZvbDRqWWh1dktWVURrQmVpRDFRTlpNdHBvamtCWXZsZ2pMb1BTeU1CcFk0T1RTeG40RnhOTEttZHJHR1dQNDlYSm1aTnNmUDk3c00wd2JPM3h4cU85QmFN0gFvQVVfeXFMUFVNRlV2R1VwMHlvXy1lcUYzQzJvZnJPSDV6cmd4SENBV2dKTWNhUmt0Y1BuaE5kcTdZM1h6VUwzdjZ2X2JFR3dhN01HRUVfaUtEZXM1YThlR3liaEpWWDBpRE4tWWpEQUFuM2VIU01R?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행, 고객정보 유출 확인…통장 비밀번호 포함",
-   "s": "매일일보",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZEZaWnZYV21acXNkNnlhUDliNkdoWDVkSk5tR1ZjUFVxSzVqTDJOUThFLWxLY2FSRnBvZmx4eEFyNDlNWjJWNmozUzhiQ0xqRHNJTUEtVnZEbXpIc3BrYktDVEM?oc=5"
   }
  ]
 }

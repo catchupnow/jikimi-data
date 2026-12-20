@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-20T14:37:46.744Z",
+ "updated": "2026-12-20T20:08:18.548Z",
  "count": 40,
  "items": [
+  {
+   "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+   "s": "보안뉴스",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5"
+  },
   {
    "t": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
    "s": "연합뉴스",
@@ -12,19 +18,19 @@
    "t": "한수원 해킹…전·현직 임직원 만 7천 명 개인정보 유출",
    "s": "KBS 뉴스",
    "d": "2026-12-20",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KTlZxQUM0LUdaOTdNMmF6NWxvVzNMcDJQMHViaXVMaDhOYjFRLTk1dWlFWjNXbXB5ZHNQWXVYd1hTUjkyVUZrdExpbFloaTQxaGlET3ZpSkZ5aGRzQzhuWTh4S2xTdw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOUlGbDJrZEFaWTBKQTVtc1MtRXVTOVlqSGp1NkZOblFnNERXYzZBbVM5VG13a0pJUVZZa0stTndaTS1NVGIwcVZibUlmVG9oRU1kYlpCcnhLNjg?oc=5"
+  },
+  {
+   "t": "한수원, 임직원 1만 7천 명 개인정보 유출",
+   "s": "KBS 뉴스",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82T3d0N01lZ3BaZWt1OG94aW1pVzA1MkRoVnlMOTJzR0lkd003UWVfUjZTb1NlM2hJMk5nN2hMQ2ppZDE4c2JuWGRNWGFER3N3ME40a3RSWXl6Zkk?oc=5"
   },
   {
    "t": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
    "s": "보안뉴스",
    "d": "2026-12-20",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tLW5jVWJVcXp1cE1sN0tUckpqelMwS3ptUEVrSG81R3M0UTFDRFdjR3lYejlNWEh1SnZLQlRfakhuRW12bGRRbFlNeHc3N1JoT2wtTnhsdm95MTlOYWpMS0dTbGJ2UW42eEpB?oc=5"
-  },
-  {
-   "t": "준오헤어, 고객 개인정보 유출...이름·연락처 등 포함",
-   "s": "YTN",
-   "d": "2026-12-20",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Kb3V0aTI0SjBtVEpWOHppTVQ5a2VJWDdmbUdsRG40cW5aQkYxcExqSlRxWk5mSVNPbTNmX2ZfZE5LSGF1cXJFNEx6clVYTl9BeURrWEdBenZjaW1XclRGQ2ZqUlA3dnctQWNWLXlOSQ?oc=5"
   },
   {
    "t": "준오헤어 해킹에 고객정보 유출…이름·연락처부터 주문내역까지",
@@ -37,6 +43,12 @@
    "s": "MBC 뉴스",
    "d": "2026-12-20",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZWDQ0eVQ2bGhTd2otSzV2WHB5aUZCOHF4OGZJcU1ESTNJS1c3TXFfYnh4SHpIZFlCRDg0TEU0WVNSTllCNVR3TVZ5Ny1vdm5VeVdGX293b3M1VW8xVlJma1d5bUxnenluTHJOMk5tOGxTRkxJOVHSAXZBVV95cUxNTUY1SmZVVk9sdFVpSU42eTZRSXpEcTE3MUd2VE9qWVNMTDR6SnBsdnNDYTRZODFoNWhHdWxCdVJJUFdWdWh1c0JBdWZNcURqbGl1M3hmdm5PdU1ZbFpqLV9GOGNaNmU4VHFkNlE1Q3JzWUQ4Qk1n?oc=5"
+  },
+  {
+   "t": "준오헤어 홈페이지서 고객 개인정보 유출…이름·전화번호 등 포함",
+   "s": "KBS 뉴스",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvNWF6YkRLVi1FYzJxWWhaM0J1T0IzcEJESU9lbENyN2hPOGt4bk9TV0pPVG5JcW5Lc3d2Q21SZVEtRUhhVGJtMG93RUZzVWpEZ25IMWVIRExQSms?oc=5"
   },
   {
    "t": "배당주 투자, 이제는 '보안 리스크'도 본다…\"해킹 한 번에 배당 절반 증발\"",
@@ -69,6 +81,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LYzRMTS1IdVJPS2xiQXdTRFNEbjNQZEtPRTVmZGdsQ3BWSXQyYlFScEZicWNCZk1Ja3hhWGhlYVhCRmYtNXhXcTBDWlFEQmVkbXVrY2ZpVVNRaTgzNWxvRE04OXIzclF2STFxbA?oc=5"
   },
   {
+   "t": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
+   "s": "데일리시큐",
+   "d": "2026-12-20",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlTi1reDN3MnF5cGx1Nmx2cUNMMWpZNHdoLUtYdjRhZ2lkYTB5b3ZkcFJvdy1GWWNRV2RrbjFCYXlNT3RXMjlHRWNGTFUtbld2UGY5anhZZ3ZiT1NzdmVzNmlnUE1kTHVYRWVYLQ?oc=5"
+  },
+  {
    "t": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
    "s": "데일리시큐",
    "d": "2026-12-20",
@@ -79,12 +97,6 @@
    "s": "www.dt.co.kr",
    "d": "2026-12-20",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LakRtejNPTVNlQkJaT0dvU25fdHJ1dUFZV3NKaXpmY3lOTkVzLUFnMmI2LVdBaGUwZkh0Y0gwaldCYkxSYVZsY0liYUhxdw?oc=5"
-  },
-  {
-   "t": "웅진씽크빅 개인정보 유출 보름째 확대 … 피해 규모 '깜깜이'",
-   "s": "세이프타임즈",
-   "d": "2026-12-20",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MZmpoc0Npc01iWjVzYWRLcU13QVpHN0h6S1lIRlBWckpId1NtSlMzbEpaM0lseHdEa0YxSkJZR0NycURlV2FNM0trTEN1Y01jNVp4QTdmT3I2cWRJUEI3OXBrcmRuT2p1TXV0b3B5b9IBc0FVX3lxTFBFMGJQYTFIaHJBYXVwbnV5cUJGeE01VklHeHQ5Y2N1dFJjc3FYb1Nma09hQk1vQUlUaV80V1lBOHloUUVnc1A1amdINmVac0Jkd1dGZFJJbjNxT1pzNndINmtUWWJmZWp6UE1PTENfdk1OaXc?oc=5"
   },
   {
    "t": "[2026 결산-유통채널②] 이커머스 개인정보 유출 '줄비상'…쿠팡 '역대급 과징금'",
@@ -105,12 +117,6 @@
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX3AtbEN0OS1RYWRFNjZFOVg0eTkwbGVqZGtkT2NrVGNLamNOeEVYUmZCcGNRYUp3VVdFcTB1eVBPcncxdmtBd3d2WnpxQQ?oc=5"
   },
   {
-   "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
-   "s": "보안뉴스",
-   "d": "2026-12-19",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5"
-  },
-  {
    "t": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
    "s": "보안뉴스",
    "d": "2026-12-19",
@@ -123,10 +129,28 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yU0J5b2dfYm12cjZTbm5hUFllT1dPd1Y0RW9hb3dBdWJtZVdNNE1QVW9kSDRxeU5UNzFiTkdReWhCV09VelJwZzF1dEFJLXNGTWJxalJtRTRyTklTN2VUYVFUZ1c3Q2pCNEtV?oc=5"
   },
   {
+   "t": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등",
+   "s": "MBC 뉴스",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55VERVdUNlV1gzLVo4aGRLYUJOeVRJd25OY0NvMWFTOVB0RWdUd3JhS3VRZGkwa3FYcnBzMV9iX2dZSVFxQTNBS0dBdW5oNXNMTms3MzBhLUtkZVRGcjgzVk42VjE2VFlHS0ljMFg4OHJkbGhRTEJuU9IBeEFVX3lxTE10MXoxRjhSS0xHZmdONlZiZGdNQklzOGVWNTlrakIxdlhPcnByZDBkQmRjQ2lRTU5aQUtXeTNuY2JrbUhwTWZoVjV1R1ZmQ2dsaEdlaGFPR0IwbVB4VUl5Ry0weUczaDZ5eXF3ajhRTE5YOGtubGpQWQ?oc=5"
+  },
+  {
    "t": "영어시험 텝스 홈페이지에서 회원 개인정보 유출",
    "s": "KBS 뉴스",
    "d": "2026-12-19",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUTWxRMUJfM3ppMTlUNUhScFlITUs2dmNqaFJKOVJybTZQTDVUcjJzajcycjdocHVuWEhFYUdvTU1oZUktdzN2VVEtaEN2TWloMFdnN3oxRGxCMG8?oc=5"
+  },
+  {
+   "t": "‘텝스’ 회원 개인정보 유출···최초 유출 87시간 만에 인지",
+   "s": "경향신문",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10dXlwVkNSc1ZRZlA3Tk1qVXYyLXB0elQ5VU90RkRjT2FuOF91YUNaeTZJbnNSUUVHV3Zxd0tMdktUVnBnR1ZLemx3ZXRycTRGaEF3ck01VktNQdIBX0FVX3lxTE1oOW5QVnZvS3FTRU9MNFQ0RE94ekUyajVid040R0VDTngtMHBrWGhJNkFHVEU5MVBXTWRXLWNpYi02dTBndEw1VnJHSEVKS2lOaHVCUDdraVkzcDU5bnl3?oc=5"
+  },
+  {
+   "t": "영어시험 텝스 회원 개인정보 유출…시험 접수 연장",
+   "s": "연합뉴스TV",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56VU9yYTRsckNEVEtLTHFVZVlSZmI5Uk15dXhLdTdGeG9JTFJIUGIwWHR4QldLQ3RlOVN1ajhsNnlYMzFGQzJMX0l1RUUtVWhSVEFTZmk0V3JWaE9KQ09xbFYzWFNlMEk?oc=5"
   },
   {
    "t": "영어시험 텝스 홈페이지 회원 개인정보 유출",
@@ -171,12 +195,6 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNHR1cnVTOWh6SEt2NzRyNXp0VlZxeTI1ZWtxRklVbHRmcWdzWVdJVktBZ0pnZ3ZQTkpJR3BwRERtUkRocDVYRmlmc25nQmx4cnJpT3BuQ0JuS29MQjE4T1BHRTlweldSOFln?oc=5"
   },
   {
-   "t": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
-   "s": "세이프타임즈",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5"
-  },
-  {
    "t": "경희대서 졸업생·유학생 개인정보 유출 사고",
    "s": "연합뉴스TV",
    "d": "2026-12-18",
@@ -193,6 +211,12 @@
    "s": "조선일보",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHFKWU9RSTEzbmpHZDNpakFmblVGT3JXc3pQN0ZRTm9OeDgzdXg5V0I0UDhBaDlfY2lPWE53aTRTSE1qX21WWE1vd2FKMjhmSWl3UVNzYTIzZXM2a3Q3OGxKS21pNHp1Z2R0Q1VaeC0zZ2hrSXdlb1NfRnRGWFpFbGU3Y18tUQ?oc=5"
+  },
+  {
+   "t": "경희대서 주민번호 등 개인정보 유출… 졸업생·유학생도 포함",
+   "s": "Chosunbiz",
+   "d": "2026-12-18",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzU3dl9zdE85THV5aDRRbzdDNWE5aVkwQ0hYRlBZaUs5LXdaTEdCZ2hkallFM3ZlMWNlXy1GYXFWRldnWGM1ZHlaeVdJX2huMnhxaFc2aEZNSmpXOWw0MXh5ZzV6ZjFPay1PS2Z3eWM2amNXQmJtTVVPVWRYMUQ2X0VpR3Bzb0t0MGfSAZ4BQVVfeXFMUHc1eHBocDRNV1ZmbGZ2Ny1TZ3lzVVhmdGNHenRSNDVfajdJU0gwbkd2UTlaSGVtTERCREZVUGVrVzQtamJYQnFTRGpQeEVPU1BBN3drWGJWOHZrMTZCMWhnSXRPRjMtT2llQXlRbXdTcDQ3ZVU2TE9qVGdtS2l4YzRvRlBnS0x4NVJGNmJIYl9PTndpSG1TaGtNNzc0elE?oc=5"
   },
   {
    "t": "경희대서 주민등록번호 등 개인정보 유출 사고…“홈페이지 등 통해 접근”",
@@ -217,30 +241,6 @@
    "s": "서울경제TV",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iTTZ4RF9zMG1NYUcwR3ViX3Radk5EVjNoS0JLbmVlWmpBTXo5T3JEWGRUOGNrM3lfSFZjdjZGbVc4S1Y2NFBEUkhFWG9RRFZlSDl2SkF6eFlsUWtUeUs4cXlNR1g?oc=5"
-  },
-  {
-   "t": "상상인플러스저축은행, 해킹 피해로 고객 금융 정보 유출…‘통장 비밀번호도 포함’",
-   "s": "내외경제TV",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FX0w2dGpCRlpoNWtrZU5kNUY3Smtla3paTlI4a1pnYlJXbTY2UFFrY2prc2Z4RWJTbmJJUGtuY1BDankxcFA5bWRISlVlaHhrNUMyYzlUTGNGMjV2V00xNkgtQ2hqSGxwWTQw?oc=5"
-  },
-  {
-   "t": "개인정보 유출 3배 급증…해킹 법정형 20년 상향·CI 재발급 도입",
-   "s": "https://www.newscenterkorea.com/",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE85UkZ2T0dsNFBMWTBuV0p4ZWN3Qk9uM2RyLTgtM0liR0FzaEQ1clNrMXJxRWRwWVR2NmlzUm00aUxrbGJGM3VSdHNndVVzSGpHdG0tbGhUTERuRGVqV2VEbERXNEFscGZ4U1J3ZmRzQzdaZw?oc=5"
-  },
-  {
-   "t": "해킹 은폐 과징금 3%…CEO도 책임",
-   "s": "SBS Biz",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUbHBYQlNFWS1NWFZOdU9MVHJtTUtfdG5yTC10V3gxRmIxV0UtVHlJVURDdmNFMVRwRHd3VjRDVEJfa05OeV9UZU5DNElBeWhzdFJB0gFYQVVfeXFMTW1kaWY5c0JmSFVpaFRicERpeXE2SjRMZGY0SjlUUFRYRHVZWUhrLXZHRkRCbnBXSFp3NEFZWUYwNm45QVZ4MzlvUHFIV2ItdEZoQ2xJNmI5Qg?oc=5"
-  },
-  {
-   "t": "상상인플러스저축銀, 고객 비밀번호 유출 \"추가 해킹 아냐\"",
-   "s": "프라임경제",
-   "d": "2026-12-18",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE83VWdqWE9LMER1X2kyLTQxczQ1MjN1RzJDNHlRelVQcUFtbmg2WFdSODJUVXNKXzRSNkJtZ0JLOXMxcTdOMHlLQ0tVdmN5dVRpMEFxNmZST3h1aFhBZEFnWnFGSGYycDNyZ0RTOTV6aVZCUQ?oc=5"
   }
  ]
 }

@@ -1,12 +1,54 @@
 {
- "updated": "2026-12-22T11:43:09.376Z",
+ "updated": "2026-12-22T19:24:21.551Z",
  "count": 40,
  "items": [
+  {
+   "t": "섹타나인, 개인정보 유출 확인…주민번호 등 포함",
+   "s": "연합뉴스TV",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkWGVsbVY4R1d4a25ETDJ1QnU5c0Fkdy1OSERkLWVUWHQ1OUNlZUt2UEFWU2Npdmg0LVlNbXEyRFJKbTc4NjVwRkhESHFzQm9mZ1c5cnZqbVc4MjFiVENZTUVULUxaZ0U?oc=5"
+  },
+  {
+   "t": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZT0lRaGpqc0RUOUlYbmlBb1Ruc3RDRWpua3k4ZUgwLXluYlFfNklHNF9uVllCTjZKVFVWOFhfUmRmSzVpNl90VGxLVnlYcmxuLTl1Z09sV3lLQnBwcEFKdDNvWFJLZHByU0FGWg?oc=5"
+  },
+  {
+   "t": "한국로렉스, 고객 개인정보 유출…\"피해 발생 가능성 배제 못해\"",
+   "s": "연합뉴스TV",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUWhwcU0wWkctX2lHZ2M4RjliQVBlbTdpSEtZaDM3RUdKdmY5MFRkV2JqZkJiT3dyelA0bDlYUmdvQzBkSl9Nb0lhekFEYjBRXzBwZjhScjlKaEtVemVYV1JoNTk4OGM?oc=5"
+  },
+  {
+   "t": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성",
+   "s": "데일리시큐",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93aGR2Ni1ia1V1UThzZkIxQlpBMTdnN1F5Nk5fTGlsVXFvMGZrYmRfeVpIUUlZZDkxMHlFbng4emVjaTdoWGlKTVNaT1ZmakQ5V3M1TmVITzFsOFVrS0FOcFg2YWw4eXpmUXBfSg?oc=5"
+  },
+  {
+   "t": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+   "s": "연합뉴스",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DRFMxZnRlZ3ZRZG1rZ1VEOS11ZXBMd0pOX0tNdmVxRExROW5zTktNZGlnc1p4UGJFNVZvekR4RDk5U01OSkVjcTNoM3pFbXVpSkp0MmJ2NHpuMzTSAWBBVV95cUxPYVVJNW42dzZpZVYxRUl0Rm9mT1NNVnZ1RDNzaEUtdnB1Q0VVQVNzeTVTWi1STzlwZ2swcWY1Vm5kbm81dFRmXzhiTHl2UWJtSjNsb2Jrb3d6MXpHNHZEdnQ?oc=5"
+  },
   {
    "t": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
    "s": "데일리시큐",
    "d": "2026-12-22",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNi1hM08xV3Rlb2xoMFBwS2VOYkJRcGhTV0Vhby11MVRzaV9CcHdDcGRjVWFqMFpLU1hvS2pQZmZxUFJfMGYxa2FELWFJa1Y0UW43M0l4UV91WTA2S1l5emRXckNlaXdhcENQSg?oc=5"
+  },
+  {
+   "t": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybkU5aVFhUlk3YzQ3OEhqWWpzcnBna2pKbXoxTmMtUzRVUVR1QVNQS3F3V2txcFlmaS14U1lfZjNxOW50R2EtTVRmY01vQjEtTTJHNC1GSmoteVRoMGdhUFJDRlM3S082Tk5ZMw?oc=5"
+  },
+  {
+   "t": "한국로렉스, 고객 개인정보 유출…본사 위탁 IT시스템 무단 접근",
+   "s": "연합뉴스",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUk9MTWRwNFZzeFZ0NlZpTWpvTEdxRWR4MFRMN3U5aktwVXVNWlhHVU1MMm9KX2E5V2lVVWdxWWpBT1I5YmJsd0ItN01uUFNReHRDR1VNZnV2QmPSAWBBVV95cUxOSE14a25rbU5qMjRsb2VDVDlPdTZDUm8tUmxWdHpHajF5S3I3anFIOE9sN2c3QS1pV1ZZRWpXZEpzSHdZOFV1dWxYcGNaam5uMG9zajNsRl92UFFsZUtjS2s?oc=5"
   },
   {
    "t": "명품 시계 롤렉스, 국내 고객 개인정보 유출... 본사 시스템 무단 접근",
@@ -45,10 +87,22 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85a3pMcmFncW5YdWp2NmxEUlU0ZFB1bHdvaTQ0NXNRWk8yLUNMNTVaRTd2NG1lNWFEUDVHX2tuRW5na0Flaml0Z2VIejg4Y2hRRjZpTGtrNDZEaDVvd1dpVVh4eDFNY2FfWnkzVA?oc=5"
   },
   {
-   "t": "파르나스호텔, 고객 개인정보 유출 경위 조사…보안체계 강화",
-   "s": "뉴스필드",
+   "t": "SC제일은행 해킹 당시 '출금 시도' 있었다…유출된 개인정보 활용",
+   "s": "비즈워치",
    "d": "2026-12-22",
-   "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQWHVNQmJhWTZiNG52QUdnb0VQVnh6LVpVWGZrR05jdUVreHQ0TTJRaGlHQ3liWjF2ZU1ZVmREYUhRaGhNNkZmQlY4R25DT1ZfVHJIdl9NdEpnRFNXUENheDBJSXFQcWxHaFd0Y2w0emdsR1ZLbFZ2eGozNFpvSGhldWhxa0tWODZmUWJsVDRiTl9aT0ttMFhHbGlLQi1kV0p3Q3liMUttS3NyclpVbnZjSnpORjlhU3Z1YWJCanJvWkRKLWZfSmhJdjk4czVZeW81a05YN2Y4Zm5BSWExbzhLYndFdGxuZWVodlRWbWhvQXhsR0YzbHVVcVdJbzRuMjU1emFCNzh5WHZtQjFRS1pNbkZpSzVveWZiMHE4QkVzUTVPVXFKQ1ZGZFFOaGpJZVNJTUZJYlRldE9MYjRB?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWb25hQ2lLU2JVRHJRWWNUM0U0M3RlYzlKQXlGRjdqbU9uNF9aQUJQTVFUQUVfdDVwV0xZYjd1MlUzOWdmX1liUE5vdE9BcUlKQ3N3SEVvVUtWeXNFOHJMS0QycTBIYzBHektJ?oc=5"
+  },
+  {
+   "t": "[내 정보 27원] 털린 정보는 수천만건, 보상은 19건",
+   "s": "블로터",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnN3FrUFhONVNCM1YyR2pHX0xUblZrR0MwTzQwQkp1cnY1Rm02T2hVNWtJYmRNSnBUY0lsNC0tU3hmV29VckxWMnZpUzB6aWVuVVlPSTd6dWtzSGxwcFJvTFlPWHc5d3R50gFsQVVfeXFMT0ZSR0NNNzdQbkx4RzZkUEQzRWprUm5ubUtZd0IyX0l3SkRFSllOU0UwaXRPbExiMllTNFJmN1IyeDFNQ19wVE1lLXoxS25iNmhfV1JkNU9QN0ZSRlRwUEQyY3kxZzRjNFZBdzZK?oc=5"
+  },
+  {
+   "t": "기은, 해킹보험 한도 두배로 확대",
+   "s": "서울경제",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiZHpBdmIwREhZd004X01iRmlNYU1DSHhnV1ozMTh2SlotWmJ5N19fcExVTmYyMWVuZ19LU3I0Q3RhUXpzSkNJS0NXWXFpTWtNQlHSAVNBVV95cUxPWUxBdE9qRHlreXZxelB6cVp3WlZaakdUdVhSYWlram8zQUlYSi1yaUJEbE5XblRrRnEwNlBIRnJiZDNfc2haNUJHSzVad3hhWE9pYw?oc=5"
   },
   {
    "t": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
@@ -108,7 +162,7 @@
    "t": "[위치정보 제공 정당한가? ④] AI시대 쏟아지는 정보유출, 입증은 피해자 몫?",
    "s": "미디어재단 TBS",
    "d": "2026-12-22",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VeVRYelhJSGp5dDNOcGRtMmxTSDRhaG1IZ0dpdnFDQ2Q1cUE4eUxxUGJPYzFrdVU3TFpzSzUwNEdTTmY1MTJKUTViYXpJMWxaVkJDUUZoNWpNQVk5NFpVcmJ5RGp2d2t4RmVLU0ZXN0VCZk12Q2FoUmp3?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbXdDZko5TFRJRXpqRmRvMG9OSEJKUmMyWWVwdXlzX1gtQ0lRN3RnYlZxQlc4T3RyTWdkYm1xMjZtN0Njdld4Q09Wd2N4OEZFa1pERDJPUHQxbnl6eWFjRXczeDVmaGpUSUhxTUI4d1U1dHZlbkt3VjdmaHUzdERkLVNnRV84S2c?oc=5"
   },
   {
    "t": "업스테이지 해킹으로 이메일 등 고객정보 유출…\"민감정보 없어\"",
@@ -135,6 +189,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10Q1FxVVhqNEttTWZmQmNnSUJSM2VQdkdqMThoT1BCYldGenFvX19jSWYtck5nNXlVeFY5TUIwZ1J2U0M4eExuNW9mZXlVM0I2U1U3d0lEVkI0dkZ6d19WVGR1R1VpamM5ZFJNbA?oc=5"
   },
   {
+   "t": "코나미 '코나미 스타일' 해킹… 고객정보 최대 224만건 유출 우려",
+   "s": "CEO Economy",
+   "d": "2026-12-22",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEsyU09Tazh6dmNubWQzVjBTMkdFM09PWWk2ekZvV3IzM0NoWlRFUng1SjFYSDhDWEhib3lTc2ZQdnU1MFNGME1oRkY5ZWNYZm1ucGlwUHY5Z3gtX2ltMV9RRWpSdUVBY2diSjJtaHRBVVRtUnZhUE1tNURBVzZRX0JzTEdRYm9DMExTVWF5TWhXQ01RLURQX2g3QldXbndrTHl2ZHpMUmIyQXZ4NWc?oc=5"
+  },
+  {
    "t": "현대차증권도 해킹…고객 1.9만명 정보 유출",
    "s": "연합뉴스",
    "d": "2026-12-21",
@@ -159,10 +219,10 @@
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlQWNDbE9FdTVqQUhHZUY2X1IzeU83R1NnR0pwRTQ2SVJ0OUZCaFEyc0FDdkpGelQtb2RHNmtwM2JMQklwRWlDaXpZTkFLdVhSVGJaZkxmZXZQa2x5ZU9GR3daMTFBblhI?oc=5"
   },
   {
-   "t": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
-   "s": "데일리시큐",
+   "t": "벨기에 세무당국도 해킹 피해…60만명 개인정보 유출",
+   "s": "연합뉴스",
    "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbTE1aGFQNTVZN3pQekVTc0lCOUh5VEVmVjFMeWZ2VEExUXNlQkFuWXhBWmw3UXNYSDdWS0pXQkQtQ1ZldkZGVmFqM1FLVWEwWVRIVldqdU9EczBaY0FPWWZNdHNDU20xVnNsbw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92T2xfcUxfMDdlc3VuUnBsTzBMaXpERVRNUW9vaDdlY1RiVzlURWh2TUVrOVM4d1JFRkRwMllrdWxHRjh1b1VIbmdJNVhEUmFLSzlOcGNmMDJqOGPSAWBBVV95cUxNY295TkVfZ2tLU0YyQnRsZGg1ODh3OEd4ck9telZvU2lTaHlnSHBDNWVfbDhZbXNaVW5uOUtKTzRXRDhwVk16U1pOUGtocWIwaTV5OU5lSi1XYURSTThIR1E?oc=5"
   },
   {
    "t": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
@@ -181,66 +241,6 @@
    "s": "아시아경제",
    "d": "2026-12-21",
    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9abUtyRE5UcFVUMVpvQk9LNU1nZGVxMjlZZjZKZE50UUxyd3JzcTlIcDVMMF9JRVZBMzJrU1Qta0hVYzBUZnN1RzltR3VTcW9KYzBTUEFwdXBoM3lhVkhUTg?oc=5"
-  },
-  {
-   "t": "[단독] '국가대표 AI'도 뚫렸다…업스테이지, 고객 개인정보 유출",
-   "s": "MTN 머니투데이방송",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OMzVfOW5VeTRwbmh5YkxZblJHYlFBYWNyZ0s3NFhtcUliRmFQT1k1VFd6RXktbGFBVWRaampsWWM0bll1V1V6cmZObGdMN25XSDVZX2pMaUV3WjBvV3Fz?oc=5"
-  },
-  {
-   "t": "현대차증권, 해킹 사고 발생…고객 1만9225명 정보 유출",
-   "s": "딜사이트",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VMW51aXEzR0FkRDJOOG8yX25jU096eG15NTd5R2pWWlNoSVBGdkZYQ2JhUGtKNGxOcUFuY2FhNVRuTklGWlVMZnFJaDBSSFk?oc=5"
-  },
-  {
-   "t": "현대차증권도 해킹 사고 발생...1만9225명 고객 정보 유출",
-   "s": "소비자가 만드는 신문",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YcDlaaTYxTEg5aDd5LWUtWURrZ2hYaWJLVzFmVGFwSGpUdEwtOUp0bTd1bkg1bzFZeTZGYU1PR3dMNjd1Z01tREJiczkyOW5aVWVtY2xvWWxJZy04ZWdpVzRmb0JUWnd5U29qME5rTVN2ZXM?oc=5"
-  },
-  {
-   "t": "크릭앤리버엔터테인먼트 해킹…비밀번호·주민번호 암호화도 안 됐다",
-   "s": "아이티데일리",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sUEp3cWJMTXJZTl83UUJRRzNWcGwyQ2c5czFJRzJZbklGRHRxZFhDUmRxV3AyYURHSlJ6YlYycHl0UzBqemRoZFFzRWppS2hrSzFibGdCeENzYkwxSGJhWTBiaFk1QmNj?oc=5"
-  },
-  {
-   "t": "개인정보 유출 신고 3.4배 폭증…올해 누적 1508건",
-   "s": "아시아투데이",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wYUVkUGdkNUJmWVJNT2Vha0VVeUNFS3o5bXpoT3Y0YVUyMjJJeldHam41ZkRqSGhBUmdPc1ZlWDI0S3lfYkVOeHRRWEtaUjFNQzhoVzdVSkNPcHBzWDZHcVNjRURwamIyYW5hbGtR?oc=5"
-  },
-  {
-   "t": "현대차증권서도 해킹 사고…고객 1만9천여명 정보 유출",
-   "s": "금융소비자뉴스",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BOVB1RFZWTlNPRk5ZbXFGTkpyMnNqdmxPd21HQkFlZ1ZPRFZ1d2h3TkdacnhVd3FsMGhCZzBEMG5qbjcyOEN1VFgxVjdvQVlBYzQ5djN5VXUyazlmSDJ4QWdmcGI4Vl9Lc2c?oc=5"
-  },
-  {
-   "t": "현대차증권 고객 1만 9225명 정보 유출···계좌번호까지 샜다",
-   "s": "여성경제신문",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GWnRsYWRVeG9HdHN5SFB4UzZNNlFzTnF3Nk9vVFBvaUg0Sk05QkRVR3hfbDdRNXQ2b0FMbVVWSW00eGlEc3hKMEVNS2JTMmlaMlpNUl9HalhoNnU2WFNDMGVnZWZmamxkX19GWVp4cF9xZFHSAXdBVV95cUxQck5ucW5STXExSWFlWUxyOGIyTW10QUROdWwwWkNBclhLOUpnc3pCSzdsSWpMT1l2eFVOMmNxMk1iTWllZTBMekpzVlpnN292YnhnRnNPaTQ4cTlNaU10WkRBVWZtMnRWSEZhaXl2ZzRHdmd6SmQxYw?oc=5"
-  },
-  {
-   "t": "증권업계 연쇄 해킹 피해···현대차증권, 고객 1만9225명 정보 유출",
-   "s": "뉴스웨이",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01UkJXQjkzc20yRUF6SG9OZkVLVXhsWVNRTUpHVHRtbDkyY1hXQ3I3cWNEbGV2bVhXWHpIRWJ4YTlqNE0tZ1I2Q0lQUkE1OXlIVVZIZzU2T2NKcFhxbUVHaUFyV3hHMDJ6SlE?oc=5"
-  },
-  {
-   "t": "현대차증권 해킹에 고객 1만9225명 정보 유출",
-   "s": "IT조선",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52Z2VWR1ppRDkyM0loV2dSRUxJTkZIZVI2T0F6eExQdDJtTDJqRFBfWm1Kc2I0VlhlblpTWFdZSy1DR0ZPbmtGcy1xaXVnRktJT1FKZVRWY0JuSVk5TGJQbnJ2YjFIUkJhZ2JTNlRhRXPSAXRBVV95cUxNVld2WHpOSzBKcnpYWkotSUdtOFlial9pYTA5bnhGNHVLbm9uN0Rla2I0QmJJYVNmblUwV2ZPaDRVakRFTUJXT3pDbWIyOXFobFFfWVN5U09FeE9UVVdJd0RaSC12a0xDYm1zbkFSMmpnYlRoRA?oc=5"
-  },
-  {
-   "t": "현대차증권 해킹 사고 발생… 1만 9225명 정보 유출",
-   "s": "천지일보",
-   "d": "2026-12-21",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tekhvZW1YZTFYUkxwLTBTeXhuRlY2eTFaS2otZFBzdkhFejJkTFBlN3NPZVd4RDhKMFdscVhwX3doS2hUQkNVRE1sTEtQa2FBd1dEb001d0x3YU1UOHZMZ290UWt3Qlppdnc?oc=5"
   }
  ]
 }

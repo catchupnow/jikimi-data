@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-26T14:56:33.462Z",
+ "updated": "2026-12-26T20:10:30.154Z",
  "count": 40,
  "items": [
-  {
-   "t": "일본 스미토모생명 위탁 시스템 침해…회원 2만9,000명 정보 유출, 9,000명 포인트 무단 교환",
-   "s": "데일리시큐",
-   "d": "2026-12-26",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxQTdwUmtQOERXZWRhUkg1VEwxcGVvdHlBOEVnOHJQQ2p5MldJU19JU3liZEFSX3U1bkJrVkZ5NVA1ajVUYkNtXzBvTVBOa3JWMnFMbnAwcHFHeTRZcUR4Wm1UYTVuZUM4ZEdZZg?oc=5"
-  },
   {
    "t": "부산도시철도 '개인정보 유출'",
    "s": "부산경남대표방송 KNN 뉴스",
@@ -63,6 +57,12 @@
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wRjFjcmZ5NDF2MjFzVmxlQjZoXzFJRGJHTmszdlVJT1UzOXVtMy1lUVRldlB0NXdVLVF4TzRmU3ZObmxRLU8zekhqbDQtZTNuSzFOZzl5NEx5U0ctczNWUy1rNVhCbkpTdHdB?oc=5"
   },
   {
+   "t": "넥시, 결제카드 해킹 확인…거래 4만2,000건서 CVV 코드 유출",
+   "s": "CEO Economy",
+   "d": "2026-12-26",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQldsdmFWUDdoNWlFWkJTVXJOdUt6MzVXUk9vVEQyWS0zVEF4Rm81bWpYZC1kd1gzd3lXUE1fMUJzcU5vZlRQLUliMWNuSEROcDVTaDBmdVBUbUNYSlFIXzI4R2I4VUVWOW5tZ25jb2NsZWQ4X1ZZNVNqQnBycGJHLTl1T2JSaUNvdjZqeWprTW1GZlo2emNVYmMwUktVNnUxRV9oOUxXWQ?oc=5"
+  },
+  {
    "t": "개인정보 유출, 피해 없으면 그만일까?",
    "s": "브런치",
    "d": "2026-12-26",
@@ -91,12 +91,6 @@
    "s": "보안뉴스",
    "d": "2026-12-26",
    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UZW1sZzVYSXd0YnlGQ3REZUlBNmpnRkFsSFpEdE5WTlJlcnhickJrcHJaZ1ZFVENucFNlck9GdHpjU2VlY1ZyZExDbWtJaFItdV9Id1kwT0NCOWFrX0FEVEc1RmhZa1hsQWJB?oc=5"
-  },
-  {
-   "t": "롯데카드 정보유출 확인방법, 피해보상은 안해주나",
-   "s": "OSEN",
-   "d": "2026-12-26",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RdUpGdnNGOEhsVkVDWGdMZEUzeUNGamZYN3NlQ2llbDhya1Q2QnBmdVZ2WktjSVBaV2J3a0lQZTJyV0l2RFZ0SlJRc3M1YlVETHNkSQ?oc=5"
   },
   {
    "t": "일본골프협회 웹사이트 해킹당해 선수 1만2천여명 개인정보 유출",
@@ -183,12 +177,6 @@
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZTdDRld4ZkE2OHpyRF9kUkJ2U2NVdS1heTN4NVRiZU9wVUdqY3NaTlpFREtNQUY3ZlVTMzhEbjRDSEVNYzc2WDRjUklOQkZKRkRVemlFWHBuYWR5cmZZTzExWUU4WUJ5?oc=5"
   },
   {
-   "t": "한국 관세청 \"AI 활용 추정 해킹으로 여행객 86만명 정보 유출\"",
-   "s": "CEO Economy",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGVYOUpBWk9IQ1c3cGNuekFGMWg1c29rWnFvOVJDc0xLQnJ0SzBLbHI0akNrbDI5Y2E2RFh3MGJfRk5yalBhT1d0MkJsb3NyeS1zTUNUN2Z0VlJiLUxkUjV4M2ZFTEdZZzlDc0swVmtmdmxTZ245RmhYcm8tXzNMOUFocF85VHIwb0pxT25TMkdJaXlBdGlnd0RIazVRN09lSVpkZ05lYW1sSDVWNHhDaA?oc=5"
-  },
-  {
    "t": "개인정보 유출 피해 확인과 대처 방법 총정리",
    "s": "재경일보",
    "d": "2026-12-25",
@@ -241,6 +229,18 @@
    "s": "뉴스핌",
    "d": "2026-12-25",
    "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhZGJjX25QWnlCR3JQNHlpaDc4VGs2ODgwS25Cd0dSS1kwVDRMRUlCdGU1WXlGUnlDQUNTR0pTVXpncUpuNWFmeHRsMC1ldjhHX1R3b0Z2RnNFOUtT?oc=5"
+  },
+  {
+   "t": "해킹·개인정보 유출에 사이버보험 성장…패키지보험 45% 급증",
+   "s": "전남일보|진일보",
+   "d": "2026-12-25",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRYVpJSFd2YnIxdjZGTzNxbjlCZ2tPUUNuNHFQZEFtV25qUjkzQVdGTF9zQS0zYkhIc0hhOFZERXlhOUJ5U1VJUE1pOXRuQ251U2x2UURWdGJVaGFUNUFLbmUzdXRmUFloNjgyQUI0OA?oc=5"
+  },
+  {
+   "t": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+   "s": "중앙일보",
+   "d": "2026-12-25",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jT2JQRWRnMkczbXJHODNEZ3Y4YWxlY0QwN0hhb2dRNGZGVkVfQ0NGZUpPZlB5ZzE2TVptakZJMlZhSm9ES3c4NHRYN3o1TzgtOWNkTFRR?oc=5"
   }
  ]
 }

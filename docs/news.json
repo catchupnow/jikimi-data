@@ -1,12 +1,108 @@
 {
- "updated": "2026-12-31T06:38:59.646Z",
+ "updated": "2026-12-31T16:29:11.184Z",
  "count": 40,
  "items": [
+  {
+   "t": "국세청 등 해킹으로 피해 입었다면...",
+   "s": "캐나다 한국일보",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQSkE2cTU4eXRBTWdVaXZld3B3OGRzV2p2eDd6dW9oX3Fwc0ZNSjdYZTRGaEF4UjdDalhRSXd2c0U1a2VzVmZJa3lNR1NfYUV1ZlJF?oc=5"
+  },
+  {
+   "t": "경기도, 장애인기회소득 개인정보 유출…전 위탁기관 보안 긴급점검 지시",
+   "s": "전자신문",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydUR2UmN1dG9lWkNmdUtsQW5yTkhZbTBGdTNRUVV1NkpSYjBsZ3ZWYm13cWdIRktGdGRiQ3Fzd080Umc0S3lSeVhJSHRfZw?oc=5"
+  },
+  {
+   "t": "볼보코리아 딜러시스템 해킹…고객정보 유출 우려",
+   "s": "포쓰저널",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwNlN3cWp1SnJ6VmM1amkxWWVVdnd4ck5WRE8tdWdvaWYzZmJRNk5BMm5HclRnaDZzR2FPMTNIUFZKb1lNa2xKZmZxaF9vcFZvYmN2MkQxb2VaNTc3WHNzRXloSF8?oc=5"
+  },
+  {
+   "t": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+   "s": "보안뉴스",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5"
+  },
+  {
+   "t": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
+   "s": "연합뉴스",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWVhENHVaQ0RUWENQV0J0blBWM2I5Q3ZiVk1kOEp4VklMWnE5ajNWWHNOT1pEbHZyZkt6ZExrSEdCS0JHQ1VsMG9vTW44ZnZ0MkhfUThrNUdIaVXSAWBBVV95cUxNdEZZbmtua2FoYjk1NFQ4UmctQ2xIN1JZQkdJVVM2WC1CQklfaVQ5bjF3LW8yeEhweTFMenBBb1FxV1lzTlp5aGYydFNUQTRBVEJoOGQtdWxBX2tEX3haTHM?oc=5"
+  },
+  {
+   "t": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
+   "s": "보안뉴스",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94Q0RVVFpFbGtXUGd5c0U4WW1kUEtubDNpNF9iYXZoekkwTTIxendzdWMzU0VySFJaMUJDSnFYcml5UDhLUDFyb0xDT2dneGtKNmFqR0hvVVZSekV4WDFpZjVidloySGVRV0Fz?oc=5"
+  },
+  {
+   "t": "KFC코리아 직원 급여·계좌번호 유출…퇴사자 정보까지",
+   "s": "콕스뉴스",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RU19DWmRKMHEzMnU2QXplcG1jTnp1U0ZKOEpoSjFLTWhCS1dxX1B5VTdXUUhhMnBfZ0k5cC1xNTIxYUNhRzJmQlR1R3ZOT2NPbjkwZU8xVk0tQUlFUlVsckdHRWIzQ3pCeFE?oc=5"
+  },
+  {
+   "t": "KFC코리아, 전현직 임직원 개인정보 유출…급여·계좌번호 포함",
+   "s": "연합뉴스",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSXBtWmU0X1pvNnN5Nm9KRFJmZFdFQ1pXQnVlX0JOWW54ZVAwN2t3MGdWWG1KR1ZTempMZWdKSS0yRFJUNUhySlljQXlra1Qtb3J3M19ZS2k1c1nSAWBBVV95cUxNZTdkXzYzUFdFdU9PeGNEVDVIZ1d4VnppVDBqZEJvTU5tWEY3ZE53LUdrZG9EdzRWNVpXMzVfTmlsVU14d2NtNEh3YnczVkFDV1pPaG1FdDdUMUE3aWZvbXA?oc=5"
+  },
+  {
+   "t": "의협, 회원 개인정보 유출 고소장 접수…\"원인 끝까지 규명\"",
+   "s": "의협신문",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE03djlhNFFPcExLMEdTenFzZGo2SmhRWFNGbWxRdUhYN0ZveERnTEh4LVliRGUzbjhLczlVU0VMMVZNelpNMWl5Q0w5TXFtSm9CLWR4NENHMTIzRVYzNjNZRjdnV2xWVkFFRkYyYi1zVU9BZw?oc=5"
+  },
+  {
+   "t": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SMS16MHcySkhCYThUcTVKQl9LQ3RJWldXWFVhdXg5TVc3MGRMM3NWQjhXeHBnWlExWXpKazZmbFJaWjh4UThlR3lqbGpzZENQQmJNT3JXcWI3ZmN1ZWF1bkVnWHBMY2tXY1I0ZQ?oc=5"
+  },
+  {
+   "t": "소노인터내셔널, 고객 개인정보 유출…내부 시스템 설정 오류로 발생",
+   "s": "연합뉴스TV",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUSlFST1RDOXE3aFpYbVkwcUZQdHJYVmpueHMtQ0dNOHQyUEtlbVNtck84QWdrbWVwSmMwMjl2dU04N21kbGJxeDVRT2d4ZXVUWmx4RmhDaEFQdXNFeW9uQ1dFZXpLb00?oc=5"
+  },
+  {
+   "t": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+   "s": "데일리시큐",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5"
+  },
+  {
+   "t": "강남구, 2020년 개인정보 유출 사고 관련 입장 발표",
+   "s": "강남내일신문",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xdWZ2ZkYzZ1lLU3c5TzI5RXkzNUlBbVhjUTFBTDNBaHdfbVVEZWZKUjdHVEktazhBS3FCZFRrZ3RIUWFUbE1TdDM4N085TUg3blZvYV9zeExmZVVRZXpKM0VhZmxreHpvdUJj?oc=5"
+  },
+  {
+   "t": "[인터뷰] 황석진 교수 “AI 해킹, 형식적 보안 버리고 위험기반 관리로 가야”",
+   "s": "파이낸셜투데이",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94d1JOVjBObFVfVmFJcWtRRm1DTXJYM0FoV1ZjREZQblNEcHBEYlFFdHh1dDJtVmszbmtUODVLOHA2cUVvTU44UWl0VjJ6SzkweW5EVUFmOXl1M3pmTXdZOWdBUjNWQjYtTHfSAW5BVV95cUxOS01YYy1Pb3NGTDFDaDJPREh6N0ZqcjJLLWpNUGpPSDNoT1YtOGVrSDRnVGF1X0FiR2lJZmEwN1FpcWVrUjIzTVpSS21WRkRQNXNQWHdhTi1EaGx3bGhnV1hCT25ocGxlYkx3UE42UQ?oc=5"
+  },
+  {
+   "t": "조규석·최지현 삼진제약 대표, 해킹으로 고객정보 노출 우려",
+   "s": "CEO저널",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4TEhleERBc0VZWm1nNFozM1o1MXg3aXNkZnNXSXBiRVhwZUpDQjBrZU1EYkJWLTdVb25lU3kxaFdsa3VEOF9VSVVuZVVHZkdwMG5MNW9tTVpxYlg4RjhmZWg4bkxpdknSAWtBVV95cUxONy1tTmEwLWh0eGtyMURmNHRFa2lPWV9zU2ctRUttR3owUEtMR0xmRDJrcHdUWUtGNUh0Q1JKamQ2Zjl4SlR4WExTV0VIQ2l2eFl6T2h1QldtSFVoTGpleFFxbDEyQWdJSTZNUQ?oc=5"
+  },
   {
    "t": "황종우 해수장관, 기름유출 제주 찾아 “피해 보상 지원”",
    "s": "세계일보",
    "d": "2026-12-31",
    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2VkpQUlJQM3BTVkt6RDBHRjVsYUpEeFpWTGtIWEpDQWlqVlEtRnV1UWlERTd5bFNCTERFQnFFbFFxTFVLYV9UOEcxVnNMTFZOcUhwSmJIOA?oc=5"
+  },
+  {
+   "t": "황종우 해수장관, 제주 기름유출 현장 방제…\"신속한 피해 보상 지원\"",
+   "s": "뉴스1",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12OTFONkFjZnVhWEFZQ3Y0U3YwbEVHblVMeXpKWm9DMXF6bmlvTzlXNzJMQXFoOVJuN25qV0tMa05Tb0JPMDRKZHJLYk11aDFkTWNCOQ?oc=5"
   },
   {
    "t": "방미통위, CI 1323만건 유출한 티빙에 과태료 1125만원…개인정보위 과징금은 얼마",
@@ -33,6 +129,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PVHRsZnhCZ3ZsdnM5UXU1dFZtVmM0SVF6THh3S0FFc1dKLUxveTJsTzdVc0JOY25tZHc1NUpvV1NTNTBkOGFGeTJITGhLQUI1X2Q4eVBxV200YWJvSnhsd2dIOTNRa0ZWMUtySA?oc=5"
   },
   {
+   "t": "개인정보보호 인증 받은 RISS도 해킹…공공기관 개인정보 보호수준 평가 실효성 주목",
+   "s": "데일리시큐",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBENFhWaE9SS2tNWTBMeGk4c05lSW5CZXNqbnFzZ2N0N2VZclhFdURMTEp4TGhVbTBfcHhKZWk5NnhVc3ZNbDZYdEQzOWkyX1hSUGFQcTVQUUJLN3ozazNlOFVVMzNmQ2RtcFk3Sg?oc=5"
+  },
+  {
    "t": "[금융권 해킹⑦] 우리은행 1.4만 유출...정진완의 '책임경영' 시험대",
    "s": "데일리브리프",
    "d": "2026-12-31",
@@ -57,6 +159,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OY0tMT1lqQzhiN3lhdXpjcmxDS1lzaERNVHBPaTRWdVpSVW0wQ0lUQXItNkE1enZVZ2hxRUlYMWtZNjd4NGpaM3pEMm1pdFVzeE03aHJFTmZoOTZZMmNjMjFGVGRVMmMybHlRSA?oc=5"
   },
   {
+   "t": "'차량 해킹' 최고 징역 10년 추진",
+   "s": "창원특례신문",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kbW4tNWRSZmVVUE1HRElsR1dpSC1iN25KbGlKdWEtQkg4dEVBZlhCNHBRUkdFeHFuek80NFFNaEl1SEZsRVZRaHNIQ0pJM2dxMlE3WTB0RkdyLWdJQUZuci1iM0sxM2_SAWtBVV95cUxPN0hIZ2IydUJQbE00RlFxVGJ3bjBrX0F4WGlkeWZwWUhBZGI1NDlSWlFGWS1tRUxjY2VtZUE0Z1BWNWVXelhCLWxYb3draGhBeXVWa3pTcmFwV2RObG1oZE1ZTFlGUTBzaTd6TQ?oc=5"
+  },
+  {
    "t": "티빙 과태료 1125만원…연계정보 1323만건 유출, 추가 제재는?",
    "s": "톱스타뉴스",
    "d": "2026-12-30",
@@ -67,6 +175,12 @@
    "s": "쿠키뉴스",
    "d": "2026-12-30",
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzSENoanZxRzR3UExoQ1ludUQxcHRraklua0pVbjFGR213aGw4SzN2M2Vtci12MzIzNnk4Y3p4TXZNZlBVUWVWbHRITW9rT1pjTlM1LWwxa1RNcUVPUFA3NEpRcjg?oc=5"
+  },
+  {
+   "t": "티빙, 연계정보 유출에 과태료 1125만원…\"안전조치 의무 위반\"",
+   "s": "신아일보",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00dW5kRmFLRkZCX29kSm5nei01TVh0ZGpFOVdBSlVtR2JsOUxueGtyenpyRTdwVExXRXBSVEp5UlVNdTNDRWZiV1ZGdXlzZWVnTElybmdqVWdDcnpQbGxuNXN6eGZEWjlLZkcwUzNVVlg?oc=5"
   },
   {
    "t": "주민등록번호·여권번호도…노란우산, 개인정보 유출 추가 확인",
@@ -127,120 +241,6 @@
    "s": "세정일보",
    "d": "2026-12-30",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tRFV1QW14LWJvNVpIOEdickxDMVV4dGJSS3kxNWJ0OXVCTnppaEhPMXRxcjZ5RzBEd2VDb1k0ZnNJSVBHb0ZDTUJjR29mRURRYnRJdHlGYV9FSG0waUZIOUN0VU05c0FtaEE5dg?oc=5"
-  },
-  {
-   "t": "골프 전문 플랫폼 골마켓 해킹…회원 아이디·비밀번호 등 개인정보 유출",
-   "s": "데일리시큐",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nOFRwY0EzOWVFR0dLNmhJSHhQcXpmUmtSZXdkMjlBTl9rMWVrMV9Ma3FrUmt6WFJSNVQxbld2MWVLYVhZV0o3eGk2R09rbXNxc2Jsd294VHRreHJEd0Y2NGhCQnBzUXd2Sjg4TQ?oc=5"
-  },
-  {
-   "t": "개인정보 유출 과징금 대응, 매출액 55% 산정 대상 제외 | 기업법무 해결사례",
-   "s": "로톡",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TcGpFOThoOTF2VE1jUHB6am9rc0FSS0RxNUcwU0JnMXdmTFExcnRPQ0hVaXFMTVVkS3RNUVJiNWJMeEVHb0VpY2cxNEJYOGc?oc=5"
-  },
-  {
-   "t": "개인정보 유출 신고 1508건…AI 공격에 CPO 긴급 대응",
-   "s": "국민기자뉴스",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByN0MtblplVmE3UUVLTzBhUnBESGRlV3VaZk95VTkzcXp2OEZuXzRmUWdHX09WNmJQcGJmSXgwN193a1ZOaFVuOS1udkNZNVNydXpNNnB1UHMxZGVBdDByaGhkTlBuQnPSAWdBVV95cUxQcjdDLW5aZVZhN1FFS08wYVJwREhkZVd1WmZPeVU5M3F6djhGbl80ZlFnR19PVjZiUHBiZkl4MDdfd2tWTmhVbjktbnZDWTVTcnV6TTZwdVBzMWRlQXQwcmhoZE5QbkJz?oc=5"
-  },
-  {
-   "t": "노란우산, 정보 유출 추가 확인…주민번호·건강 정보 등 포함(종합)",
-   "s": "연합뉴스",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01M0dkNkRsbW1JSTdweEExcWlsdDllUk1YUDJ5V3B2M29WNVVwSFZQYV9TM0dLdjl2UmpkNTVCdTZlNWRmVW1zcnpqb2g4Q0Z4TGlkX3hpdzRBT2fSAWBBVV95cUxOWlc1WGxNaEF5M1oyeWJiTm10b2ktRXBYQzNJUk01bk1ISklvVmY3dmJSWExfb0lLQ3lXWlhYT3U3ekVaNHpSb1BuV2ZZRVlrM2ZCZzlDa01BYW1tbEEtZGY?oc=5"
-  },
-  {
-   "t": "노란우산, 개인정보 추가 유출…주민번호·외국인등록번호 등",
-   "s": "연합뉴스TV",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LUEhNMnlMeWtGaDRKT2ZuRDcwRUlUYUVISHBVajNhWEpnZzNlWml2MDU0TzV0VDg3bVpRbG1jZGJtWGJSRG44ODJwZEFadFRaS0QxYXNsR0Ffb09id3hGVzl6dk1tLVE?oc=5"
-  },
-  {
-   "t": "연말 식품·외식업계 ‘개인정보 유출’ 도미노…콜센터 해킹에 자사몰·내부망까지 뚫렸다",
-   "s": "식품음료신문",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RX083RlNFM19CYkFVOTRRQUVyTjJJUFZQcjRqTTYwZ3JJVGl1WXhvOC03TUNieG9OX1pYaldTZ01Zam9jVGN6MGVaMDhlMm9tRVFVdXhONDJBMklaTDRXem45YnpvUjdDMzNJN1I0bw?oc=5"
-  },
-  {
-   "t": "네오위즈 ‘피망’ 해킹에 5만7000명 정보 유출…18일 만에 공지",
-   "s": "글로벌이코노믹",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYVN5dXJVaFJmRi1sTjBNZnZMOUpWS2dXOWZkNk1idkdkcG9CQUxlN19odFNhd0d3eDZiSVpDM0J0RGdzU0lBMmNEZ2NUcko4d202UXF1UkU1SG52R1phWUJUNHZtUnI0NUJJWkpxaUIyWjB3a2w2SG93bFlFM2J0Z3ZHempoalNp?oc=5"
-  },
-  {
-   "t": "네오위즈 게임 포털 '피망' 해킹…5만7000명 개인정보 유출",
-   "s": "전자신문",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWMlBTR2hyN3oyMnpKTzAzTjd5TldMa2tfZ0NnTGJlbWI3dXk1SFhkZHVuQ09HTFdkREhfdHY4RHIzZnd1NkVKZW1xRlg1UQ?oc=5"
-  },
-  {
-   "t": "팔도·매일유업·삼양사 등 고객정보 줄줄이 유출…동일 콜센터 해킹",
-   "s": "서울경제TV",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fNlJSSXUxeGFXNmhSZXl1TU94R0M0RlJSUkRtRW9ySWZvaVh1MzFLNlJtTkdKZW91Snp6c1l5RG5wUEFLZnEzMm1ZeTlfZmx1eFlSM1dBN0xNN2lPZUdNVkt6RTY?oc=5"
-  },
-  {
-   "t": "네오위즈 피망 해킹…클라우드 접근 키 악용해 개인정보 유출, 탈퇴회원도 포함 가능성",
-   "s": "데일리시큐",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1id09VblYyZ2lqTDFsZTd3VUd1azVfaU9VekRUZzVDT3QtbWhZQmZ6N00yMExuWXZaR0tNRUFtXzVLRldubmhuT0dza2pnZGdRdGJ4Vk8yc0VCZ0ZTU2VOaW5KcHNkLTN5ZHF3ag?oc=5"
-  },
-  {
-   "t": "네오위즈 게임 포털 ‘피망’ 해킹…회원 5만6926명 정보 유출",
-   "s": "서울경제TV",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FU2JWQUZGTFJlMTFuQmFOdnN5Qm5YdU0yXzNjd1N0dmZHZXZVNVVHTzR0bllXOU9WTXMxQW56Zk1rTFhzUHFXYm1NWkhoeGU3TTl1SnlCR0x4ZE91TDRkZzhReEN3Z1k5UDNZ?oc=5"
-  },
-  {
-   "t": "합의금 '35억' 줬다고?…'개인정보 유출 소송' 어려운 이유 [이슈+]",
-   "s": "한국경제",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQSFpYSUxBUG9ONHE3UmtndlExaGxvQ1pHWE85NzJXQ3pzWlFTVTNTaXZKOWJWYlEwd0phTGcyVnFSdVgxSkVzSmM5cGRjQl9tQXVyQXBSYlVFdw?oc=5"
-  },
-  {
-   "t": "[단독] 개인정보 43만명분 유출한 공공기관 4곳…보험 모두 들었지만 배상은 10만원뿐",
-   "s": "녹색경제신문",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rYTNKVzlBU3FsNEp6SDZpaWhSelA2VEg4djFiWEt1RVN2dlpDOEJiX2Q1bFVscGVyV0FYb3lub0JILWYxRENFVm51cWdyTHRVTG52TVluNjZWSFBnaHNGZ25uM0ptRjY2?oc=5"
-  },
-  {
-   "t": "식품업계 덮친 개인정보 유출 … 위탁업체 보안 '비상'",
-   "s": "세이프타임즈",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03aXNLalRMRjM5REJMTUNiSGNxWV84YlFtREN0M1paekVVVUltNDducll6YUtrc05lX2RrOVU0dmJEVHp4VkxpSE52VEdDRGNpbEJfNjdVNk9aWHk3OE51TUxOUUhhbDdmbXhuWVdTY9IBc0FVX3lxTE1kaUdaMFNXZ3BwOW0zeUJCWTdHWFhyYnM1TFk5cmE3T1VzZXlxR0VXTWdGcmJqUVVDeDFRLVkwcFVIaXZmRGlabFhhSFQyUkRtRTlFQmdJRG9qU1JaODFOR3dwclpfQURmR1dxLUFpZjNIZEE?oc=5"
-  },
-  {
-   "t": "어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지",
-   "s": "테크월드",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUEQwRUhPTXhNSHZ2WDN2cXJENkFHZDhsYjdDemZGVlByN1pmNFRIbU5Ba2pWSU41X0JId0dSRzhrNUNpZkEwVVNiLXVfWjI1anBIdmRRYzVDRC1FM1Iwc0drdWN1YlBk?oc=5"
-  },
-  {
-   "t": "웅진씽크빅, 정보유출 배상보험 21억…과징금 보장 변수 '특약'",
-   "s": "네이버 프리미엄콘텐츠",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEpnT0lnVFJEWHlpVFZoOFhCSWlUYkMzVTdzLXpyczQwTzZNV1ZMM1dMY0VNd0RmcE9UbTI3T1RxWkR1b2hSVlRDX3p5cW1JMzlTcERJa0JDd1cyanNCVlN4OC1qVWhpbk5lSDE2aTZRamZsc0lHVnQ2eEdFSmt4UA?oc=5"
-  },
-  {
-   "t": "콜센터 서버 해킹에… 식품업체 고객정보 줄줄이 유출",
-   "s": "동아일보",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFpndnNLVV9JamoxOHZwVVhPMHc1RUNBbnR2LUJKYXozeWhuOFp2QmFhT2RzeTFubmhSRXJ5YW9HX2hLQm9XRVJTSjZ0VEFxZXFINi1JaUZRY0N5cW1KaXh1MU9GWXBNWHpxYkpFTEEzaGZjNHlJSGx4SXNEb1d0dHJmazdKMWN3d0UxU2hjZ1BsVUVrN0RUdGV4V3ZmQng0Y2dJQzJabi13dWNXbEhUaURpYXlMRVo5SVBBTnJZMF9VbFRpenNr0gFmQVVfeXFMUGVQV2xGTFlrVDdUSlc4V2NCMXpqSHFydHJIc09RckFuMk5SY0ExX1RhQndCVFVnbEREcl9ycTY2TDBVQkhoX2dkWlk5M2xuZUpwZExGeXVHU1BfM01xeVZDZnNSNVNR?oc=5"
-  },
-  {
-   "t": "오뚜기 콜센터 운영사 서버 해킹… 고객 개인정보 1621건 유출",
-   "s": "천지일보",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Dak9vTXlXcUI4TWVjYUJrZzljNkkwbW1UbzRFWnlBdnp3NlBPQy13anIzbDZoRDVQRDlUd2gwbzh1MnF2Y0xndms3bTBDYXNzQW5UVHhSbFlZQXg5bG1lLVpRcERQNVFaOUE?oc=5"
-  },
-  {
-   "t": "콜센터 업체 해킹에 오뚜기·동원 등 줄줄이 고객정보 유출",
-   "s": "조선일보",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2J5MEpfVXkxMEJXZmM3aWhtQUhUTElHUWlyaC1hcDAwS19uUE9nOWJqLTQzaUtyQThNR3M4Nk5IcHdPQnh6Q3JuVlhiZzdUU3B2VDNJMGFhMGdtbi04d0RaeDhxTU5BUHlsMjdQRE9oXy1iMVZxYW9XbFFSbkI2dV92M3hjRHdtVmc?oc=5"
   }
  ]
 }

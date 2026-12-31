@@ -1,12 +1,42 @@
 {
- "updated": "2026-12-30T22:13:32.177Z",
+ "updated": "2026-12-31T06:38:59.646Z",
  "count": 40,
  "items": [
   {
-   "t": "[줌인IT] 대규모 개인정보 유출…이후를 대비할 때",
-   "s": "IT조선",
+   "t": "황종우 해수장관, 기름유출 제주 찾아 “피해 보상 지원”",
+   "s": "세계일보",
    "d": "2026-12-31",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPQjl6N09Vc2VZWXlnMnc4YVRMLTdnWWR5aGpLODNhTTdOa1JQRGVFNndPUG1MMXhHM1RVazc1R2ZpbU1sNTBtendrNjhLdElIc2VteUpyQ09PSXhQVmloTmFyWmZXMU91Q3M0WUY2NEvSAXRBVV95cUxQREpTeW9fdGNPVER3RmptRjVXN1BrVUt0ekVNakx1ekxpYUhQem9lZ1JFdm1CVFZ3VDZidFF0NTFsMTU2bFZmSl9NTTg5RGxJQjJUcTktNzBaMmVZOFlEMm9Rbl9sZkRrQ01TaEE3WHlwSU5KZw?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2VkpQUlJQM3BTVkt6RDBHRjVsYUpEeFpWTGtIWEpDQWlqVlEtRnV1UWlERTd5bFNCTERFQnFFbFFxTFVLYV9UOEcxVnNMTFZOcUhwSmJIOA?oc=5"
+  },
+  {
+   "t": "방미통위, CI 1323만건 유출한 티빙에 과태료 1125만원…개인정보위 과징금은 얼마",
+   "s": "뉴스워커",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RRWluRWVEQWtJMmRsS29CLXdKMjNGVkx0djhlamtUYm52T0V3bHhicHYtSWttOUk5ZDRnSFhDcjRhWmg3dWh3M01ZY1dVLW1XeHdwbksxczRoMHhGbmtTaHU1ejVxWjlzbHU2dEJiQWzSAXRBVV95cUxNck1oeVh2Y05yOFp6d3hyVnp6d0JKWHdCN29VZmtDN1hhdVN0MTdVcmxab2FlVFp3a042TGNnSmdfZzIwQ1pmeFNpR3BMTVd5LUVCZlMzdTBKNzVqS2ZlZDlMX0JsNk56QTcxamgwODVYZzlyRw?oc=5"
+  },
+  {
+   "t": "(보도설명)개인정보 유출 과징금을 1인당 금액으로 비교하는 것은 법체계상 적합하지 않습니다.",
+   "s": "대한민국 정책브리핑",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDN5aEx3YVVYTC1vSk0tZTVVdGljVmRZNGY3UzNGTDdsdkVuQ0xXbjJVaG1mN3dEMExkeThXY0RfY00zT1VxSkZoYVVCOXI5bVhlaDF6d2lRN3ZheFdpV3o5TFdLR2EtU3BlaERvSWZnZnkzS3NJazhyeDljc1FXcGstdXk3RjAwVkVR?oc=5"
+  },
+  {
+   "t": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
+   "s": "보안뉴스",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtTXl4TzM1dXdpQ0hHbkVieEV2VDVaemYtWHY1QjA4R3BLTC1iQXJHSjNPNWUwVHE1MVBtdk42ZGtpZTNKcDRPRkhQdFlyc2prUjBrYmdScmo1emJkaWl0aGZHYkMzQWhweVNJ?oc=5"
+  },
+  {
+   "t": "[송년뉴스⑫] 대규모 개인정보 유출 사고 ··· AI 결합되며 표적 공격·사기 악용 우려",
+   "s": "데이터넷",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PVHRsZnhCZ3ZsdnM5UXU1dFZtVmM0SVF6THh3S0FFc1dKLUxveTJsTzdVc0JOY25tZHc1NUpvV1NTNTBkOGFGeTJITGhLQUI1X2Q4eVBxV200YWJvSnhsd2dIOTNRa0ZWMUtySA?oc=5"
+  },
+  {
+   "t": "[금융권 해킹⑦] 우리은행 1.4만 유출...정진완의 '책임경영' 시험대",
+   "s": "데일리브리프",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTOU96OHRBMlVqLVNPWm9qeDI5NzNtd2Y4Wkl1ejR1SFN3U3RqX2F0aFcxZDZZdFNRMHdXNkVNNm9kb2dDZmZ4MkJGUlFlUWRFU1E4bUg1S3ZXS2Y5MXFGNGd3Y2hXQS1tcFhBT1h3?oc=5"
   },
   {
    "t": "개인정보 유출 누적 노출 9,100만···국민 수 1.8배, 2027년엔 '보상·책임' 시험대",
@@ -25,12 +55,6 @@
    "s": "데일리시큐",
    "d": "2026-12-30",
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OY0tMT1lqQzhiN3lhdXpjcmxDS1lzaERNVHBPaTRWdVpSVW0wQ0lUQXItNkE1enZVZ2hxRUlYMWtZNjd4NGpaM3pEMm1pdFVzeE03aHJFTmZoOTZZMmNjMjFGVGRVMmMybHlRSA?oc=5"
-  },
-  {
-   "t": "교보증권, 외부 IP 비정상 접근으로 고객 992명 정보 유출",
-   "s": "보안뉴스",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQXh3NXFFOFZCQndrV29YZVRGU2R6NVBzcDc1aWJlQUVsMEZjWk5rSXVuamd0R1dGQVlaQ3pkRk51X09SX2tqbUVxaDh6ck1FVVZmTnFuQjF6SG1WYWZlVHYzSHdNT0FvOHZz?oc=5"
   },
   {
    "t": "티빙 과태료 1125만원…연계정보 1323만건 유출, 추가 제재는?",
@@ -67,6 +91,12 @@
    "s": "위런치",
    "d": "2026-12-30",
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaTFTVFNIaGJ3Nklxa3lWYUwzeWRqd08wQUg0LWEwUURxOWhueVVNdVdEN0J3aDIyaVpmQlN1OUVsUkxlME9udFFueXFXQzVvQVNjV2ZIQkY4SWVnR3kwRFlEazY?oc=5"
+  },
+  {
+   "t": "네오위즈 '피망' 개인정보 유출…해킹 인지 18일 만에 늦장 공지 논란",
+   "s": "블로터",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MUUk5WXMzbU16NGVpZFp4S0Rwc25BT2FRR1Jyd2pucmpNbnVpTWRxWE5lTVBOV3FXR2FPM2xncU5teWxIcUx4OWVpWVVQSDB0eUttNm5WNU9lVm9PbWRfWXNkeWFkLW5Q0gFsQVVfeXFMUG5rRXkwWE9kc3d3MWliOTh3dnd5S1hIR1RyMFFEQWl0SHpfdGtrRlRTY3M2dHpUNGtHenYzSTJGQ2JVandkNE9YSjltd3dzVkt1YVljd2gxdjItU0stbDM5TExQSldVTFc4all2?oc=5"
   },
   {
    "t": "네오위즈 ‘피망’ 해킹…5만7000여 명 개인정보 유출",
@@ -159,6 +189,12 @@
    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1id09VblYyZ2lqTDFsZTd3VUd1azVfaU9VekRUZzVDT3QtbWhZQmZ6N00yMExuWXZaR0tNRUFtXzVLRldubmhuT0dza2pnZGdRdGJ4Vk8yc0VCZ0ZTU2VOaW5KcHNkLTN5ZHF3ag?oc=5"
   },
   {
+   "t": "네오위즈 게임 포털 ‘피망’ 해킹…회원 5만6926명 정보 유출",
+   "s": "서울경제TV",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FU2JWQUZGTFJlMTFuQmFOdnN5Qm5YdU0yXzNjd1N0dmZHZXZVNVVHTzR0bllXOU9WTXMxQW56Zk1rTFhzUHFXYm1NWkhoeGU3TTl1SnlCR0x4ZE91TDRkZzhReEN3Z1k5UDNZ?oc=5"
+  },
+  {
    "t": "합의금 '35억' 줬다고?…'개인정보 유출 소송' 어려운 이유 [이슈+]",
    "s": "한국경제",
    "d": "2026-12-30",
@@ -205,42 +241,6 @@
    "s": "조선일보",
    "d": "2026-12-29",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2J5MEpfVXkxMEJXZmM3aWhtQUhUTElHUWlyaC1hcDAwS19uUE9nOWJqLTQzaUtyQThNR3M4Nk5IcHdPQnh6Q3JuVlhiZzdUU3B2VDNJMGFhMGdtbi04d0RaeDhxTU5BUHlsMjdQRE9oXy1iMVZxYW9XbFFSbkI2dV92M3hjRHdtVmc?oc=5"
-  },
-  {
-   "t": "법무부 출입국 홈페이지 해킹… 외국인 개인정보 40만건 유출",
-   "s": "JTBC",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VbzJjNUtscHhqTklOazY0NUNqd29xQVEzT2oyb1pWdjVmc2VmQVNESlZWRVo5MHlDNTkzT1c0dzMzT1R6UmcxUGYzelExWTFodWR5NQ?oc=5"
-  },
-  {
-   "t": "팔도·매일유업도 개인정보 유출…콜센터 위탁사 해킹 피해 확산",
-   "s": "한국금융신문",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44bHlqNnNIbVJpTFlBN3ItZFpCd2VYWl8wM0doaHdtOVdaYXp2cDh1S1Jhcm9PU2NqVEtwalpkZTFOS3ppNnltWG9FZHo0N1BaV1J4cWNPcFphaUFVbEpPcnhGek9JamJzWW1ZS2ZPSzZlbVRVUHFWZWhnYl8?oc=5"
-  },
-  {
-   "t": "대한의사협회, 홈페이지 해킹으로 회원 개인정보 유출",
-   "s": "연합뉴스TV",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZDU2eEpDMHJ4YkE1ZlpKemR2SUVIazItdmNkc1BzVXg3Zi1hNEFWUWp3bkZpbnBkb1QtVzBYOVFUQXJLVDhoUGNRUkxpOE0zQ0dpN00tT0sxZXB6dThWNFk2QW1xR1k?oc=5"
-  },
-  {
-   "t": "‘콜센터 해킹’에 오뚜기·팔도·매일유업 등 식품업계 고객정보 유출",
-   "s": "천지일보",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pUlBJd0NSVERrZ3FCY0dTdjNkdDg4NFU4ZDN4RXdQQndnLWI5VDJpVU9NVENJSkRiWk1DYi1oNUdoMDBTeXNJZ1dyRGV3TU9ZSnVaaGZtVU9uazRteVdhem1nYUFWQlBuU2c?oc=5"
-  },
-  {
-   "t": "법무부 출입국 사이트 뚫렸다…외국인 40만명 개인정보 유출",
-   "s": "한국경제",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pSXVFZVBFX0JrRXhPWm00RDhSZ1ptakRlV3g1RDc0MEZmN3JReThKbHFkUXpPdDF5ZnJfVkZkNlhsY09ObjU0VHF2cVhkbkNES3RjbFdKcU9WUQ?oc=5"
-  },
-  {
-   "t": "콜센터 업체 해킹에…식품업체 줄줄이 고객정보 유출",
-   "s": "동아일보",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KbnZaU25qelhWV215LWlwVWNRcEdlUU9lQlN5b1NZWFBGb2IwQ2ZES3oyQUV4UXhMZU1sQXpCRzRiUXgzSUtqNllNM0RUSFExT1VucWdxY1ZkRXIxcjZPWEZyZGg2RUNWWnF2amNYOExkTnE1WEE?oc=5"
   }
  ]
 }

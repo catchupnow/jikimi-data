@@ -1,12 +1,48 @@
 {
- "updated": "2027-01-01T22:18:35.250Z",
+ "updated": "2027-01-02T06:38:05.030Z",
  "count": 40,
  "items": [
+  {
+   "t": "비단, 외부 불법 접근으로 개인정보 유출 가능성... ‘인증 토큰·거래 정보’ 포함",
+   "s": "보안뉴스",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hWlQ5S3l0SERabVZsLUFzT1p4WDczMnBiZVJOTzg3bkM1UjdCYnJaZkZHRlc3TTQzdDF5b0J1dDNvaDFrSW1jZG81bHJ1eWZ4elotRGVtN2FvMFU2X0gxTk9PRGw5VGVfVDQw?oc=5"
+  },
+  {
+   "t": "볼보코리아, 고객 개인정보 해킹 유출 가능성…“진심으로 사과”",
+   "s": "전자신문",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84MTlLMXdUclRNclRnRVRnQ2dKZ2VpTEY1ak1mR0c0dVBRbnZwS0txQnk5N3JTUXRWRzltVG5pQzRWQzJNVjZ1RWNxM0hodw?oc=5"
+  },
+  {
+   "t": "LG에너지솔루션, 외부 VDI 침해로 채용 지원자 정보 유출 가능성 나와",
+   "s": "글로벌E",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOFRtSmVENGktRkI2V2dzVTF5cUNuRHl5c3hnM0hWRXdqTTYwSlBrVXJlS1BMcWpUNjAtMEFHajZRNHNSWnVqcHpQOXBoNmxSZmdEVy02Qm1QWS01YXpZS3czdHhycUU5Rng00gFvQVVfeXFMUGVVdTVyLWNtRTBjTmk1ZF9EbjhySFpKT0M3SmNURnR2TkNzckRNbEVuZDZramVPcV9ER1BNeHFZZHQzNGpLMkUtZkMtS3Npelo2TDdxdlBrMS1lU2cyRWlZVjFtYXJTcDdTbko2ZC1Z?oc=5"
+  },
+  {
+   "t": "해킹 손실 눈덩이, 사이버 보험은 걸음마… 기업 위험 분산 한계",
+   "s": "Chosunbiz",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDVwak1LMzZmdmJZME5MZm95TG45cHc2aU91OVo5dEkwaHN3NVJFTU9lSjQ0R2FVNkVKd3UxVnJkME5JR2RmVDhZYXVwMHZXd0dYYS1KLTNnNF8zYXlYdENtN3o3RHJGNExacGJ6cVNEWGFVN25FaXVRbGZ5Z3F5etIBlAFBVV95cUxQR0s0cEczUVlEbHNFOFhNWnEzRFdUQWt2S0dIellYXzRaR1JRRnQzNmh1ejNWSmI3bXp3LVBIaDU2el9RUFNQZXVfcWRveF9FZnN4bS13VUlsWXBmVGJzUkJ3OXFUc3h4Qk5ZQjRIMEpuSG9QVHl3RnN0OG9IWk1IbmdCVkxuTVVCdkhSc1F3NWZmOHdH?oc=5"
+  },
+  {
+   "t": "[2026 해킹 백서] 내 정보는 어디서 털렸나…대한민국 주요 보안사고 총정리",
+   "s": "솔루션뉴스",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qai1lM0Y3cF9VMjJzUnFSMDhNMWFOWTB6WXE2cndJbDJHSWpoOHpVZWd3UGxqeVJUYjVNRUxfaWVhNzZtV3BjdEtRWnBVdmR4SWRfeG50dEdMeGN6RklWX0p2LUNPTGtJQWIw?oc=5"
+  },
   {
    "t": "AI 에이전트가 해킹하는 시대, 기업은 무엇을 준비해야 하는가 [린 AI 리포트]",
    "s": "매일경제",
    "d": "2027-01-02",
    "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwbXRUOXYwdXpSanpGT2Njb3hPaEo0LXlMZ0dTQ05oWG1vSmdENHdDVzNNZ0pzaFNVY3VocE5Cb2dTWTZNekxuM2d2bE52WWV3cVVncA?oc=5"
+  },
+  {
+   "t": "볼보차코리아 딜러관리시스템 해킹…고객정보 유출 가능성 제기",
+   "s": "주간한국",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xN0Q5eHFSVExULXRWZnJ2VTI3LXpDQUpDNjlBQlZ3eDhWMkptcXBfcmptcmRBSFZHaWQxckU2enNNYWFQaVp5OHhFT2pvc2VVN1p2NXFoMnQ3a3pKZzZCTkQ5NVhsRUZqLW56cVllS3rSAXRBVV95cUxNSHZDT2h6VFdfTjZJOXBOTi1rNTFxbTJwUFFNeUxvREluSndYTE5CYmxRM2NHOGdfc0p4Wk1vSnZxTjVKS2hWMUJBb0ZIRTdHbm1RZWZCZ1RmSUp5aFFqSHl5dFpISWYyXzdDNk5KUzlKc0x2Zw?oc=5"
   },
   {
    "t": "'굿파트너2' 장나라·김혜윤, '인기가수' 김동준 개인정보 유출 사태에 당혹 [TV나우]",
@@ -45,6 +81,12 @@
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50R3hyWjlEVnZUVE1hMGNkUnR0Wml2QjNvc05CSG4zVDVaNVg1clNjdkRDM0RwYlljQmNwTkgyUU1kQm1VejVsdnBlYXJuRlp2SDRCN1RPdnNTcDZWMmJ4R0g2dzI3NXMwd21DTUhB?oc=5"
   },
   {
+   "t": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
+   "s": "에너지경제신문",
+   "d": "2027-01-01",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSmdmMURoS1NVU3RweHBpaVU4eG1BWGxqcDFNTXR0M0trQnFQemx4aVExWDZCVDg2YlZ5RUM1T3F1QjNCNWVCSUNSTEl5bWVHdzBEcXB1UEppeW8?oc=5"
+  },
+  {
    "t": "볼보코리아 딜러 관리 시스템 해킹…고객 정보 유출 가능성",
    "s": "대전일보",
    "d": "2027-01-01",
@@ -75,18 +117,6 @@
    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Jd3pmd3RVdnlyVC1uNmlyZVUwSEFZQ0FKd256SDkzMmVNbTFEZUpQMEVnRGprcnYwbmc0Z1plYlc2aWFWOGtORU1saERhN2dqTjd4Y2tzZ2dJZFZQeU4wRw?oc=5"
   },
   {
-   "t": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
-   "s": "연합뉴스",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GTUVETGhKdzdBTVlacnhlX3g0M2hFQmQ4bzUzdGFzMkI3VnliSGMyM0ZKMllQLWFTUThtSGxnLXluenB5ZjBraFpOQXA5MThZUV9DY3diSFNSUTjSAWBBVV95cUxOdnVwaGo2QzBNZDBYREZGUEJoZGtDcmNZbWZ4ZXB6djZtMTlESFNsSXNVWjZBSTZFV2Q3cHdvaGVaZFJ6NnNMaG8zTW9aelplOEhZUlZMRDlEZGZpUzd2NnM?oc=5"
-  },
-  {
-   "t": "KT, 위약금 면제 등 개인정보 유출 보상안 공개",
-   "s": "일요시사",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MREN2aFdKNXNQRC1KMVV3SlFMbVNPREdEUGhUaHR1VU1aNFV2SGQwWk9XQ1BwcnhqM1BJT1RnZnp1VHZCNjA0ZTN5LVBXVzR5b2lybXZTTzFucmQ1REY2OVU0aDhGT0VDYXBFNFB4a2xRZw?oc=5"
-  },
-  {
    "t": "지자체 개인정보 유출 속출…복지·행정망 보안 비상",
    "s": "법치뉴스",
    "d": "2027-01-01",
@@ -105,22 +135,28 @@
    "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6eXpDdUE3MDJFdU1DX2dZOHRiRVVYOU9ZdmdXMVVQMGU2QzRmNGFPNUJNV2Z5QUp6NmVfdTVkazZSRTlWWmxGRnVYUm5oYVR2N3RaaVU2Q3RaMEdzSVR4TXJ0VUPSAWhBVV95cUxQbkFNM0NERFFhRE4xSTRMUHNzWWhMUzJIelFvbV9sVGpXZ3lSUy1EUXZrY2xYdVo1QzNvRHR3bTNqRGRrSFBZYmZGUE8yUDlPLUlCT2ZseFFuMFJPSjJhXzQyUWdpYkxocA?oc=5"
   },
   {
+   "t": "개인정보 유출 신고포상금 도입…\"과징금 최대 30% 검토\"(종합2보)",
+   "s": "매일경제 마켓",
+   "d": "2027-01-01",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0T3ExazF0VklQOFdYX0JKcWpKd0MtZk5MQXJBN2tHVHJ4bTJJeEllbVNyOGlhQ3FsWm5UM0VKemlaODlIRWM4N1BRZEwtUzZhSFE?oc=5"
+  },
+  {
    "t": "서울대 구글 메일 이용자 개인정보 유출…\"보안 조치\"",
    "s": "연합뉴스",
    "d": "2027-01-01",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fYXhsOUNld0RtYVpJbHUwbVNVZi1ka0RJeWNtN0tqOTE4MHVFUU9aUG5ENkVjZVp2UFYza2FGNTlwRUNTYmZfb3ZPNkdjVkZsUUpoZ0U2QnAtZjTSAWBBVV95cUxPa1cwZ3hYeVJxU1ZnbG9vVG1qWWlwWlZhMnJ1eVY2VHJUSmRWckdGajJuZk56Rm9rQUdWMWs1MFNyTXJTUnNSNDlQRVdiNGtGLW13NXhmUTZMdG4yU21QWTE?oc=5"
   },
   {
-   "t": "대학가 잇단 해킹 사고…서울대 구글메일 개인정보도 유출",
-   "s": "쿠키뉴스",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXFfemxUT0lJcHhwZWZfM3gyV09YQlpvb0NraDFrS3pXZmdiWkxod1FjWmxpZGRfN2hPQ0JUd3hjWENUSWMyZzYtanNXSGVGSms2NzZNbjlZb1p6cDVYeXpmTQ?oc=5"
-  },
-  {
    "t": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
    "s": "전자신문",
    "d": "2027-01-01",
    "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jT2VLNDVPTDczcGE1MW5weV9LX3hIR2NKT3c0Zk5CMjZmdmc4UXJJV1FGWnhoTEtXU1U5MlUtajJ2TzZxUHNqRm41ZjZ6Zw?oc=5"
+  },
+  {
+   "t": "서울대 또 개인정보 유출... 이메일 서비스 유지보수 업체 해킹",
+   "s": "민중의소리",
+   "d": "2027-01-01",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96YjY2b1JvQ2RtRld0MDhMMWNKMTNCNU1acW5VRXNiTDRhTlQtU3JLYW1vSGNaZzhqcHpQQ1VWWW9laTBENG1Od2pnQQ?oc=5"
   },
   {
    "t": "경기도 장애인기회소득 참여자 1만5천여명 개인정보 유출",
@@ -133,12 +169,6 @@
    "s": "연합뉴스TV",
    "d": "2027-01-01",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fVmZuMGhzeEhEZTBsZEVpWVBMNE93SmhLQndtNDAyZUFzVUFaaGQ5WmFDTTExUEpDMGNDRXRmR0p6c1Z2NXdPOTlraFZIRlFHQ3dFcHR6NkJoVS1zTHRFTzNRV3k4c0E?oc=5"
-  },
-  {
-   "t": "서울대 구글 메일 개인정보 유출…한달여 만에 또 해킹",
-   "s": "아시아경제",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSV85MnV6bVd5ci04d3VOcjVibGJEc0hYZFh0akI5VTRzcXFqakxjVzdCNXZQMVhhZG5Bb1IxTHlvaWU5N2dSOW5LQ3M5ZC1RQzYxeHFjU0NFTjZnMkFETA?oc=5"
   },
   {
    "t": "서울대 구글 이메일 해킹... 이름·소속 등 개인정보 유출",
@@ -211,36 +241,6 @@
    "s": "한국경제",
    "d": "2027-01-01",
    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZjlybW42cUtEdF8zOFZXLS0tNV9iVXhpcG41S09kQTRsMDdIZ3RjeGwxSWpwS1p1QmxWUnB5YzZjSUhQZ3lXWWF0YjJXbFB1S3hwLTNCNTlzdw?oc=5"
-  },
-  {
-   "t": "\"해킹 못 막으면 개인정보 안 갖겠다\"…日 3대 은행의 역발상",
-   "s": "한국경제",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81Tzl0LVp2ZHMtYkdLQ3hJZXowRHJmYlExcVkzYllqM19ZZmdLdzJvUUNWX1pRYnFiNllUYjNvRFdjRTdKalRtU0hBby1ubHg1TUhOcmh6enVvUQ?oc=5"
-  },
-  {
-   "t": "KFC코리아·hy 개인정보 유출…식품·외식업계 보안 사고 잇따라",
-   "s": "매일일보",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vcjFpYjllTEtZQWdVRjlGY3o2VmJCTlhVaHV5UVJvd0o3eGJCRWZTZjRSYl90cU50SEJ0Wll3c0xqTmRlR3RKaFBvcVItcTlJT3hXNHpXUG1CcXFpRDJyRGdpMWM?oc=5"
-  },
-  {
-   "t": "AI 해킹에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
-   "s": "지디넷코리아",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVW5ONGoxNnFCOXhIeU5oSlVHbnNQTWdfd2R1NlpZclFrQjNwa1BGZHlJT0ZSN0tvdWtXTm90MWRHdUt0bkFiV0kybTdhVFA3c0dvcFBR?oc=5"
-  },
-  {
-   "t": "국세청 등 해킹으로 피해 입었다면...",
-   "s": "캐나다 한국일보",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQSkE2cTU4eXRBTWdVaXZld3B3OGRzV2p2eDd6dW9oX3Fwc0ZNSjdYZTRGaEF4UjdDalhRSXd2c0U1a2VzVmZJa3lNR1NfYUV1ZlJF?oc=5"
-  },
-  {
-   "t": "[5대 금융회장 전망] ④ AI 해킹의 진화…\"고객 금융자산 피해 우려\"",
-   "s": "연합뉴스",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96d3I5VDByWnBFdnltMzZiM0MyTHBnS1B1dFBhclRSTUhyU3JGdkN0VTRjQ3JWTmtxU1p0QjhQQWY5dWtBZXdJUXV3cFcwcmk0VXlSaTdRVHZIMnPSAWBBVV95cUxNQjIzRXV4WExXd2Zvc0Y5MWMtMlZrUXBWc3ZSV1pVSjJlak1vQTlTakN2aGV1ZnM2OFpadWM4Z0pTT0JIWDVfRTljbEtCY1lsM3h3RGxSSVdXZnlpRFVIZ2Y?oc=5"
   }
  ]
 }
